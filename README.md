@@ -1,0 +1,2 @@
+# ALLabel-Three-stage-Active-Learning-for-LLM-based-Entity-Recognition-using-Demonstration-Retrieval
+This repository implements a **three-stage active learning pipeline** for constructing an optimal retrieval corpus under a fixed annotation budget **M**.   The framework sequentially applies **diversity sampling, similarity sampling, and uncertainty sampling** to identify the most informative examples.
