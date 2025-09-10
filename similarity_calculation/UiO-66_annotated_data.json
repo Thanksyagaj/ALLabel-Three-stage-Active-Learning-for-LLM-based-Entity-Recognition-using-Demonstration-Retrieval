@@ -1,0 +1,3298 @@
+[
+  {
+    "identifier": "1-s2.0-S0360319921044311-main",
+    "txt": "JWcaYwt8As-1-s2.0-S0360319921044311-main.txt",
+    "pdf": "cAtmO43iX6-1-s2.0-S0360319921044311-main.pdf",
+    "html": "WE2DVcGgtS-1-s2.0-S0360319921044311-main.html",
+    "Reaction_Time": [
+      "24 h"
+    ],
+    "Reaction_Temperature": [
+      "135  C"
+    ],
+    "Is_Not_Pure_UIO66": [],
+    "Metal_Source": [
+      {
+        "precursor_name": "ZrCl 4",
+        "amount": "1.165 g (5 mmol)"
+      }
+    ],
+    "Solvent": [
+      {
+        "precursor_name": "DMF",
+        "amount": "100 ml "
+      },
+      {
+        "precursor_name": "DMF",
+        "amount": "100 ml "
+      }
+    ],
+    "Organic_Linker": [
+      {
+        "precursor_name": "terephthalic acid",
+        "amount": "0.83 g (5 mmol)"
+      }
+    ],
+    "Modulator": [],
+    "paragraph": "ZIF-8 and UiO-66 were synthesized through the typical solvothermal method [41,42]. For the ZIF-8, a solid mixture of Zn(NO 3 ) 2 ,6H 2 O (1.2 g, 3.2 mmol) and 2-methylimidazole (0.3 g, international journal of hydrogen energy 47 (2022) 19690e19701 19691   \n3.2 mmol) were ultrasonically dissolved in 90 ml of DMF for about 30 min. The vial was heated to 135  C at a heating rate of 5  C,min 1 in a programmable oven and held at this temperature for about 24 h. The product was collected by centrifugation at 5000 rpm for 20 min. The obtained yellowish product was washed with DI water three times and dried overnight at 80  C. For the UiO-66, 0.83 g (5 mmol) of terephthalic acid and 1.165 g (5 mmol) of ZrCl 4 were ultrasonically dissolved in two separate 100 ml DMF. Then, two solutions were mixed and stirred for about 15 min. The vial was heated to 135  C at a heating rate of 5  Cmin 1 in a programmable oven and held at this temperature for about 24 h. The product was collected by centrifugation at 5000 rpm for 20 min. The obtained whitish product was washed with DI water three times and dried overnight at 80  C."
+  },
+  {
+    "identifier": "kang-et-al-2021-room-temperature-hydrogen-adsorption-via-spillover-in-pt-nanoparticle-decorated-uio-66-nanoparticles",
+    "txt": "XVSWSn3VZm-kang-et-al-2021-room-temperature-hydrogen-adsorption-via-spillover-in-pt-nanoparticle-decorated-uio-66-nanoparticles.txt",
+    "pdf": "BkVBRf8r2q-kang-et-al-2021-room-temperature-hydrogen-adsorption-via-spillover-in-pt-nanoparticle-decorated-uio-66-nanoparticles.pdf",
+    "html": "MfC2H8nP6v-kang-et-al-2021-room-temperature-hydrogen-adsorption-via-spillover-in-pt-nanoparticle-decorated-uio-66-nanoparticles.html",
+    "Reaction_Time": [
+      "48 h"
+    ],
+    "Reaction_Temperature": [
+      "120 °C "
+    ],
+    "Is_Not_Pure_UIO66": [],
+    "Metal_Source": [
+      {
+        "precursor_name": "zirconium tetrachloride (ZrCl 4",
+        "amount": "0.455 g"
+      }
+    ],
+    "Solvent": [
+      {
+        "precursor_name": "N,N′-dimethylformamide (DMF",
+        "amount": "36 mL"
+      }
+    ],
+    "Organic_Linker": [
+      {
+        "precursor_name": "terephthalic acid (H 2 BDC ",
+        "amount": "0.320 g"
+      }
+    ],
+    "Modulator": [
+      {
+        "precursor_name": "benzoic acid (C 6 H 5 COOH",
+        "amount": "2.44 g "
+      },
+      {
+        "precursor_name": "hydrochloric acid (HCl ",
+        "amount": "0.33 mL"
+      }
+    ],
+    "paragraph": "2.1. Synthesis of MOFs. The synthesis of UiO-66 was a modiﬁed solvothermal method based on a published procedure.\n35 About 0.455 g of zirconium tetrachloride (ZrCl 4 99.99%, Sigma-Aldrich), 0.320 g of terephthalic acid (H 2 BDC 99+%, Acros Organics), and 2.44 g of benzoic acid (C 6 H 5 COOH 99.5%, Sigma-Aldrich) were dissolved in 36 mL of N,N′-dimethylformamide (DMF HCON(CH 3 ) 2 99.8%, J.T.\nBaker), and 0.33 mL of hydrochloric acid (HCl 37%, Honeywell) was further added as a modulator.\n11 After sonication for a better mixing, the tightly sealed solution was heated in an oven at 120 °C for 48 h.\nThe precipitate was isolated by centrifugation after cooling to room temperature and washed with a copious amount of DMF and ethanol (99.8%, J.T. Baker) three times to remove the residual solvent. The white UiO-66 powders (abbreviated as UiO) were collected after drying at 90 °C in air."
+  },
+  {
+    "identifier": "1-s2.0-S0021951722003864-main",
+    "txt": "6vaLtZBa2x-1-s2.0-S0021951722003864-main.txt",
+    "pdf": "LxYK11QAOG-1-s2.0-S0021951722003864-main.pdf",
+    "html": "BluuXPE96a-1-s2.0-S0021951722003864-main.html",
+    "Reaction_Time": [
+      "24 h"
+    ],
+    "Reaction_Temperature": [
+      "120 °C"
+    ],
+    "Is_Not_Pure_UIO66": [],
+    "Metal_Source": [
+      {
+        "precursor_name": "ZrCl 4",
+        "amount": "5.825 g, 25 mmol"
+      }
+    ],
+    "Solvent": [
+      {
+        "precursor_name": "DMF",
+        "amount": "200 mL"
+      },
+      {
+        "precursor_name": "H 2 O",
+        "amount": "2.7 mL"
+      }
+    ],
+    "Organic_Linker": [
+      {
+        "precursor_name": "1,4-benzenedicarboxylate (bdc",
+        "amount": "4.15 g, 25 mmol"
+      }
+    ],
+    "Modulator": [
+      {
+        "precursor_name": "CH 3 COOH",
+        "amount": "42 mL"
+      }
+    ],
+    "paragraph": "UiO-66 was synthesized by the hydrothermal method according to the literature with some modiﬁcations [29]. Firstly, ZrCl 4 (5.825 g, 25 mmol) and 1,4-benzenedicarboxylate (bdc, 4.15 g, 25 mmol) were dissolved in the mixed solution containing DMF (200 mL), CH 3 COOH (42 mL) and H 2 O (2.7 mL) by ultrasound and agitation. And then the transparent solution was transferred into a autoclave and heated at 120 °C for 24 h. After the solution was cooled down to the room temperature in air, the resulted suspension was centrifugated to obtain the white solid product. The obtained white solid was washed with DMF and ethanol for several times to remove the remaining unreacted ligands. Finally, it was dried at 65 °C under vacuum overnight and the white powdery UiO-66 was obtained."
+  },
+  {
+    "identifier": "d0nj05693f",
+    "txt": "hH70JDQuKX-d0nj05693f.txt",
+    "pdf": "iCKV0fobVp-d0nj05693f.pdf",
+    "html": "4odY94pe99-d0nj05693f.html",
+    "Reaction_Time": [
+      "24 h"
+    ],
+    "Reaction_Temperature": [
+      "120 1C"
+    ],
+    "Is_Not_Pure_UIO66": [],
+    "Metal_Source": [
+      {
+        "precursor_name": "ZrCl 4",
+        "amount": "0.815 g (3.5 mmol"
+      }
+    ],
+    "Solvent": [
+      {
+        "precursor_name": "DMF",
+        "amount": "40 mL"
+      }
+    ],
+    "Organic_Linker": [
+      {
+        "precursor_name": "terephthalic acid",
+        "amount": "0.581 g (3.5 mmol"
+      }
+    ],
+    "Modulator": [],
+    "paragraph": "Here, 0.581 g (3.5 mmol) terephthalic acid along with 0.815 g (3.5 mmol) ZrCl 4 were dissolved in 40 mL DMF and the resulting solution was put into an autoclave lined with Teflon and heated at 120 1C for 24 h. The obtained solution was centrifuged at 7000 rpm for 10 min to separate the powders and subsequently heated at 100 1C for 2 h.\n48 Activation of the MOF powder was performed by immersion of the MOF powder in methanol for three days. Cyclohexane was added to the reaction vessel and the resulting mixture was placed at 0 1C. After freezing, the sample was placed at room temperature. This operation was repeated several times and the sample was finally frozen under vacuum. The resulting white powder was purified by Soxhlet extraction for two days and dried at 120 1C for 24 h (Fig. 1a)."
+  },
+  {
+    "identifier": "chen-et-al-2020-iodine-capture-using-zr-based-metal-organic-frameworks-(zr-mofs)-adsorption-performance-and-mechanism",
+    "txt": "Mg34CgTUM4-chen-et-al-2020-iodine-capture-using-zr-based-metal-organic-frameworks-(zr-mofs)-adsorption-performance-and-mechanism.txt",
+    "pdf": "EqUrTeDLXd-chen-et-al-2020-iodine-capture-using-zr-based-metal-organic-frameworks-(zr-mofs)-adsorption-performance-and-mechanism.pdf",
+    "html": "JuGX0g7dbz-chen-et-al-2020-iodine-capture-using-zr-based-metal-organic-frameworks-(zr-mofs)-adsorption-performance-and-mechanism.html",
+    "Reaction_Time": [
+      "24 h"
+    ],
+    "Reaction_Temperature": [
+      "120 °C"
+    ],
+    "Is_Not_Pure_UIO66": [],
+    "Metal_Source": [
+      {
+        "precursor_name": "ZrCl 4",
+        "amount": "2.92 g"
+      }
+    ],
+    "Solvent": [
+      {
+        "precursor_name": "DMF",
+        "amount": "60 mL"
+      }
+    ],
+    "Organic_Linker": [
+      {
+        "precursor_name": "H 2 BDC",
+        "amount": "2.075 g"
+      }
+    ],
+    "Modulator": [
+      {
+        "precursor_name": "HCl ",
+        "amount": "37%, 1.1 mL"
+      }
+    ],
+    "paragraph": "For UiO-66: ZrCl 4 (2.92 g), H 2 BDC (2.075 g), and HCl (37%, 1.1 mL) were mixed in DMF (60 mL). Then, the mixture was ultrasonicated for 1 h and heated at 120 °C for 24 h. After cooling down, the solid was washed with DMF (3 × 100 mL) and methanol (3 × 100 mL). Finally, UiO-66 was obtained by removing the solvent under vacuum at 150 °C for 24 h. "
+  },
+  {
+    "identifier": "1-s2.0-S0022459620304710-main",
+    "txt": "WaPxQQuiuN-1-s2.0-S0022459620304710-main.txt",
+    "pdf": "LPPPpAHXst-1-s2.0-S0022459620304710-main.pdf",
+    "html": "TwfeAClPph-1-s2.0-S0022459620304710-main.html",
+    "Reaction_Time": [
+      "12 h"
+    ],
+    "Reaction_Temperature": [
+      "120  C"
+    ],
+    "Is_Not_Pure_UIO66": [],
+    "Metal_Source": [
+      {
+        "precursor_name": "Zirconium tetrachloride ",
+        "amount": "0.233 g, 1.0 mmol"
+      }
+    ],
+    "Solvent": [
+      {
+        "precursor_name": "N, N-dimethylformamide",
+        "amount": "42 mL"
+      }
+    ],
+    "Organic_Linker": [
+      {
+        "precursor_name": "terephthalic acid ",
+        "amount": "0.166 g, 1.0 mmol"
+      }
+    ],
+    "Modulator": [
+      {
+        "precursor_name": "acetic acid",
+        "amount": "3.6 mL"
+      }
+    ],
+    "paragraph": "UiO-66 was obtained following the previous reported method [46]in a solvothermal method: Zirconium tetrachloride (0.233 g, 1.0 mmol) and terephthalic acid (0.166 g, 1.0 mmol) were dissolved in N, N-dimethylformamide (42 mL) and acetic acid (3.6 mL), the obtained mixture was then transferred to a 50 mL Teﬂon-lined stainless steel autoclave.\nThe autoclave was sealed and heated in an oven at 120  C for 12 h. The white powder was centrifuged after cooling to room temperature, and washed with ethanol for three times. The white powder was ﬁnally dried at 80  C for 12 h to obtain UiO-66."
+  },
+  {
+    "identifier": "1-s2.0-S2352186420313213-main",
+    "txt": "RN0qDp7JaH-1-s2.0-S2352186420313213-main.txt",
+    "pdf": "HG4zbjZy2k-1-s2.0-S2352186420313213-main.pdf",
+    "html": "IHxgvKXPTm-1-s2.0-S2352186420313213-main.html",
+    "Reaction_Time": [
+      "48 h"
+    ],
+    "Reaction_Temperature": [
+      "120 ◦ C"
+    ],
+    "Is_Not_Pure_UIO66": [],
+    "Metal_Source": [
+      {
+        "precursor_name": "Zirconium chloride",
+        "amount": " 0.3 M"
+      }
+    ],
+    "Solvent": [
+      {
+        "precursor_name": "DMF",
+        "amount": "10 mL"
+      },
+      {
+        "precursor_name": "DMF",
+        "amount": "30 mL"
+      }
+    ],
+    "Organic_Linker": [
+      {
+        "precursor_name": "Terephthalic acid",
+        "amount": "0.3 M"
+      }
+    ],
+    "Modulator": [],
+    "paragraph": "In a typical synthesis procedure of UiO-66, 0.3 M Terephthalic acid was added to 30 mL of DMF under continuous stirring and the resulting solution was named as solution A. Then 0.3 M Zirconium chloride was added to 10 mL DMF under continuous stirring and the resulting solution was named as solution B. The solution B was then added to solution A and the mixture was kept under continuous stirring for about an hour. The mixture was transferred to a Teflon lined autoclave which was then kept inside an oven at 120 ◦ C for 48 h. The autoclave was then removed from the oven and allowed to cool to room temperature. In the autoclave, formation of powdered material was observed. The obtained material was washed with DMF and methanol to increase its crystallinity and then dried in an oven at 150 ◦ C to remove residual linker (Tambat et al., 2018)."
+  },
+  {
+    "identifier": "d3ta05209e",
+    "txt": "YKAjRndgLb-d3ta05209e.txt",
+    "pdf": "LgUMN29Iyu-d3ta05209e.pdf",
+    "html": "5aYtitYW0F-d3ta05209e.html",
+    "Reaction_Time": [
+      "12 h"
+    ],
+    "Reaction_Temperature": [
+      "120 °C"
+    ],
+    "Is_Not_Pure_UIO66": [],
+    "Metal_Source": [
+      {
+        "precursor_name": "ZrCl 4",
+        "amount": "400 mg, 1.7 mmol"
+      }
+    ],
+    "Solvent": [
+      {
+        "precursor_name": "DMF",
+        "amount": "40 mL"
+      },
+      {
+        "precursor_name": "DMF",
+        "amount": "40 mL"
+      }
+    ],
+    "Organic_Linker": [
+      {
+        "precursor_name": "terephthalic acid",
+        "amount": "280 mg, 1.7 mmol"
+      }
+    ],
+    "Modulator": [
+      {
+        "precursor_name": "benzoic acid",
+        "amount": "2.0 g, 16.2 mmol"
+      }
+    ],
+    "paragraph": "Synthesis of UiO-66(Zr). The synthesis was carried according to a route from Zhang et al.\n57 ZrCl 4 (400 mg, 1.7 mmol; abcr, 99.5%) was dissolved in DMF (40 mL). A second solution was prepared by dissolving terephthalic acid (280 mg, 1.7 mmol; abcr, 98%) and benzoic acid (2.0 g, 16.2 mmol; Acros Organics, 99%) in DMF (40 mL). The solutions were merged and transferred to a pressure tube (Ace Glass 8648-27, 120 mL, Front Seal Plug). A heating jacket (Horst MA03078 with HT MC11 controller) was used to heat the solution to 120 °C (heating/ cooling ramp: 2 h/2 h) for 12 h. The colorless precipitate was separated by centrifugation (10 565g, 5 min) and washed thrice with DMF. Lastly, the powder was dried in active vacuum (1 × 10 −3 mbar) for 10 h."
+  },
+  {
+    "identifier": "1-s2.0-S1387181119301532-main",
+    "txt": "auKIacTVqL-1-s2.0-S1387181119301532-main.txt",
+    "pdf": "Ovshj8kl41-1-s2.0-S1387181119301532-main.pdf",
+    "html": "e7DCHe3t7u-1-s2.0-S1387181119301532-main.html",
+    "Reaction_Time": [
+      "24 h"
+    ],
+    "Reaction_Temperature": [
+      "120 °C"
+    ],
+    "Is_Not_Pure_UIO66": [],
+    "Metal_Source": [
+      {
+        "precursor_name": "ZrCl 4",
+        "amount": "0.54 mmol"
+      }
+    ],
+    "Solvent": [
+      {
+        "precursor_name": "DMF",
+        "amount": "15 mL"
+      }
+    ],
+    "Organic_Linker": [
+      {
+        "precursor_name": "H 2 BDC",
+        "amount": "0.75 mmol"
+      }
+    ],
+    "Modulator": [
+      {
+        "precursor_name": "HCl ",
+        "amount": "1 mL"
+      }
+    ],
+    "paragraph": "UiO-66. The UiO-66 was prepared via solvothermal method according to procedures reported with some modiﬁcations [18]. Brieﬂy, 0.54 mmol of ZrCl 4 , 0.75 mmol of H 2 BDC, 15 mL of DMF and 1 mL of concentrated HCl were fully mixed under ultrasonic treatment for 60 min, and the mixture was then transferred into a Teﬂon-lined stainless steel autoclave. The reaction was conducted at 120 °C for 24 h in an electric oven. The resulting white solid was collected and washed with ethanol and ultrapure water for several times. Finally, the assynthesized material was dried overnight in a vacuum oven."
+  },
+  {
+    "identifier": "kirakci-et-al-2021-polymeric-membranes-containing-iodine-loaded-uio-66-nanoparticles-as-water-responsive-antibacterial",
+    "txt": "yYZ8RSHzHI-kirakci-et-al-2021-polymeric-membranes-containing-iodine-loaded-uio-66-nanoparticles-as-water-responsive-antibacterial.txt",
+    "pdf": "NIz4RgFlQY-kirakci-et-al-2021-polymeric-membranes-containing-iodine-loaded-uio-66-nanoparticles-as-water-responsive-antibacterial.pdf",
+    "html": "HtQHtzu7Rl-kirakci-et-al-2021-polymeric-membranes-containing-iodine-loaded-uio-66-nanoparticles-as-water-responsive-antibacterial.html",
+    "Reaction_Time": [
+      "24 h"
+    ],
+    "Reaction_Temperature": [
+      "120 °C"
+    ],
+    "Is_Not_Pure_UIO66": [],
+    "Metal_Source": [
+      {
+        "precursor_name": "ZrCl 4",
+        "amount": "106 mg (0.455 mmol)"
+      }
+    ],
+    "Solvent": [
+      {
+        "precursor_name": "N,N-dimethylformamide (DMF)",
+        "amount": "20 mL"
+      }
+    ],
+    "Organic_Linker": [
+      {
+        "precursor_name": "terephthalic acid",
+        "amount": "75.6 mg (0.455 mmol)"
+      }
+    ],
+    "Modulator": [
+      {
+        "precursor_name": "acetic acid",
+        "amount": "1 mL"
+      }
+    ],
+    "paragraph": "Synthesis of UiO-66. The synthesis of UiO-66 was based on modiﬁcation of our previous procedure.\n19 In short, 106 mg (0.455 mmol) of ZrCl 4 was dissolved in 20 mL of N,N-dimethylformamide (DMF) in a 40 mL Wheaton vial. ZrCl 4 was fully dissolved under sonication (20 min). Then, 75.6 mg (0.455 mmol) of terephthalic acid was added and the mixture was placed in an ultrasonic bath for 5 min until all linker was dissolved. In the next step, 1 mL of acetic acid (99.8%), a modulator, was added, and the vial was sealed, shaken, and the reaction mixture was placed in a preheated oven (Memmert UF30 Plus) for 24 h at 120 °C. When the reaction mixture cooled down, the white precipitate was isolated by centrifugation (Hettich Rotina 380 R, 10 000 rpm, 5 min), washed four times by DMF and ﬁve times by acetone, and air-dried overnight. Then, as-prepared UiO-66 was activated under dynamic vacuum for 24 h at 100 °C."
+  },
+  {
+    "identifier": "d0tb01272f",
+    "txt": "lqiPGMkCG8-d0tb01272f.txt",
+    "pdf": "uXMjjaX9Dx-d0tb01272f.pdf",
+    "html": "G1lKHg7mDJ-d0tb01272f.html",
+    "Reaction_Time": [
+      "5 h"
+    ],
+    "Reaction_Temperature": [
+      "100 1C"
+    ],
+    "Is_Not_Pure_UIO66": [],
+    "Metal_Source": [
+      {
+        "precursor_name": "ZrCl 4",
+        "amount": "21 mg"
+      }
+    ],
+    "Solvent": [
+      {
+        "precursor_name": "DMF",
+        "amount": "14 mL"
+      },
+      {
+        "precursor_name": "ethanol",
+        "amount": "3 mL"
+      },
+      {
+        "precursor_name": "DMF",
+        "amount": "13 mL"
+      },
+      {
+        "precursor_name": "ethanol",
+        "amount": "6 mL"
+      }
+    ],
+    "Organic_Linker": [
+      {
+        "precursor_name": "PTA",
+        "amount": "15 mg"
+      }
+    ],
+    "Modulator": [],
+    "paragraph": "ZrCl 4 (21 mg) in a mixed solvent of DMF : ethanol (14 mL : 3 mL) was mixed with PTA (15 mg) in a mixed solvent of DMF : ethanol (13 mL : 6 mL). The mixed solution was heated in an oil bath at 100 1C for 5 h. The product was finally washed with ethanol several times, and UiO-66 nanoparticles were obtained."
+  },
+  {
+    "identifier": "1-s2.0-S0021979721000503-main",
+    "txt": "YhG74xEVi0-1-s2.0-S0021979721000503-main.txt",
+    "pdf": "Gcpfgv7B0O-1-s2.0-S0021979721000503-main.pdf",
+    "html": "ZmUbkG4qcE-1-s2.0-S0021979721000503-main.html",
+    "Reaction_Time": [
+      "24 h"
+    ],
+    "Reaction_Temperature": [
+      "80 °C"
+    ],
+    "Is_Not_Pure_UIO66": [],
+    "Metal_Source": [
+      {
+        "precursor_name": "ZrCl 4",
+        "amount": "0.54 mmol"
+      }
+    ],
+    "Solvent": [
+      {
+        "precursor_name": "DMF",
+        "amount": "15 mL"
+      }
+    ],
+    "Organic_Linker": [
+      {
+        "precursor_name": "H 2 BDC",
+        "amount": "0.75 mmol"
+      }
+    ],
+    "Modulator": [
+      {
+        "precursor_name": "HCl",
+        "amount": "1 mL"
+      }
+    ],
+    "paragraph": "UiO-66 was synthesized according to previous method reported by Katz [40]. In brief, 0.54 mmol of ZrCl 4 and 0.75 mmol of H 2 BDC were ultrasonically dissolved in 15 mL of DMF with 1 mL of HCl in a 40 mL Pyrex vial and heated at 80 °C for 24 h. The resulting solid was ﬁltered, washed with DMF followed by acetone, and then activated at 120 °C under vacuum for 24 h. The resultant UiO-66 (Fig. S1a) has the molecular formula Zr 6 ( l 3 -O) 4 ( l 3 -OH) 4 (BDC) 6 ."
+  },
+  {
+    "identifier": "c8dt00184g",
+    "txt": "kXncH6O1Db-c8dt00184g.txt",
+    "pdf": "Z29Y88vPdX-c8dt00184g.pdf",
+    "html": "Ozb76YrMOj-c8dt00184g.html",
+    "Reaction_Time": [
+      "24 h"
+    ],
+    "Reaction_Temperature": [
+      "120 °C"
+    ],
+    "Is_Not_Pure_UIO66": [],
+    "Metal_Source": [
+      {
+        "precursor_name": "ZrCl 4",
+        "amount": "0.050 g, 0.214 mmol"
+      }
+    ],
+    "Solvent": [
+      {
+        "precursor_name": "DMF",
+        "amount": "6 mL"
+      }
+    ],
+    "Organic_Linker": [
+      {
+        "precursor_name": "H 2 BDC",
+        "amount": "0.038 g, 0.229 mmol"
+      }
+    ],
+    "Modulator": [],
+    "paragraph": "UiO-66 was prepared following the procedure reported by Cavka et al.\n33 ZrCl 4 (0.050 g, 0.214 mmol) and H 2 BDC (0.038 g, 0.229 mmol) were dissolved in 6 mL of DMF. The mixture was transferred into a 10 mL Teflon-lined stainless-steel autoclave and was kept at 120 °C for 24 h. After cooling to room temperature, the solution was decanted and the product was washed with DMF and methanol three times. UiO-66 was finally obtained after drying at 373 K overnight (the yield: 17.4%).\nPVBA-UiO-66 were also synthesized using a similar procedure with the feed molar proportion of carboxyl groups of PVBA to the total carboxyl groups of 12%, 30%, 50%, 75% and 100%.\nThe yield is 17.1%, 13.0%, 9.2%, 8.2% and 6.4%, respectively."
+  },
+  {
+    "identifier": "geng-et-al-2022-mitigated-aging-in-a-defective-metal-organic-framework-pillared-polymer-of-an-intrinsic-porosity-hybrid",
+    "txt": "Uy3WCCPfxd-geng-et-al-2022-mitigated-aging-in-a-defective-metal-organic-framework-pillared-polymer-of-an-intrinsic-porosity-hybrid.txt",
+    "pdf": "RwAEFHuGTj-geng-et-al-2022-mitigated-aging-in-a-defective-metal-organic-framework-pillared-polymer-of-an-intrinsic-porosity-hybrid.pdf",
+    "html": "Vw2vHVFjid-geng-et-al-2022-mitigated-aging-in-a-defective-metal-organic-framework-pillared-polymer-of-an-intrinsic-porosity-hybrid.html",
+    "Reaction_Time": [
+      "72 h"
+    ],
+    "Reaction_Temperature": [
+      "120 °C"
+    ],
+    "Is_Not_Pure_UIO66": [],
+    "Metal_Source": [
+      {
+        "precursor_name": "ZrCl 4",
+        "amount": "862 mg, 3.7 mmol"
+      }
+    ],
+    "Solvent": [
+      {
+        "precursor_name": "H 2 O",
+        "amount": "0.2 mL, 11.1 mmol"
+      },
+      {
+        "precursor_name": "DMF",
+        "amount": "100 mL"
+      }
+    ],
+    "Organic_Linker": [
+      {
+        "precursor_name": "terephthalic acid (H 2 BDC",
+        "amount": "615 mg, 3.7 mmol"
+      }
+    ],
+    "Modulator": [],
+    "paragraph": "Synthesis of UiO-66 and Defective UiO-66-FA Nanoparticles. UiO-66 was fabricated following a previous report.\n30 ZrCl 4 (862 mg, 3.7 mmol), terephthalic acid (H 2 BDC, 615 mg, 3.7 mmol), and H 2 O (0.2 mL, 11.1 mmol) were dissolved in DMF (100 mL). The resulting mixture was transferred to a Teﬂon autoclave and maintained at 120 °C for 72 h after being stirred at room temperature for 30 min and sonicated for 1 h. After being cooled to room temperature, the resulting white powder was collected by centrifugation and washed with DMF and methanol. At last, the product was activated at 120 °C under vacuum for 24 h. The preparation of UiO-66-FA was similar to that of UiO-66 but additionally adding formic acid (FA) (14 mL, 100 mmol) to the abovementioned reaction mixture and without other modiﬁcations.\nOther UiO-66-FA-x nanoparticles, including UiO-66-FA-50, UiO-66FA-70, and UiO-66-FA-120, were synthesized by adding FA (50, 70, Scheme 1. Schematic of Hydrogen-Bond Network Directed Design of Defective MOF Pillared PIM-1 Hybrid Membranes Figure 1. (a) PXRD patterns, (b) partial region of PXRD patterns, (c) N 2 sorption isotherms measured at 77 K (inset: HK method-derived pore size distribution), and (d) CO 2 and N 2 sorption isotherms measured at 25 °C of pristine UiO-66 and defective UiO-66-FA nanoparticles.\nACS Sustainable Chemistry & Engineering pubs.acs.org/journal/ascecg Research Article https://doi.org/10.1021/acssuschemeng.1c08485 ACS Sustainable Chem. Eng. 2022, 10, 3643−3650 3644   \nand 120 mmol, respectively) to the reaction mixtures, where x represents the molar amount of FA."
+  },
+  {
+    "identifier": "c7nj00442g",
+    "txt": "rIpMeAw7qU-c7nj00442g.txt",
+    "pdf": "YGZGabLwZP-c7nj00442g.pdf",
+    "html": "rCiYTDFgWu-c7nj00442g.html",
+    "Reaction_Time": [
+      "48 h"
+    ],
+    "Reaction_Temperature": [
+      "120 1C"
+    ],
+    "Is_Not_Pure_UIO66": [],
+    "Metal_Source": [
+      {
+        "precursor_name": "ZrCl 4",
+        "amount": "106 mg"
+      }
+    ],
+    "Solvent": [
+      {
+        "precursor_name": "DMF",
+        "amount": "50 mL"
+      }
+    ],
+    "Organic_Linker": [
+      {
+        "precursor_name": "BDC",
+        "amount": "68 mg"
+      }
+    ],
+    "Modulator": [],
+    "paragraph": "UiO-66 was prepared following a modified procedure as described in the literature.\n26 In a typical synthetic process, 106 mg of ZrCl 4 and 68 mg of BDC were dissolved in 50 mL DMF and sealed in a stainless steel vessel with a Teflon liner.\nThen the solution was put into a preheated oven at 120 1C. After 48 h, the oven was naturally cooled to room temperature. The solid was filtered out, washed with DMF and absolute ethanol and then dried in air at 90 1C. UiO-66 was directly carbonized at 800 1C under a flow of nitrogen gas. The obtained solid was denoted as C-UiO-66-800. To prepare Zr-free-NPC-UiO-66-800, 50 mg of the NPC-UiO-66-800 powder was dispersed in 20 mL of 50% H 2 SO 4 and stirred at 80 1C for 6 h. Then the mixture was collected by centrifugation and washed with distilled water until the pH reached 7. Finally, Zr-free-NPC-UiO-66-800 was obtained by vacuum drying at 60 1C for 5 h."
+  },
+  {
+    "identifier": "1-s2.0-S1387700319301819-main",
+    "txt": "5yQfq6DVvo-1-s2.0-S1387700319301819-main.txt",
+    "pdf": "ib01ptxZxn-1-s2.0-S1387700319301819-main.pdf",
+    "html": "ahEEkbA2e6-1-s2.0-S1387700319301819-main.html",
+    "Reaction_Time": [
+      "24 h"
+    ],
+    "Reaction_Temperature": [
+      "120 °C"
+    ],
+    "Is_Not_Pure_UIO66": [],
+    "Metal_Source": [
+      {
+        "precursor_name": "ZrCl 4",
+        "amount": "116.6 mg, 0.5 mmol"
+      }
+    ],
+    "Solvent": [
+      {
+        "precursor_name": "DMF",
+        "amount": "25 mL"
+      }
+    ],
+    "Organic_Linker": [
+      {
+        "precursor_name": "H 2 BDC",
+        "amount": "83.1 mg, 0.5 mmol"
+      }
+    ],
+    "Modulator": [
+      {
+        "precursor_name": "acetic acid",
+        "amount": "500 μL"
+      }
+    ],
+    "paragraph": "In a typical synthesis, ZrCl 4 (116.6 mg, 0.5 mmol) and H 2 BDC (83.1 mg, 0.5 mmol) were added into 25 mL DMF. The above mixture was stirred for 30 min at room temperature, followed by adding 500 μL acetic acid. After stirring for another 30 min, the obtained homogeneous mixture was transferred to a 50 mL Teﬂon-lined autoclave and heated at 120 °C for 24 h. After cooling to room temperature, the whitecolor product was recovered by centrifugation, washed with DMF and anhydrous methanol three times respectively, and dried in a vacuum oven at 60 °C for 12 h."
+  },
+  {
+    "identifier": "bůžek-et-al-2018-zirconium-metal-organic-framework-uio-66-stability-in-an-aqueous-environment-and-its-relevance-for",
+    "txt": "50YJSVfjGO-bůžek-et-al-2018-zirconium-metal-organic-framework-uio-66-stability-in-an-aqueous-environment-and-its-relevance-for.txt",
+    "pdf": "XztT0V3LKm-bůžek-et-al-2018-zirconium-metal-organic-framework-uio-66-stability-in-an-aqueous-environment-and-its-relevance-for.pdf",
+    "html": "89Hz7ig0fn-bůžek-et-al-2018-zirconium-metal-organic-framework-uio-66-stability-in-an-aqueous-environment-and-its-relevance-for.html",
+    "Reaction_Time": [
+      "24 h"
+    ],
+    "Reaction_Temperature": [
+      "120 °C"
+    ],
+    "Is_Not_Pure_UIO66": [],
+    "Metal_Source": [
+      {
+        "precursor_name": "Zirconium chloride",
+        "amount": "106 mg, 0.455 mmol"
+      }
+    ],
+    "Solvent": [
+      {
+        "precursor_name": "DMF",
+        "amount": "20 mL"
+      }
+    ],
+    "Organic_Linker": [
+      {
+        "precursor_name": "terephthalic acid",
+        "amount": "75.6 mg, 0.455 mmol"
+      }
+    ],
+    "Modulator": [
+      {
+        "precursor_name": "acetic acid",
+        "amount": "2.5 mL"
+      }
+    ],
+    "paragraph": "Synthesis of UiO-66. UiO-66 was synthesized by the modiﬁed solvothermal procedure 16 using a ZrCl 4 /terephthalic acid molar ratio of 1:1. Zirconium chloride (106 mg, 0.455 mmol) was dissolved in DMF (20 mL) in a 40 mL Wheaton vial under sonication. Then, terephthalic acid (75.6 mg, 0.455 mmol) was added, followed by sonication to obtain a transparent solution. The solution was mixed with acetic acid (99.8%, 2.5 mL), and the vial was sealed. The crystallization was carried out in an oven at 120 °C for 24 h without stirring. The precipitate was separated by centrifugation (Hettich Rotina 35, 10 000 rpm, 5 min), washed four times with DMF and ﬁve times with acetone. The resulting white powder was air-dried overnight and activated at 90 °C under a dynamic vacuum for 24 h."
+  },
+  {
+    "identifier": "hu-et-al-2015-a-modulated-hydrothermal-(mht)-approach-for-the-facile-synthesis-of-uio-66-type-mofs",
+    "txt": "wvKgXNC15i-hu-et-al-2015-a-modulated-hydrothermal-(mht)-approach-for-the-facile-synthesis-of-uio-66-type-mofs.txt",
+    "pdf": "RhYmmPFX6J-hu-et-al-2015-a-modulated-hydrothermal-(mht)-approach-for-the-facile-synthesis-of-uio-66-type-mofs.pdf",
+    "html": "sKohVr229g-hu-et-al-2015-a-modulated-hydrothermal-(mht)-approach-for-the-facile-synthesis-of-uio-66-type-mofs.html",
+    "Reaction_Time": [
+      "24 h"
+    ],
+    "Reaction_Temperature": [],
+    "Is_Not_Pure_UIO66": [],
+    "Metal_Source": [
+      {
+        "precursor_name": "Zr(NO 3 ) 4",
+        "amount": "1.8 g, ∼5.2 mmol"
+      }
+    ],
+    "Solvent": [
+      {
+        "precursor_name": "water",
+        "amount": "50 mL"
+      }
+    ],
+    "Organic_Linker": [
+      {
+        "precursor_name": "organic ligand",
+        "amount": "5 mmol"
+      }
+    ],
+    "Modulator": [
+      {
+        "precursor_name": "acetic acid ",
+        "amount": ""
+      }
+    ],
+    "paragraph": "MHT Synthesis of UiO-66-Type MOFs. In a typical process, organic ligand (∼5 mmol) and Zr(NO 3 ) 4 (1.8 g, ∼5.2 mmol) were suspended in 50 mL of water/acetic acid mixed solvent with various ratios (Table S1 in the Supporting Information), and the reaction mixture was heated under reﬂux for 24 h to yield a powder product.\nThe product was soaked in anhydrous methanol for 3 days at room temperature, during which time the extract was decanted and fresh methanol was added every day. Then the sample was treated with anhydrous dichloromethane similarly for another 3 days. This process was carried out to wash out residual reagents in the pores. After removal of dichloromethane by decanting, the sample was dried under a dynamic vacuum at 120 °C for 24 h to yield the ﬁnal product with a yield of 63−95% based on the overall weight of ligand and metal salt."
+  },
+  {
+    "identifier": "wei-et-al-2021-nanofiber-air-filters-with-high-temperature-stability-and-superior-chemical-resistance-for-the-high",
+    "txt": "fO5Nn6XC3b-wei-et-al-2021-nanofiber-air-filters-with-high-temperature-stability-and-superior-chemical-resistance-for-the-high.txt",
+    "pdf": "CwilOUvkZ2-wei-et-al-2021-nanofiber-air-filters-with-high-temperature-stability-and-superior-chemical-resistance-for-the-high.pdf",
+    "html": "BZMM5L4hHV-wei-et-al-2021-nanofiber-air-filters-with-high-temperature-stability-and-superior-chemical-resistance-for-the-high.html",
+    "Reaction_Time": [
+      "6 h"
+    ],
+    "Reaction_Temperature": [
+      "120 °C"
+    ],
+    "Is_Not_Pure_UIO66": [],
+    "Metal_Source": [
+      {
+        "precursor_name": "ZrCl 4",
+        "amount": "1.087 g"
+      }
+    ],
+    "Solvent": [
+      {
+        "precursor_name": "DMF",
+        "amount": "100 mL"
+      }
+    ],
+    "Organic_Linker": [
+      {
+        "precursor_name": "PTA",
+        "amount": "0.664 g"
+      }
+    ],
+    "Modulator": [
+      {
+        "precursor_name": "acetic acid",
+        "amount": "15 mL"
+      }
+    ],
+    "paragraph": "2.2. Synthesis of UiO-66 MOFs. UiO-66 MOFs were prepared by a procedure with slight modiﬁcations.\n38 1.087 g of ZrCl 4 and 0.664 g of PTA were dissolved in 100 mL of DMF and 15 mL of acetic acid, respectively. Both solutions mixed together after stirred for 15 min, and then the mixed solution was stirred for 20 min. Finally, the solution was allowed to react in a microwave reactor at 120 °C for 6 h. Then, the product was activated with methanol for 48 h. UiO-66 was soaked in 100 mL of methanol for 24 h. Finally, UiO-66 was vacuum ﬁltered and dried at 85 °C for 10 h."
+  },
+  {
+    "identifier": "s10904-017-0709-3",
+    "txt": "JhyhOerK76-s10904-017-0709-3.txt",
+    "pdf": "oUo6agxUq3-s10904-017-0709-3.pdf",
+    "html": "GqxeOwDd76-s10904-017-0709-3.html",
+    "Reaction_Time": [
+      "24h"
+    ],
+    "Reaction_Temperature": [
+      "120°C"
+    ],
+    "Is_Not_Pure_UIO66": [],
+    "Metal_Source": [
+      {
+        "precursor_name": "zirconium (IV) chloride   (ZrCl 4 )",
+        "amount": "0.53g"
+      }
+    ],
+    "Solvent": [
+      {
+        "precursor_name": "DMF",
+        "amount": "30mL"
+      }
+    ],
+    "Organic_Linker": [
+      {
+        "precursor_name": "terephthalic acid",
+        "amount": "0.38g"
+      }
+    ],
+    "Modulator": [],
+    "paragraph": "UiO-66 was prepared according to the procedure reported  in previous studies [25, 36]. 0.53g of zirconium (IV) chloride   (ZrCl 4 ) was completely dissolved in 30mL of DMF at  room temperature and stirred vigorously until a clear solution was formed. 0.38g of terephthalic acid was added to  the homogenous solution and stirred for 1h. Subsequently,  the homogenous solution was transferred to a 50mL Teﬂonlined autoclave and was placed in a preheated oven to allow  crystal growth at 120°C for 24h. The product obtained was  collected by centrifuge and washed three times with DMF  and three times with chloroform under sonication for 10min  to remove the unreacted reactants. The solid was solvent  exchanged by soaking for 5days in 2 × 15 of chloroform followed by sonication for 10min. Finally the white powder was  dried at 100°C under dynamic vacuum for 24h to remove  the solvents from the pores.  NH 2 -UiO-66 was prepared in  accordance with the same procedure and using 2-aminoterephthalic acid (0.41g) instead of terephthalic acid."
+  },
+  {
+    "identifier": "c7qi00437k",
+    "txt": "cQHCiODgbU-c7qi00437k.txt",
+    "pdf": "WJ3Dt20nC5-c7qi00437k.pdf",
+    "html": "f1i4obOIe5-c7qi00437k.html",
+    "Reaction_Time": [
+      "24 h"
+    ],
+    "Reaction_Temperature": [
+      "120 °C"
+    ],
+    "Is_Not_Pure_UIO66": [],
+    "Metal_Source": [
+      {
+        "precursor_name": "ZrCl 4",
+        "amount": "0.317 g"
+      }
+    ],
+    "Solvent": [
+      {
+        "precursor_name": "DMF",
+        "amount": "30 mL"
+      }
+    ],
+    "Organic_Linker": [
+      {
+        "precursor_name": "H 2 BDC",
+        "amount": "0.226 g"
+      }
+    ],
+    "Modulator": [
+      {
+        "precursor_name": "acetic acid",
+        "amount": "2.5 mL"
+      }
+    ],
+    "paragraph": "The synthesis of the parent UiO-66 was carried out by dissolving 1.362 mmol of ZrCl 4 (0.317 g) and H 2 BDC (0.226 g) in 30 mL of DMF; 2.5 mL of acetic acid was then added to the solution. The obtained solution was loaded into a 100 mL Teflon-lined steel autoclave and then placed in a preheated oven at 120 °C for 24 h under static conditions. The UiO-66nTi MOFs (n represents the mass fraction of Ti 4+ ) were synthesized by following the same procedure but with varying amounts of Ti 4+ being added (titanium isopropoxide was used as the Ti 4+ precursor). The selected molar ratios of Ti/Zr were 5%, 10%, 15%, 20% and 30%. After crystallization, the white products were collected by centrifugation, thoroughly washed with DMF and methanol, and then dried overnight under vacuum at 60 °C."
+  },
+  {
+    "identifier": "1-s2.0-S002245962030030X-main",
+    "txt": "b7EpblEo7g-1-s2.0-S002245962030030X-main.txt",
+    "pdf": "6KGtrOSBKQ-1-s2.0-S002245962030030X-main.pdf",
+    "html": "EKk21vS72S-1-s2.0-S002245962030030X-main.html",
+    "Reaction_Time": [
+      "24 h"
+    ],
+    "Reaction_Temperature": [
+      "120  C"
+    ],
+    "Is_Not_Pure_UIO66": [],
+    "Metal_Source": [
+      {
+        "precursor_name": "ZrCl 4",
+        "amount": "348 mg"
+      }
+    ],
+    "Solvent": [
+      {
+        "precursor_name": "DMF (N,N-Dimethylformamide)",
+        "amount": "60 ml"
+      }
+    ],
+    "Organic_Linker": [
+      {
+        "precursor_name": "terephthalic acid (H 2 BDC)",
+        "amount": "249 mg"
+      }
+    ],
+    "Modulator": [],
+    "paragraph": "UiO-66 was prepared according to the reported solvothermal method [15,24]. Typically, 348 mg of ZrCl 4 and 249 mg of terephthalic acid (H 2 BDC) were ﬁrst added into 60 ml DMF (N,N-Dimethylformamide), and then sonicated for 0.5 h to completely dissolve the solid. The resulting solution was poured into a 100 ml Telfon-lined stainless steel autoclave, and then heated at 120  C for 24 h. After being cooled, the gained product was puriﬁed with DMF and methanol several times and ﬁnally dried at 120  C under vacuum for 24 h. UiO-66/GO was prepared via growing UiO-66 onto GO nanosheets. The preparation method is similar to that of UiO-66 except for adding GO in the precursor before hydrothermal treatment."
+  },
+  {
+    "identifier": "1-s2.0-S1387181119303191-main",
+    "txt": "9strTQl1G8-1-s2.0-S1387181119303191-main.txt",
+    "pdf": "NAJEPUzPXV-1-s2.0-S1387181119303191-main.pdf",
+    "html": "QqAUNb7A8g-1-s2.0-S1387181119303191-main.html",
+    "Reaction_Time": [
+      "36 h"
+    ],
+    "Reaction_Temperature": [
+      "120 °C"
+    ],
+    "Is_Not_Pure_UIO66": [],
+    "Metal_Source": [
+      {
+        "precursor_name": "ZrCl 4",
+        "amount": "0.265 g (1.14 mmol)"
+      }
+    ],
+    "Solvent": [
+      {
+        "precursor_name": "DMF",
+        "amount": "20 mL"
+      }
+    ],
+    "Organic_Linker": [
+      {
+        "precursor_name": "H 2 BDC",
+        "amount": "0.189 g (1.14 mmol)"
+      }
+    ],
+    "Modulator": [],
+    "paragraph": "In the preparation of UiO-66 [28,29], 0.265 g (1.14 mmol) ZrCl 4 and 0.189 g (1.14 mmol) H 2 BDC were dissoved in 20 mL of DMF, and then heated in a Teﬂon lined autoclave at 120 °C for 36 h. The as-obtained precipitates were centrifuged at 10,000 rpm, and immersed in methanol and THF for 3–5 h respectively, and then dried under vacuum."
+  },
+  {
+    "identifier": "niu-et-al-2024-modulating-the-electronic-states-of-pt-nanoparticles-on-reducible-metal-organic-frameworks-for-boosting",
+    "txt": "l0xvH5KZn0-niu-et-al-2024-modulating-the-electronic-states-of-pt-nanoparticles-on-reducible-metal-organic-frameworks-for-boosting.txt",
+    "pdf": "2NxOqPtMyv-niu-et-al-2024-modulating-the-electronic-states-of-pt-nanoparticles-on-reducible-metal-organic-frameworks-for-boosting.pdf",
+    "html": "9MNyRkcrrJ-niu-et-al-2024-modulating-the-electronic-states-of-pt-nanoparticles-on-reducible-metal-organic-frameworks-for-boosting.html",
+    "Reaction_Time": [
+      "16 h"
+    ],
+    "Reaction_Temperature": [
+      "120 °C"
+    ],
+    "Is_Not_Pure_UIO66": [],
+    "Metal_Source": [
+      {
+        "precursor_name": "ZrCl 4",
+        "amount": "0.167 g"
+      }
+    ],
+    "Solvent": [
+      {
+        "precursor_name": "N,N-dimethylformamide (DMF)",
+        "amount": "45 mL"
+      },
+      {
+        "precursor_name": "ethanol",
+        "amount": "45 mL"
+      }
+    ],
+    "Organic_Linker": [
+      {
+        "precursor_name": "terephthalic acid (H 2 BDC)",
+        "amount": "0.123 g"
+      }
+    ],
+    "Modulator": [
+      {
+        "precursor_name": "acetic acid",
+        "amount": "5 mL"
+      },
+      {
+        "precursor_name": "PVP",
+        "amount": "0.5 g"
+      }
+    ],
+    "paragraph": "2.1.2. Preparation of UiO-66. ZrCl 4 (0.167 g) and terephthalic acid (H 2 BDC) (0.123 g) were dissolved in 45 mL of a mixed solution of N,N-dimethylformamide (DMF) and ethanol (V DMF /V EtOH = 5:3). Then, acetic acid (5 mL) and PVP (MW = 55,000, 0.5 g) were added to the solution, followed by sonication for 10 min. The solution was then transferred into a 100 mL Teﬂon-lined stainless steel autoclave and then heated to 120 °C for 16 h. After cooling down to room temperature, the products were collected by centrifugation, washed three times with DMF to remove the excess reactants, and then washed with ethanol three times to remove DMF. Finally, the solid products were dried at 60 °C for 12 h."
+  },
+  {
+    "identifier": "PIIS2405844022002493",
+    "txt": "G9kSTsIlQY-PIIS2405844022002493.txt",
+    "pdf": "VyI1ViPaF3-PIIS2405844022002493.pdf",
+    "html": "6XppKR6qAr-PIIS2405844022002493.html",
+    "Reaction_Time": [
+      "overnight"
+    ],
+    "Reaction_Temperature": [
+      "120  C"
+    ],
+    "Is_Not_Pure_UIO66": [],
+    "Metal_Source": [
+      {
+        "precursor_name": "ZrCl4",
+        "amount": "0.7768 mg"
+      }
+    ],
+    "Solvent": [
+      {
+        "precursor_name": "DMF",
+        "amount": "20.0 mL"
+      }
+    ],
+    "Organic_Linker": [
+      {
+        "precursor_name": "BDC",
+        "amount": "0.5538 g"
+      }
+    ],
+    "Modulator": [],
+    "paragraph": "UiO-66 was synthesized by adding 0.7768 mg of ZrCl4 in 20.0 mL of DMF. Once the metal salt was completely dissolved, 0.5538 g of BDC was added to the solution. The solution was transferred into a 45 mL Teﬂonliner autoclave and heated to 120  C overnight. The mixture was let cool for a day before the ﬁltration. The ﬁne white powder was recovered and washed with DMF and methanol several times before drying overnight at 70  C. Before calcination, 1.000 g of as-made materials was stirred overnight in 20 mL of methanol and recovered by ﬁltration. After let dried, methanol-treated material was activated at 573 K for 12 h under ambient conditions."
+  },
+  {
+    "identifier": "1-s2.0-S1004954114001165-main",
+    "txt": "c6r5Vd9X9Q-1-s2.0-S1004954114001165-main.txt",
+    "pdf": "YIR3uA2S7T-1-s2.0-S1004954114001165-main.pdf",
+    "html": "51KnfBfzAS-1-s2.0-S1004954114001165-main.html",
+    "Reaction_Time": [
+      "24 h"
+    ],
+    "Reaction_Temperature": [
+      "393 K"
+    ],
+    "Is_Not_Pure_UIO66": [],
+    "Metal_Source": [
+      {
+        "precursor_name": "ZrCl 4",
+        "amount": "53 mg, 0.227 mmol"
+      }
+    ],
+    "Solvent": [
+      {
+        "precursor_name": "DMF",
+        "amount": "25 ml"
+      }
+    ],
+    "Organic_Linker": [
+      {
+        "precursor_name": "1,4-benzenedicarboxylic acid",
+        "amount": "34 mg, 0.227 mmol"
+      }
+    ],
+    "Modulator": [
+      {
+        "precursor_name": "benzoic acid",
+        "amount": "530 mg, 4.344 mmol"
+      }
+    ],
+    "paragraph": "UiO-66 was prepared with the procedure described by Cavka et al.\n[19]. Typ ically, ZrCl 4 (53 mg, 0.227 mmol), benzoic acid (530 mg, 4.344 mmol) and 1,4-benzenedicarboxylic acid (34 mg, 0.227 mmol) were dissolved in DMF (25 ml), and the solution was heated in an autoclave at 393 K for 24 h. Then the autoclave was cooled to room temperature. The ﬁltered cake was washed with DMF and CHCl 3 ,anddriedat room temperature under reduced pressure. For comparison, UiO-66 was also prepared without adding benzoic acid."
+  },
+  {
+    "identifier": "1-s2.0-S0925400516313417-main",
+    "txt": "EaIYJBpRz7-1-s2.0-S0925400516313417-main.txt",
+    "pdf": "Iw0OLRWJvt-1-s2.0-S0925400516313417-main.pdf",
+    "html": "W5RyIiNNaZ-1-s2.0-S0925400516313417-main.html",
+    "Reaction_Time": [
+      "8 h"
+    ],
+    "Reaction_Temperature": [
+      " 120 ◦ C"
+    ],
+    "Is_Not_Pure_UIO66": [],
+    "Metal_Source": [
+      {
+        "precursor_name": "ZrCl 4",
+        "amount": "15 mg, 0.066 mmol"
+      }
+    ],
+    "Solvent": [
+      {
+        "precursor_name": "DMF",
+        "amount": "4 mL"
+      }
+    ],
+    "Organic_Linker": [
+      {
+        "precursor_name": "H 2 BDC",
+        "amount": "39 mg, 0.24 mmol"
+      }
+    ],
+    "Modulator": [
+      {
+        "precursor_name": "acetic acid",
+        "amount": "300 ␮L"
+      }
+    ],
+    "paragraph": "The synthesis of UiO-66-NH 2 was according to a method reported in the literature with a slice of modiﬁcation [33].\nH 2 NH 2 BDC (43 mg, 0.24 mmol) and ZrCl 4 (15 mg, 0.066 mmol) were dissolved in 4 mL of DMF at room temperature.\nThe mixture was then ultrasonicated for 10 min and transferred into 10 mL of teﬂon lined stainless autoclaves.\nThen, acetic acid (300 ␮L) was added to the reaction mixture.\nThe solution was placed in a preheated oven at 120 ◦ C for 8 h to yield UiO-66-NH 2 .\nTo conﬁrm the admirable performance of UiO-66-NH 2 for signal source, the UiO-66 was served as control.\nMain synthetic conditions as above were used, except the H 2 N-BDC (43 mg, 0.24 mmol) was changed to H 2 BDC (39 mg, 0.24 mmol).\nThe obtained nanoparticles were ﬁltered and washed with solvents (3 × 10 mL ethanol and 3 × 10 mL double-distilled water) respectively.\nThe resulting yellow powder was dried in vacuum at ambient temperature for further use."
+  },
+  {
+    "identifier": "1-s2.0-S0021967312012162-main",
+    "txt": "GXStQr17A3-1-s2.0-S0021967312012162-main.txt",
+    "pdf": "fEPviDywF6-1-s2.0-S0021967312012162-main.pdf",
+    "html": "RmdAYm10n3-1-s2.0-S0021967312012162-main.html",
+    "Reaction_Time": [
+      "24 h"
+    ],
+    "Reaction_Temperature": [
+      "120 ◦ C"
+    ],
+    "Is_Not_Pure_UIO66": [],
+    "Metal_Source": [
+      {
+        "precursor_name": "ZrCl 4",
+        "amount": "0.080 g, 0.343 mmol"
+      }
+    ],
+    "Solvent": [
+      {
+        "precursor_name": "DMF",
+        "amount": "20 mL"
+      }
+    ],
+    "Organic_Linker": [
+      {
+        "precursor_name": "Terephthalic acid",
+        "amount": "0.057 g, 0.343 mmol"
+      }
+    ],
+    "Modulator": [
+      {
+        "precursor_name": "acetic acid",
+        "amount": "0.3 mL"
+      }
+    ],
+    "paragraph": "UIO-66 crystals were synthesized according to Schaate et al.\n[46].\nTypically, ZrCl 4 (0.080 g, 0.343 mmol) and 0.3 mL acetic acid were dissolved in 20 mL DMF in a Teﬂon-lined bomb under ultrasonication for 1 min.\nTerephthalic acid (0.057 g, 0.343 mmol) was then added to the clear solution.\nThe Teﬂon-lined bomb was sealed and placed in an oven at 120 ◦ C for 24 h under static conditions, and then cooled to room temperature.\nThe precipitates were isolated by centrifugation.\nThe solid was suspended in DMF (5 mL), and washed with DMF.\nAfter washing, the suspension was centrifuged and the solvent was decanted off.\nThis procedure was repeated three times.\nThe obtained particles were washed with ethanol (5 mL) in the same way as described for washing with DMF.\nFinally, the solid was dried at 60 ◦ C under reduced pressure."
+  },
+  {
+    "identifier": "1-s2.0-S0022286019306490-main",
+    "txt": "P3rbzPtNqN-1-s2.0-S0022286019306490-main.txt",
+    "pdf": "6rpPcN0CEi-1-s2.0-S0022286019306490-main.pdf",
+    "html": "t87btpyLuc-1-s2.0-S0022286019306490-main.html",
+    "Reaction_Time": [
+      "16 h"
+    ],
+    "Reaction_Temperature": [
+      "80  C"
+    ],
+    "Is_Not_Pure_UIO66": [],
+    "Metal_Source": [
+      {
+        "precursor_name": "ZrCl 4",
+        "amount": "0.125 g"
+      }
+    ],
+    "Solvent": [
+      {
+        "precursor_name": "N,Ndimethylformamide (DMF)",
+        "amount": "5 mL"
+      },
+      {
+        "precursor_name": "DMF",
+        "amount": "10 mL "
+      }
+    ],
+    "Organic_Linker": [
+      {
+        "precursor_name": "terephthalic acid (BDC)",
+        "amount": "0.123 g"
+      }
+    ],
+    "Modulator": [
+      {
+        "precursor_name": "HCl ",
+        "amount": "1 mL"
+      }
+    ],
+    "paragraph": "UiO-66 was synthesized by a solvothermal method according to the previous report [40] using the following procedure: 0.125 g of ZrCl 4 was dissolved in 5 mL of N,Ndimethylformamide (DMF) and 1 mL of HCl (37%), while 0.123 g of terephthalic acid (BDC) were dissolved in 10 mL of DMF (Scheme 2). The two solutions were mixed in a 25 mL Teﬂon lined autoclave and heated at 80  C for 16 h.\nThe resulting solid was collected by centrifugation at 5600 rpm for 15 min and then washed by DMF at room temperature. The particles were then dispersed and washed by DMF in order to remove the non-reacted BDC. The same procedure was repeated by acetone and methanol to remove the DMF solvent from the sample. Finally, the solid was dried at 80  C in a vacuum oven overnight."
+  },
+  {
+    "identifier": "ZHOU_2023_Plasma_Sci._Technol._25_085505",
+    "txt": "BmPgU76hw0-ZHOU_2023_Plasma_Sci._Technol._25_085505.txt",
+    "pdf": "6CJohXK0Sb-ZHOU_2023_Plasma_Sci._Technol._25_085505.pdf",
+    "html": "wBkL5C6BPh-ZHOU_2023_Plasma_Sci._Technol._25_085505.html",
+    "Reaction_Time": [
+      "24 h"
+    ],
+    "Reaction_Temperature": [
+      "120 °C"
+    ],
+    "Is_Not_Pure_UIO66": [],
+    "Metal_Source": [
+      {
+        "precursor_name": "ZrOCl 2 ·8H 2 O",
+        "amount": "0.1463 g"
+      }
+    ],
+    "Solvent": [
+      {
+        "precursor_name": "dimethylformamide (DMF)",
+        "amount": "50 ml"
+      }
+    ],
+    "Organic_Linker": [
+      {
+        "precursor_name": "terephthalic acid (HBDC)",
+        "amount": "0.1463 g"
+      }
+    ],
+    "Modulator": [],
+    "paragraph": "All chemicals and solvents were purchased from Aladdin Industrial Inc. (Shanghai, China) and used as received without further puriﬁcation. UiO-66 MOFs were prepared using a solvothermal method in accordance with [21, 22]. In a typical synthesis, 0.1463 g of ZrOCl 2 ·8H 2 O and 0.1463 g of terephthalic acid (HBDC) with a Zr/HBDC ratio ( f Zr/HBDC ) of 1:2 were dissolved in 50 ml dimethylformamide (DMF). The solution was then transferred to a 100 ml Teﬂon-lined autoclave, sealed and placed in a preheated oven at 120 °C for 24 h, after which it naturally cooled to room temperature. The resulting product was collected by centrifugation and washed three times with DMF to remove the unreacted terephthalic acid. The white powder was further washed with CH 3 OH to remove the DMF adsorbed in the pores of the product and dried at room temperature. Finally, the product was calcined at 373 K in a vacuum oven for 10 h."
+  },
+  {
+    "identifier": "d3dt02558f",
+    "txt": "U8ogjEdJrH-d3dt02558f.txt",
+    "pdf": "Z4ZRzIlaxt-d3dt02558f.pdf",
+    "html": "6rCfenq0EH-d3dt02558f.html",
+    "Reaction_Time": [
+      "6 hours"
+    ],
+    "Reaction_Temperature": [
+      "90 °C"
+    ],
+    "Is_Not_Pure_UIO66": [],
+    "Metal_Source": [
+      {
+        "precursor_name": "zirconium oxychloride octahydrate (ZrOCl 2 ·8H 2 O)",
+        "amount": "0.420 g, 1.3 mmol"
+      }
+    ],
+    "Solvent": [
+      {
+        "precursor_name": "N,N-dimethylformamide (DMF)",
+        "amount": "100 mL"
+      }
+    ],
+    "Organic_Linker": [
+      {
+        "precursor_name": "terephthalic acid (H 2 BDC)",
+        "amount": "1.00 g, 6 mmol"
+      }
+    ],
+    "Modulator": [
+      {
+        "precursor_name": "glacial acetic acid",
+        "amount": "40 mL"
+      }
+    ],
+    "paragraph": "UiO-66 was prepared using a previously reported procedure with slight modification.\n37,42 It was synthesized by dissolving terephthalic acid (H 2 BDC) (1.00 g, 6 mmol) and zirconium oxychloride octahydrate (ZrOCl 2 ·8H 2 O) (0.420 g, 1.3 mmol) in glacial acetic acid (40 mL) and N,N-dimethylformamide (DMF) (100 mL) in an oil bath at 90 °C and stirring for ten minutes until the solid powder was fully dissolved and it was allowed to stand at 90 °C for 6 hours. After cooling in air to room temperature, the resulting solid was filtered and washed with methanol at least three times and the complete solvent exchange was verified by TGA analysis with no weight loss between 100 and 150 °C. The obtained powder was finally dried overnight at 70 °C."
+  },
+  {
+    "identifier": "1-s2.0-S0926337320303301-main",
+    "txt": "1QbqkPk6Fq-1-s2.0-S0926337320303301-main.txt",
+    "pdf": "bh28TS4eRY-1-s2.0-S0926337320303301-main.pdf",
+    "html": "rdwhtcH7i1-1-s2.0-S0926337320303301-main.html",
+    "Reaction_Time": [
+      "24 h"
+    ],
+    "Reaction_Temperature": [
+      "120 °C"
+    ],
+    "Is_Not_Pure_UIO66": [],
+    "Metal_Source": [
+      {
+        "precursor_name": "ZrCl 4",
+        "amount": "0.0746 g"
+      }
+    ],
+    "Solvent": [
+      {
+        "precursor_name": "DMF",
+        "amount": "32.68 mL"
+      }
+    ],
+    "Organic_Linker": [
+      {
+        "precursor_name": "H 2 BTC",
+        "amount": "0.0532 g"
+      }
+    ],
+    "Modulator": [
+      {
+        "precursor_name": "acetic acid",
+        "amount": "7.32 mL"
+      }
+    ],
+    "paragraph": "The UiO-66 was synthesized by a modiﬁed method [32]. Firstly, 0.0746 g of ZrCl 4 and 0.0532 g of H 2 BTC were dissolved in 32.68 mL of DMF. After stirred for 30 min, 7.32 mL of acetic acid was added in the as-obtained solution and ultrasonicated at room temperature for 10 min. Next, the resulting suspension was sealed in 100 mL Teﬂonlined stainless-steel autoclave and put in an oven with a temperature of 120 °C for 24 h. After the autoclave was cooled down, the sample was ﬁltered oﬀ and washed with methanol for three times. Then, the asobtained solid was immersed in 150 mL of methanol for 12 h to remove the excess DMF and ﬁnally dried at 150 °C for 12 h."
+  },
+  {
+    "identifier": "s10337-018-3524-2",
+    "txt": "lEljOsiZvC-s10337-018-3524-2.txt",
+    "pdf": "Qa0fpn16FH-s10337-018-3524-2.pdf",
+    "html": "1gbBNRHGzu-s10337-018-3524-2.html",
+    "Reaction_Time": [
+      "24h"
+    ],
+    "Reaction_Temperature": [
+      "120°C"
+    ],
+    "Is_Not_Pure_UIO66": [],
+    "Metal_Source": [
+      {
+        "precursor_name": "zirconium tetrachloride",
+        "amount": "0.400g, 1.70mmol"
+      }
+    ],
+    "Solvent": [
+      {
+        "precursor_name": "DMF",
+        "amount": "40mL"
+      }
+    ],
+    "Organic_Linker": [
+      {
+        "precursor_name": "terephthalic  acid",
+        "amount": "0.285g"
+      }
+    ],
+    "Modulator": [
+      {
+        "precursor_name": "acetic acid",
+        "amount": "0.6mL"
+      }
+    ],
+    "paragraph": "Nanospherical UiO-66 was prepared by a modiﬁed synthesis method according to the previous literature [35], and  some steps were changed to obtain uniform nanoparticles.  Brieﬂy, zirconium tetrachloride (0.400g, 1.70mmol) and  0.6mL of the templating agent (acetic acid) were dissolved  in 40mL of DMF. After mixing evenly, 0.285g terephthalic  acid was added. Ultrasound was carried out for 5min to  make the solution uniform. The reaction solution was put  in an autoclave and heated at 120°C for 24h. The reaction  solution was centrifuged and the precipitate was washed  three times with DMF solvent to obtain a white crystalline  product. Then, the product was washed three times with  methanol and lyophilized for 20h. The obtained solid powder was ground and was then adhered to the treated end of    \n1055 A Nanospherical Metal–Organic Framework UiO-66 forSolid-Phase Microextraction ofPolycyclic… 1 3 the stainless steel wire with silicone sealant. The length of  the coating was controlled at about 3.5cm."
+  },
+  {
+    "identifier": "s11356-023-28789-y",
+    "txt": "RUIvRE2eWV-s11356-023-28789-y.txt",
+    "pdf": "DaghVKRPBo-s11356-023-28789-y.pdf",
+    "html": "jEjro7oXPM-s11356-023-28789-y.html",
+    "Reaction_Time": [
+      "24 h"
+    ],
+    "Reaction_Temperature": [
+      "120 °C"
+    ],
+    "Is_Not_Pure_UIO66": [],
+    "Metal_Source": [
+      {
+        "precursor_name": "zirconium tetrachloride",
+        "amount": "0.54 mmol"
+      }
+    ],
+    "Solvent": [
+      {
+        "precursor_name": "DMF",
+        "amount": "10 mL"
+      }
+    ],
+    "Organic_Linker": [
+      {
+        "precursor_name": " H 2 BDC",
+        "amount": "2.32 g"
+      }
+    ],
+    "Modulator": [
+      {
+        "precursor_name": "HCl",
+        "amount": ""
+      }
+    ],
+    "paragraph": "The synthesis of UiO-66 was carried by hydrothermal  method according to the procedure mentioned by Cavka  etal. (2008) with a small modiﬁcation. DMF and HCl were  taken in a 5:1 ratio v/v, and in this, 0.54 mmol of zirconium tetrachloride was dissolved. Another beaker was taken  that contained 2.32 g  H 2 BDC predissolved in 10 mL DMF.  The two beakers that contained the solutions of  ZrCl 4  and   H 2 BDC were then mixed with each other. In the resulting  mixture, the molar ratio of  ZrCl 4  and  H 2 BDC was maintained as 1:1.4. In this solution, HCl was used as modulating  agent which assists in enhancing the solubility of  ZrCl 4  in  DMF (Katz etal. 2013). The subsequent mixture was taken  in an autoclave and heated at 120 °C for 24 h. After that,  crystallisation was done out under static conditions. A ﬁne  white powder settles after few hours when the crystallisation process was completed. After centrifugation, and several times washing with DMF, the resulting solid (powder)  was then dried in a hot air oven at 110 °C."
+  },
+  {
+    "identifier": "armstrong-et-al-2015-uio-66-mof-and-poly(vinyl-cinnamate)-nanofiber-composite-membranes-synthesized-by-a-facile-three",
+    "txt": "OWTFnBRL7C-armstrong-et-al-2015-uio-66-mof-and-poly(vinyl-cinnamate)-nanofiber-composite-membranes-synthesized-by-a-facile-three.txt",
+    "pdf": "BOxrrYvIfU-armstrong-et-al-2015-uio-66-mof-and-poly(vinyl-cinnamate)-nanofiber-composite-membranes-synthesized-by-a-facile-three.pdf",
+    "html": "sinPh7oTN0-armstrong-et-al-2015-uio-66-mof-and-poly(vinyl-cinnamate)-nanofiber-composite-membranes-synthesized-by-a-facile-three.html",
+    "Reaction_Time": [
+      "24 h"
+    ],
+    "Reaction_Temperature": [
+      "120 °C"
+    ],
+    "Is_Not_Pure_UIO66": [],
+    "Metal_Source": [
+      {
+        "precursor_name": "ZrCl 4",
+        "amount": "0.357 g"
+      }
+    ],
+    "Solvent": [
+      {
+        "precursor_name": "dimethylformamide (DMF) ",
+        "amount": "21 mL"
+      }
+    ],
+    "Organic_Linker": [
+      {
+        "precursor_name": "terephthalic acid",
+        "amount": "0.254 g"
+      }
+    ],
+    "Modulator": [
+      {
+        "precursor_name": "acetic acid",
+        "amount": "8.6 mL"
+      }
+    ],
+    "paragraph": "UiO-66 Seed Synthesis. Solvothermal reactions were carried out in a Teﬂon lined autoclave by mixing 0.357 g of ZrCl 4 and 0.254 g of terephthalic acid in 21 mL of dimethylformamide (DMF) and 8.6 mL of acetic acid. The mixture solution was heated at 120 °C for 24 h, and then slowly cooled to room temperature yielding white crystals. The synthesized sample was obtained by ﬁltration, and dried in air for 24 h before use."
+  },
+  {
+    "identifier": "wang-et-al-2020-synthesis-of-uio-66-in-supercritical-co2-and-its-application-in-dye-adsorption",
+    "txt": "ACLFMEbpZf-wang-et-al-2020-synthesis-of-uio-66-in-supercritical-co2-and-its-application-in-dye-adsorption.txt",
+    "pdf": "ZAIHd522GF-wang-et-al-2020-synthesis-of-uio-66-in-supercritical-co2-and-its-application-in-dye-adsorption.pdf",
+    "html": "lBmlJVZnO4-wang-et-al-2020-synthesis-of-uio-66-in-supercritical-co2-and-its-application-in-dye-adsorption.html",
+    "Reaction_Time": [
+      "5 h"
+    ],
+    "Reaction_Temperature": [
+      "60 °C"
+    ],
+    "Is_Not_Pure_UIO66": [],
+    "Metal_Source": [
+      {
+        "precursor_name": "zirconium metal precursor",
+        "amount": "0.644 mmol"
+      }
+    ],
+    "Solvent": [
+      {
+        "precursor_name": "water ",
+        "amount": "0.4 mL"
+      },
+      {
+        "precursor_name": "DMF",
+        "amount": "0.5 mL"
+      }
+    ],
+    "Organic_Linker": [
+      {
+        "precursor_name": "terephthalic acid ",
+        "amount": ""
+      }
+    ],
+    "Modulator": [
+      {
+        "precursor_name": "acetic acid ",
+        "amount": "0.5 mL"
+      }
+    ],
+    "paragraph": "2.2. Synthesis of UiO-66 Crystal in Supercritical CO 2 .\nIn a typical setup, deionized water (0.4 mL), DMF (0.5 mL), acetic acid (0.5 mL), zirconium metal precursor (0.644 mmol), and a certain amount of terephthalic acid were mixed and put into a reaction kettle after hydrolysis. The reactor was heated to 60 °C and pressurized to 30 MPa and then depressurized after 5 h. The product was washed two times with DMF (10 mL) and absolute ethanol (10 mL), respectively, and dried at 60 °C for 16 h. Finally, a white powder of UiO-66 was obtained."
+  },
+  {
+    "identifier": "sannes-et-al-2023-quantification-of-linker-defects-in-uio-type-metal-organic-frameworks",
+    "txt": "FOetO5dARC-sannes-et-al-2023-quantification-of-linker-defects-in-uio-type-metal-organic-frameworks.txt",
+    "pdf": "i4G8rLrqWI-sannes-et-al-2023-quantification-of-linker-defects-in-uio-type-metal-organic-frameworks.pdf",
+    "html": "UgSlppABER-sannes-et-al-2023-quantification-of-linker-defects-in-uio-type-metal-organic-frameworks.html",
+    "Reaction_Time": [
+      "24 h"
+    ],
+    "Reaction_Temperature": [
+      "120 °C"
+    ],
+    "Is_Not_Pure_UIO66": [],
+    "Metal_Source": [
+      {
+        "precursor_name": "ZrCl 4",
+        "amount": "0.24 g"
+      }
+    ],
+    "Solvent": [
+      {
+        "precursor_name": "N,N-dimethylformamide (DMF)",
+        "amount": "40 mL"
+      }
+    ],
+    "Organic_Linker": [
+      {
+        "precursor_name": "1,4-benzenedicarboxylic acid",
+        "amount": "0.17 g"
+      }
+    ],
+    "Modulator": [
+      {
+        "precursor_name": "benzoic acid",
+        "amount": "1.88 g"
+      },
+      {
+        "precursor_name": "acetic acid",
+        "amount": "1.0 mL"
+      },
+      {
+        "precursor_name": "formic acid",
+        "amount": "0.6 mL"
+      }
+    ],
+    "paragraph": "Synthesis of UiO-66. The UiO-66 samples were synthesized using an already reported procedure.\n32 ZrCl 4 (0.24 g, 1 eqv.) and benzoic acid (1.88 g, 13 eqv.), acetic acid (1.0 mL, 17 eqv.), or formic acid (0.6 mL, 16 eqv.) were mixed in N,N-dimethylformamide (DMF) (40 mL, 500 eqv.) followed by addition of 1,4-benzenedicarboxylic acid (0.17 g, 1 eqv.). The solution was heated for 24 h at 120 °C with magnetic stirring before ﬁnally being ﬁltrated twice with 20 mL of hot DMF and three times with 20 mL of acetone. To remove any residual solvents, the UiO-66 samples were ﬁltrated continuously overnight using a Soxhlet extractor ﬁlled with acetone."
+  },
+  {
+    "identifier": "1-s2.0-S1385894720328096-main",
+    "txt": "WBjup6bBvo-1-s2.0-S1385894720328096-main.txt",
+    "pdf": "RPphi21eY6-1-s2.0-S1385894720328096-main.pdf",
+    "html": "MhSbznJKh1-1-s2.0-S1385894720328096-main.html",
+    "Reaction_Time": [
+      "24 h"
+    ],
+    "Reaction_Temperature": [
+      "393.15 K"
+    ],
+    "Is_Not_Pure_UIO66": [],
+    "Metal_Source": [
+      {
+        "precursor_name": "ZrCl 4",
+        "amount": "15 mM"
+      }
+    ],
+    "Solvent": [
+      {
+        "precursor_name": "DMF",
+        "amount": "155 mL"
+      }
+    ],
+    "Organic_Linker": [
+      {
+        "precursor_name": "H 2 BDC",
+        "amount": "15 mM"
+      }
+    ],
+    "Modulator": [],
+    "paragraph": "The MOFs were prepared using the reported hydrothermal method with a little modiﬁcation[46–49]. For the synthesis of UiO-66, 15 mM of ZrCl 4 and 15 mM of H 2 BDC was ultrasonically dissolved in 155 mL of DMF. Then, the mixture was poured into a 250 mL Telfon-lined autoclave, which then was placed into an oven at 393.15 K for 24 h. The obtained precipitate was washed three times with DMF and then three times with ethanol through being resuspended and centrifuged by using a centrifuge (9000 rpm for 15 min). The precipitate was then dried at 353.15 K under vacuum for 20 h. At last, the dried samples were ground and stored. Diﬀerent kind of linkers and modulators, as shown in L. Wang, et al.\nChemical Engineering Journal 405 (2021) 126681 2   \nTable 1, were used to make the two groups of UiO-66 type MOFs which would have diﬀerent defects and surface area[46,47,50,51]."
+  },
+  {
+    "identifier": "s11356-020-08381-4",
+    "txt": "VxDXfKF2jO-s11356-020-08381-4.txt",
+    "pdf": "zmjcaHbqUO-s11356-020-08381-4.pdf",
+    "html": "MBmX2AS6ml-s11356-020-08381-4.html",
+    "Reaction_Time": [
+      "24 h"
+    ],
+    "Reaction_Temperature": [
+      "120 °C"
+    ],
+    "Is_Not_Pure_UIO66": [],
+    "Metal_Source": [
+      {
+        "precursor_name": "ZrCl 4",
+        "amount": "0.080 g"
+      }
+    ],
+    "Solvent": [
+      {
+        "precursor_name": "DMF",
+        "amount": "20-mL"
+      }
+    ],
+    "Organic_Linker": [
+      {
+        "precursor_name": "H 2 BDC",
+        "amount": "0.057 g"
+      }
+    ],
+    "Modulator": [
+      {
+        "precursor_name": "Acetic acid",
+        "amount": "0.7 mL"
+      }
+    ],
+    "paragraph": "The synthesis method of UiO-66 is according to the reference (Wu et al. 2013). 0.080 g ZrCl 4 and 0.057 g H 2 BDC we re dissolved in 20-mL DMF by using ultrasound for about 5 min. Acetic acid of 0.7 mL was then added dropwise into the solution and ultrasonically dispersed for about 5 min. The mixed solution was kept in a preheated oven at 120 °C for 24 h. The precipitate was separated through centrifugation.\nThe precipitate powder was washed three times with DMF and methanol (Cmarik et al. 2012). Then, it was dried at 65 °C overnight."
+  },
+  {
+    "identifier": "oh-et-al-2022-surface-charge-directed-efficient-and-selective-catalytic-activities-of-porous-m-uio-66-composites-(m-pt",
+    "txt": "M2hhM9VzPs-oh-et-al-2022-surface-charge-directed-efficient-and-selective-catalytic-activities-of-porous-m-uio-66-composites-(m-pt.txt",
+    "pdf": "wdzk35Rr7B-oh-et-al-2022-surface-charge-directed-efficient-and-selective-catalytic-activities-of-porous-m-uio-66-composites-(m-pt.pdf",
+    "html": "VYfgTIn4t2-oh-et-al-2022-surface-charge-directed-efficient-and-selective-catalytic-activities-of-porous-m-uio-66-composites-(m-pt.html",
+    "Reaction_Time": [
+      "2 h"
+    ],
+    "Reaction_Temperature": [
+      "120 °C"
+    ],
+    "Is_Not_Pure_UIO66": [],
+    "Metal_Source": [
+      {
+        "precursor_name": "ZrCl 4",
+        "amount": "20.04 mg, 0.086 mmol"
+      }
+    ],
+    "Solvent": [
+      {
+        "precursor_name": "dimethylformamide (DMF",
+        "amount": "2.5 mL"
+      }
+    ],
+    "Organic_Linker": [
+      {
+        "precursor_name": "1,4-benzenedicarboxylic acid (H 2 BDC",
+        "amount": "14.29 mg, 0.086 mmol"
+      }
+    ],
+    "Modulator": [
+      {
+        "precursor_name": "acetic acid",
+        "amount": "0.5 mL"
+      }
+    ],
+    "paragraph": "Preparation of UiO-66. Solutions of ZrCl 4 (20.04 mg, 0.086 mmol) and 1,4-benzenedicarboxylicacid (H 2 BDC, 14.29 mg, 0.086 mmol) were dissolved in dimethylformamide (DMF; 2.5 mL), respectively. Then, 0.5 mL of acetic acid was added to the DMF solution containing H 2 BDC. The resulting solution was added to the DMF solution containing ZrCl 4 . The resulting mixture was placed in an oil bath (120 °C) for 2 h. After 2 h, the resulting product was isolated and subsequently washed two times with DMF (1.0 mL) and methanol (1.0 mL) via centrifugation−redispersion cycles. The isolated product was dried under vacuum for 45 min."
+  },
+  {
+    "identifier": "1-s2.0-S0022459620300360-main",
+    "txt": "MNuf2wXpe8-1-s2.0-S0022459620300360-main.txt",
+    "pdf": "PnyjDJxiL5-1-s2.0-S0022459620300360-main.pdf",
+    "html": "adhUJrfD0q-1-s2.0-S0022459620300360-main.html",
+    "Reaction_Time": [
+      "24 h"
+    ],
+    "Reaction_Temperature": [
+      "120  C"
+    ],
+    "Is_Not_Pure_UIO66": [],
+    "Metal_Source": [
+      {
+        "precursor_name": "ZrCl 4",
+        "amount": "0.466 g (2 mmol)"
+      }
+    ],
+    "Solvent": [
+      {
+        "precursor_name": "DMF",
+        "amount": "30 mL"
+      },
+      {
+        "precursor_name": "DMF",
+        "amount": "30 mL "
+      }
+    ],
+    "Organic_Linker": [
+      {
+        "precursor_name": "H 2 BDC",
+        "amount": "0.332 g (2 mmol)"
+      }
+    ],
+    "Modulator": [
+      {
+        "precursor_name": "acetic acid",
+        "amount": "8 mL"
+      }
+    ],
+    "paragraph": "2.2.1. Synthesis of UiO-66-NDC 0.466 g (2 mmol) ZrCl 4 and 8 mL acetic acid were dissolved in 30 mL DMF with stir for 15 min, 0.432 g (2 mmol) 1,4-NDC was dissolved in 30 mL DMF with stir for 15 min. After the complete dissolution of the reagents, the DMF solution of 1,4-NDC was slowly dropped into the DMF solution of ZrCl 4 by stirring treatment to obtain a clear solution. Then, the mixture was placed in a 100 mL Teﬂon-lined stainless steel autoclave and heated at 120  C for 24 h. After cooled to room temperature, the precipitate was separated from the liquid by centrifugation, and washed several times with DMF and CH 2 Cl 2 . Finally, the product was dried overnight at room temperature.\n2.2.2. Synthesis of UiO-66 According to the above method, the only difference is to replace the ligand 1,4-NDC with 0.332 g (2 mmol) of H 2 BDC."
+  },
+  {
+    "identifier": "kaur-et-al-2023-surface-and-diffusion-characteristics-of-nanoporous-uio-66-pineapple-peel-derived-carbon-composites-for",
+    "txt": "RzzT4uV3vz-kaur-et-al-2023-surface-and-diffusion-characteristics-of-nanoporous-uio-66-pineapple-peel-derived-carbon-composites-for.txt",
+    "pdf": "OXbQnXqhPJ-kaur-et-al-2023-surface-and-diffusion-characteristics-of-nanoporous-uio-66-pineapple-peel-derived-carbon-composites-for.pdf",
+    "html": "vA3JKnzdlh-kaur-et-al-2023-surface-and-diffusion-characteristics-of-nanoporous-uio-66-pineapple-peel-derived-carbon-composites-for.html",
+    "Reaction_Time": [
+      "15 min"
+    ],
+    "Reaction_Temperature": [
+      "normal temperature"
+    ],
+    "Is_Not_Pure_UIO66": [],
+    "Metal_Source": [
+      {
+        "precursor_name": "ZrCl 4",
+        "amount": "466 mg"
+      }
+    ],
+    "Solvent": [
+      {
+        "precursor_name": "DMF",
+        "amount": "15 mL, 20 mL"
+      }
+    ],
+    "Organic_Linker": [
+      {
+        "precursor_name": "H 2 BDC",
+        "amount": "465 mg"
+      }
+    ],
+    "Modulator": [
+      {
+        "precursor_name": "HCl",
+        "amount": "3 mL"
+      }
+    ],
+    "paragraph": "2.2. Synthesis of UiO-66 (Zr-MOF). The UiO-66 was prepared as per our previous published report 24 using single step procedure under normal temperature and pressure conditions. Brieﬂy, 466 mg of ZrCl 4 was dissolved in 3 mL of HCl/15 mL of DMF solution and stirred for 15 min. In addition, 465 mg of H 2 BDC was dissolved in 20 mL of DMF and was stirred for 15 min. After that these two solutions were mixed and stirred, precipitates were collected via centrifugation and washed thoroughly with DMF, DI, and ethanol followed by drying at 60 °C under vacuum for about 24 h."
+  },
+  {
+    "identifier": "mao-et-al-2019-dispersive-solid-phase-extraction-using-microporous-sorbent-uio-66-coupled-to-gas-chromatography-tandem",
+    "txt": "TCacOSPTau-mao-et-al-2019-dispersive-solid-phase-extraction-using-microporous-sorbent-uio-66-coupled-to-gas-chromatography-tandem.txt",
+    "pdf": "2oSqCmjPfb-mao-et-al-2019-dispersive-solid-phase-extraction-using-microporous-sorbent-uio-66-coupled-to-gas-chromatography-tandem.pdf",
+    "html": "Tt6Wtt0pIk-mao-et-al-2019-dispersive-solid-phase-extraction-using-microporous-sorbent-uio-66-coupled-to-gas-chromatography-tandem.html",
+    "Reaction_Time": [
+      "24 h"
+    ],
+    "Reaction_Temperature": [
+      "120 °C "
+    ],
+    "Is_Not_Pure_UIO66": [],
+    "Metal_Source": [
+      {
+        "precursor_name": "Zirconium chloride",
+        "amount": "0.18 g"
+      }
+    ],
+    "Solvent": [
+      {
+        "precursor_name": "DMF ",
+        "amount": "2 mL"
+      },
+      {
+        "precursor_name": "DMF",
+        "amount": "2 mL"
+      },
+      {
+        "precursor_name": "DMF",
+        "amount": "6 mL "
+      }
+    ],
+    "Organic_Linker": [
+      {
+        "precursor_name": "terephthalic acid",
+        "amount": "0.127 g"
+      }
+    ],
+    "Modulator": [
+      {
+        "precursor_name": "ammonia aqueous",
+        "amount": "0.065 mL"
+      }
+    ],
+    "paragraph": "Synthesis of UiO-66. UiO-66 was synthesized according to the previously reported method with some modiﬁcation.\n37 Zirconium chloride (0.18 g) was dissolved in 2 mL of DMF by stirring for 30 min. In another beaker, 0.127 g of terephthalic acid was dissolved in 2 mL of DMF by stirring for 15 min; 0.065 mL of ammonia aqueous (2 mol L −1 ) was then added. The terephthalic acid solution was slowly added to the dissolved zirconium chloride, and then, 6 mL of DMF was added and stirred for 20 min. After this, the mixture was transferred to a 15 mL Teﬂon liner stainless steel autoclave tube and placed in an oven at 120 °C for 24 h. The ﬁnal products were separated by centrifugation (9000g for 3 min), washed with DMF, activated by methanol exchange (immersing in methanol for 12 h at room temperature and repeating the procedure three times), and then dried under a vacuum at 100 °C overnight."
+  },
+  {
+    "identifier": "goda-et-al-2019-zirconium-oxide-sulfate-carbon-(zroso4-c)-derived-from-carbonized-uio-66-for-selective-production-of",
+    "txt": "IvMOMdqRZn-goda-et-al-2019-zirconium-oxide-sulfate-carbon-(zroso4-c)-derived-from-carbonized-uio-66-for-selective-production-of.txt",
+    "pdf": "oxSZd3KBxJ-goda-et-al-2019-zirconium-oxide-sulfate-carbon-(zroso4-c)-derived-from-carbonized-uio-66-for-selective-production-of.pdf",
+    "html": "KdYb9AXAX1-goda-et-al-2019-zirconium-oxide-sulfate-carbon-(zroso4-c)-derived-from-carbonized-uio-66-for-selective-production-of.html",
+    "Reaction_Time": [
+      "24 h"
+    ],
+    "Reaction_Temperature": [
+      "120 °C"
+    ],
+    "Is_Not_Pure_UIO66": [],
+    "Metal_Source": [
+      {
+        "precursor_name": "ZrOCl 2",
+        "amount": "750 mg"
+      }
+    ],
+    "Solvent": [
+      {
+        "precursor_name": "DMF",
+        "amount": "90 mL"
+      }
+    ],
+    "Organic_Linker": [
+      {
+        "precursor_name": "terephthalic acid",
+        "amount": "740 mg"
+      }
+    ],
+    "Modulator": [
+      {
+        "precursor_name": "glacial acetic acid",
+        "amount": "4 mL"
+      }
+    ],
+    "paragraph": "Synthesis of UiO-66 and ZrOSO 4 @C. ZrOCl 2 (750 mg), terephthalic acid (740 mg), and glacial acetic acid (4 mL) were dissolved in DMF (90 mL). The mixture was subjected to ultrasonication for 30 min before transferring into a Te ﬂon-lined stainless steel autoclave (100 mL) for heating at 120 °C for 24 h. The product, UiO-66, was washed three times using DMF (3 × 30 mL) and ethanol (3 × 30 mL) before drying overnight."
+  },
+  {
+    "identifier": "1598545",
+    "txt": "Fv6PqiRedl-1598545.txt",
+    "pdf": "Z9E8usEzKY-1598545.pdf",
+    "html": "QNnQ8uQkin-1598545.html",
+    "Reaction_Time": [
+      "overnight"
+    ],
+    "Reaction_Temperature": [
+      "353 K"
+    ],
+    "Is_Not_Pure_UIO66": [],
+    "Metal_Source": [
+      {
+        "precursor_name": "ZrCl 4",
+        "amount": "0.625 g"
+      }
+    ],
+    "Solvent": [
+      {
+        "precursor_name": "N, N'-dimethylformamide (DMF",
+        "amount": "75 mL"
+      }
+    ],
+    "Organic_Linker": [
+      {
+        "precursor_name": "benzene-1,4-dicarboxylic acid (H 2 BDC",
+        "amount": "0.615 g"
+      }
+    ],
+    "Modulator": [
+      {
+        "precursor_name": "HCl",
+        "amount": "5 mL"
+      }
+    ],
+    "paragraph": "UiO-67 and UiO-66 were synthesized and puriﬁed according to published procedures [43].\nUiO-66, Zr 6 O 4 (OH) 4 (BDC) 6 , was synthesized as follows: ZrCl 4 (0.625 g) and benzene-1,4-dicarboxylic acid (H 2 BDC, 0.615 g) were fully dissolved in a mixed solution of N, N'-dimethylformamide (DMF, 75 mL) and concentrated HCl (5 mL).\nThe obtained solution, sealed in a 100 mL jar, was heated at 353 K overnight, followed by cooling down to the ambient temperature.\nThe resulted white powders were then ﬁltered and puriﬁed with DMF and ethanol several times.\nUiO-67, Zr 6 O 4 (OH) 4 (BPDC) 6 , was synthesized as follows: ZrCl 4 (0.536 g) was fully dissolved in a mixed solution of DMF (40 mL) and concentrated HCl (4 mL).\nThe biphenyl-4,4 0 -dicarboxylate (H 2 BPDC, 0.72 g) was fully dissolved in DMF (80 mL).\nThe obtained heterogeneous solutions were combined in a 200 mL jar and heated at 353 K overnight.\nThe resulting solid was then puriﬁed with DMF twice and with acetone three times using a centrifuge at 10,000 rpm.\nZeolite-13X was purchased from UOP (Honeywell Instruments, USA)."
+  },
+  {
+    "identifier": "s10562-015-1659-4",
+    "txt": "gehc6NU7Ka-s10562-015-1659-4.txt",
+    "pdf": "SViPdBcWPg-s10562-015-1659-4.pdf",
+    "html": "wvoWaV6nC9-s10562-015-1659-4.html",
+    "Reaction_Time": [
+      "2 h"
+    ],
+    "Reaction_Temperature": [
+      "100 °C"
+    ],
+    "Is_Not_Pure_UIO66": [],
+    "Metal_Source": [
+      {
+        "precursor_name": "ZrCl 4",
+        "amount": "500 mg, 2.16 mmol"
+      }
+    ],
+    "Solvent": [
+      {
+        "precursor_name": "DMF",
+        "amount": "20 mL"
+      },
+      {
+        "precursor_name": "DMF",
+        "amount": "40 mL"
+      }
+    ],
+    "Organic_Linker": [
+      {
+        "precursor_name": "1,4-benzenedicarboxylate (BDC)",
+        "amount": "492 mg, 3 mmol"
+      }
+    ],
+    "Modulator": [
+      {
+        "precursor_name": "HCl",
+        "amount": "4 mL"
+      }
+    ],
+    "paragraph": "The UiO-66 was prepared according to the procedure reported by Michael [34]. ZrCl 4 (500 mg, 2.16 mmol) was dispersed in HCl (4 mL)/DMF (20 mL) to give a clear solution under ultrasonic. Then, 1,4-benzenedicarboxylate (BDC) (492 mg, 3 mmol) dispersed in 40 mL DMF was added into the above solution. Finally, the mixed solution was placed into the microwave oven and irradiated at 100 °C for 2 h. After centrifugation, the obtained UiO-66 was washed two times with water and dried in vacuum at 150 °C overnight."
+  },
+  {
+    "identifier": "1-s2.0-S1385894716304995-main",
+    "txt": "cnFeAD4qqW-1-s2.0-S1385894716304995-main.txt",
+    "pdf": "o8s2MaRlrx-1-s2.0-S1385894716304995-main.pdf",
+    "html": "HxkWvnAqy0-1-s2.0-S1385894716304995-main.html",
+    "Reaction_Time": [
+      "24 h"
+    ],
+    "Reaction_Temperature": [
+      "180 °C"
+    ],
+    "Is_Not_Pure_UIO66": [],
+    "Metal_Source": [
+      {
+        "precursor_name": "ZrCl 4",
+        "amount": "1.129 g"
+      }
+    ],
+    "Solvent": [
+      {
+        "precursor_name": "DMF",
+        "amount": "27.04 g"
+      }
+    ],
+    "Organic_Linker": [
+      {
+        "precursor_name": "TPA",
+        "amount": "1.626 g"
+      }
+    ],
+    "Modulator": [
+      {
+        "precursor_name": "HCl ",
+        "amount": "1.009 g"
+      }
+    ],
+    "paragraph": "The pristine UiO-66 and the functionalized UiO-66 with free – COOH (named UiO-66-COOH) were synthesized by conventional electric heating, following a protocol previously reported [46].\nThe detailed process for UiO-66synthesis is as follows: ZrCl 4 (1.129 g), TPA (1.626 g), HCl (1.009 g), and DMF (27.04 g) were mixed in a beaker. Then, the mixture, with a molar ratio of 1:2:2:76 (ZrCl 4 :TPA:HCl:DMF) was transferred to a 100 mL Teﬂon-lined autoclave and heated at 180 °C in an electric oven for 24 h. The solid product was recovered by ﬁltration, washed with DMF, and dried (24 h, 30 °C) under vacuum."
+  },
+  {
+    "identifier": "1-s2.0-S0927775719312506-main",
+    "txt": "4p6hv2fsvV-1-s2.0-S0927775719312506-main.txt",
+    "pdf": "V0LDewIjba-1-s2.0-S0927775719312506-main.pdf",
+    "html": "WSKTD3jCPl-1-s2.0-S0927775719312506-main.html",
+    "Reaction_Time": [
+      "24 h"
+    ],
+    "Reaction_Temperature": [
+      "120 °C"
+    ],
+    "Is_Not_Pure_UIO66": [],
+    "Metal_Source": [
+      {
+        "precursor_name": "ZrCl 4",
+        "amount": "69.9 mg"
+      }
+    ],
+    "Solvent": [
+      {
+        "precursor_name": "DMF",
+        "amount": "20 mL"
+      }
+    ],
+    "Organic_Linker": [
+      {
+        "precursor_name": "H 2 BDC",
+        "amount": "49.8 mg"
+      }
+    ],
+    "Modulator": [
+      {
+        "precursor_name": "HCl",
+        "amount": "0.1 mL"
+      },
+      {
+        "precursor_name": "HAc",
+        "amount": "0.5 mL"
+      }
+    ],
+    "paragraph": "69.9 mg ZrCl 4 , 49.8 mg H 2 BDC and 20 mL DMF were mixed together and the solution was sonicated for 10 min. Later, 0.1 mL HCl and 0.5 mL HAc were sequentially added in the mixture solution, then, stirred and placed in a 100 mL Teﬂon-lined hydrothermal reaction kettle, and the hydrothermal reaction kettle was placed in an oven at 120 °C for 24 h, and then cooled down. After that, the resultant solid (UiO-66) was separated by centrifugation, washed alternately with methanol and DMF several times. Finally, it was dried overnight at 80 °C."
+  },
+  {
+    "identifier": "s11356-017-9946-9",
+    "txt": "VMGQa8kVpz-s11356-017-9946-9.txt",
+    "pdf": "4Ima3bGzgo-s11356-017-9946-9.pdf",
+    "html": "PdgrOCSbcl-s11356-017-9946-9.html",
+    "Reaction_Time": [
+      "24 h"
+    ],
+    "Reaction_Temperature": [
+      "120 °C"
+    ],
+    "Is_Not_Pure_UIO66": [],
+    "Metal_Source": [
+      {
+        "precursor_name": "ZrCl 4",
+        "amount": "0.40 g, 1.71 mmol"
+      }
+    ],
+    "Solvent": [
+      {
+        "precursor_name": "DMF",
+        "amount": "45 mL"
+      },
+      {
+        "precursor_name": "DMF",
+        "amount": "15 mL"
+      }
+    ],
+    "Organic_Linker": [
+      {
+        "precursor_name": "H 2 BDC",
+        "amount": "0.28 g, 1.71 mmol"
+      }
+    ],
+    "Modulator": [],
+    "paragraph": "UiO-66 was prepared based on the procedure reported by Cavka et al. (2008). The ZrCl 4 (0.40 g, 1.71 mmol) and H 2 BDC (0.28 g, 1.71 mmol) were separately dissolved in 45, 15 mL DMF by sonication for 25 min. Then the abovementioned two solutions were mixed and transferred into Teflon-lined steel autoclaves, then heated in a preheated oven at 120 °C for 24 h. The reagents were cooled to room temperature and isolated by centrifugation. The precipitates were successively washed with 40 mL of DMF and methanol for three times, respectively. During each process, the UiO-66 power was immersed in solvent at room temperature for 12 h.\nFinally, the solid was dried at 150 °C under vacuum for 24 h."
+  },
+  {
+    "identifier": "d0nj02594a",
+    "txt": "sgACg8UIq9-d0nj02594a.txt",
+    "pdf": "oJFMjuBybu-d0nj02594a.pdf",
+    "html": "dKYXbUlN3r-d0nj02594a.html",
+    "Reaction_Time": [
+      "24 h"
+    ],
+    "Reaction_Temperature": [
+      "120 °C"
+    ],
+    "Is_Not_Pure_UIO66": [],
+    "Metal_Source": [
+      {
+        "precursor_name": "ZrCl 4",
+        "amount": "0.080 g, 0.343 mmol"
+      }
+    ],
+    "Solvent": [
+      {
+        "precursor_name": "DMF",
+        "amount": "20 mL"
+      }
+    ],
+    "Organic_Linker": [
+      {
+        "precursor_name": "benzene-1,4-dicarboxylic acid",
+        "amount": "0.057 g, 0.343 mmol"
+      }
+    ],
+    "Modulator": [
+      {
+        "precursor_name": "acetic acid (AcOH",
+        "amount": "0.7 mL"
+      }
+    ],
+    "paragraph": "In order to obtain UiO-66, ZrCl 4 (0.080 g, 0.343 mmol) and the linker precursor, benzene-1,4-dicarboxylic acid (0.057 g, 0.343 mmol), in an equivalent molar ratio were dissolved in 20 mL of DMF in a 120 mL Teflon-capped glass jar by using ultrasound for about 1 min. 0.7 mL of acetic acid (AcOH, acting as a modulator) was then added into the solution and dispersed by ultrasound for about 1 min. The tightly capped jars were kept in an oven at 120 1C under static conditions for 24 h. White precipitates were produced and were isolated by centrifugation after cooling down to room temperature."
+  },
+  {
+    "identifier": "chen-et-al-2017-adsorption-behaviors-of-organic-micropollutants-on-zirconium-metal-organic-framework-uio-66-analysis-of",
+    "txt": "iAS9eZMuyW-chen-et-al-2017-adsorption-behaviors-of-organic-micropollutants-on-zirconium-metal-organic-framework-uio-66-analysis-of.txt",
+    "pdf": "j7559ZgAH5-chen-et-al-2017-adsorption-behaviors-of-organic-micropollutants-on-zirconium-metal-organic-framework-uio-66-analysis-of.pdf",
+    "html": "jR027wK9o5-chen-et-al-2017-adsorption-behaviors-of-organic-micropollutants-on-zirconium-metal-organic-framework-uio-66-analysis-of.html",
+    "Reaction_Time": [
+      "24 h"
+    ],
+    "Reaction_Temperature": [
+      "120 °C"
+    ],
+    "Is_Not_Pure_UIO66": [],
+    "Metal_Source": [
+      {
+        "precursor_name": "ZrCl 4",
+        "amount": "0.053 g, 0.227 mmol"
+      }
+    ],
+    "Solvent": [
+      {
+        "precursor_name": "N,N-dimethylformamide (DMF)",
+        "amount": "24.9 g, 340 mmol"
+      }
+    ],
+    "Organic_Linker": [
+      {
+        "precursor_name": "1,4-benzenedicarboxylic acid (H 2 BDC)",
+        "amount": "0.034 g, 0.227 mmol"
+      }
+    ],
+    "Modulator": [],
+    "paragraph": "2.2. Synthesis of UiO-66. The UiO-66 sorbent was synthesized by reported method.\n2 An amount of 0.053 g of ZrCl 4 (0.227 mmol) was dissolved in 24.9 g of N,N-dimethylformamide (DMF) (340 mmol) with ultrasound, and then 0.034 g of 1,4-benzenedicarboxylic acid (H 2 BDC) (0.227 mmol) was added to the above solution evenly. The reaction solution was transferred to a 50 mL vessel placed in an oven at 120 °C for 24 h. White precipitation was obtained and washed."
+  },
+  {
+    "identifier": "1-s2.0-S0021967314016082-main",
+    "txt": "PUoRTpzs8e-1-s2.0-S0021967314016082-main.txt",
+    "pdf": "NqpDFHMYci-1-s2.0-S0021967314016082-main.pdf",
+    "html": "pUIxlimACE-1-s2.0-S0021967314016082-main.html",
+    "Reaction_Time": [
+      "16 h"
+    ],
+    "Reaction_Temperature": [
+      "120 ◦ C"
+    ],
+    "Is_Not_Pure_UIO66": [],
+    "Metal_Source": [
+      {
+        "precursor_name": "ZrCl 4",
+        "amount": "0.932 g"
+      }
+    ],
+    "Solvent": [
+      {
+        "precursor_name": "DMF",
+        "amount": "24 mL"
+      }
+    ],
+    "Organic_Linker": [
+      {
+        "precursor_name": "terephthalic acid",
+        "amount": "1.32 g"
+      }
+    ],
+    "Modulator": [
+      {
+        "precursor_name": "hydrochloric acid",
+        "amount": "0.665 mL"
+      }
+    ],
+    "paragraph": "UiO-66 was synthesized according to the reported procedure [40]: 0.932 g of ZrCl 4 , 1.32 g of terephthalic acid, and 0.665 mL of concentrated hydrochloric acid were mixed with 24 mL of DMF in a Teﬂon-lined bomb, followed by ultrasonic treatment for 5 min.\nThe bomb was then sealed, placed in an oven, and heated at 120 ◦ C for 16 h.\nAfter cooling down to room temperature, the mixture was centrifuged and the white solid precipitate was collected.\nThe resulting solid product was washed three times sequentially with DMF and acetone, and then dried at 60 ◦ C under reduced pressure for 10 h."
+  },
+  {
+    "identifier": "1-s2.0-S1226086X22006542-main",
+    "txt": "umGqr2fVvM-1-s2.0-S1226086X22006542-main.txt",
+    "pdf": "fg8m17oQTy-1-s2.0-S1226086X22006542-main.pdf",
+    "html": "KZDeKcVZeM-1-s2.0-S1226086X22006542-main.html",
+    "Reaction_Time": [
+      "one day"
+    ],
+    "Reaction_Temperature": [
+      "120 °C"
+    ],
+    "Is_Not_Pure_UIO66": [],
+    "Metal_Source": [
+      {
+        "precursor_name": "ZrCl 4",
+        "amount": "33.4 mg"
+      }
+    ],
+    "Solvent": [
+      {
+        "precursor_name": "DMF ",
+        "amount": "10 mL "
+      }
+    ],
+    "Organic_Linker": [
+      {
+        "precursor_name": "H 2 BDC",
+        "amount": "25 mg"
+      }
+    ],
+    "Modulator": [
+      {
+        "precursor_name": "CH 3 COOH",
+        "amount": "0.7 mL"
+      }
+    ],
+    "paragraph": "UiO-66 was synthesized as follows[32]: 33.4 mg ZrCl 4 and 25 mg H 2 BDC in 10 mL DMF were stirred for 1 h. Then 0.7 mL of CH 3 COOH was added to the above solution and ultrasonicated for 15 min to disperse the solution. The obtained solution was placed in a 20 mL Teﬂon-lined autoclave reactor and kept at 120 °C for one day. After the reaction was completed, the resulted solution was cooled down to room temperature. Finally, the solid white powder was collected by centrifugation (8000 rpm for 10 min) and washed with DMF and acetone three times to remove impurities, then dried under the vacuum condition at 120 °C overnight to obtain UiO-66."
+  },
+  {
+    "identifier": "1-s2.0-S138589471830531X-main",
+    "txt": "3vJghGZRUb-1-s2.0-S138589471830531X-main.txt",
+    "pdf": "6M1ZHuW6KW-1-s2.0-S138589471830531X-main.pdf",
+    "html": "D1Ob8GT0U9-1-s2.0-S138589471830531X-main.html",
+    "Reaction_Time": [
+      "24 h"
+    ],
+    "Reaction_Temperature": [
+      "120 °C"
+    ],
+    "Is_Not_Pure_UIO66": [],
+    "Metal_Source": [
+      {
+        "precursor_name": "ZrCl 4",
+        "amount": "125 mg, 0.54 mmol"
+      }
+    ],
+    "Solvent": [
+      {
+        "precursor_name": "DMF",
+        "amount": "15 mL"
+      }
+    ],
+    "Organic_Linker": [
+      {
+        "precursor_name": "BDC",
+        "amount": "123 mg, 0.75 mmol"
+      }
+    ],
+    "Modulator": [
+      {
+        "precursor_name": "HCl",
+        "amount": "1.00 mL"
+      }
+    ],
+    "paragraph": "UiO-66 and UiO-66-NH 2 were prepared according to published procedures [42], without signiﬁcant modiﬁcation. An 8-dram vial was loaded with ZrCl 4 (125 mg, 0.54 mmol), DMF (15 mL), concentrated HCl (1.00 mL), and the ligands BDC (123 mg, 0.75 mmol) or BDC-NH 2 (134 mg, 0.75 mmol). The mixture was sonicated for 60 min, before being heated at 120 °C for 24 h. The resultant solid was then ﬁltered, and washed ﬁ rst with DMF (4 × 5 mL), and then with EtOH (4 × 5 mL) for several hours to remove all residual solvent. The resultant solid was freeze-dried for further characterization and adsorption experiments."
+  },
+  {
+    "identifier": "1-s2.0-S016943322030982X-main",
+    "txt": "4edZeoCP8A-1-s2.0-S016943322030982X-main.txt",
+    "pdf": "AEKB8nbKcl-1-s2.0-S016943322030982X-main.pdf",
+    "html": "cDXozw9TB1-1-s2.0-S016943322030982X-main.html",
+    "Reaction_Time": [
+      "24 h"
+    ],
+    "Reaction_Temperature": [
+      "120 °C"
+    ],
+    "Is_Not_Pure_UIO66": [],
+    "Metal_Source": [
+      {
+        "precursor_name": "ZrCl 4",
+        "amount": "0.5826 g (2.5 mmol)"
+      }
+    ],
+    "Solvent": [
+      {
+        "precursor_name": "DMF",
+        "amount": "80 mL"
+      }
+    ],
+    "Organic_Linker": [
+      {
+        "precursor_name": "PTA",
+        "amount": "0.415 g (2.5 mmol)"
+      }
+    ],
+    "Modulator": [
+      {
+        "precursor_name": "benzoic acid",
+        "amount": "6.106 g (50 mmol) "
+      },
+      {
+        "precursor_name": "acetic acid",
+        "amount": "5 mL"
+      }
+    ],
+    "paragraph": "UiO-66-NH 2 and UiO-66 were synthesized using the hydrothermal method, with a little modiﬁcation based on the previous study [28].\n6.106 g (50 mmol) of benzoic acid, 0.453 g (2.5 mmol) of 2-amino terephthalic acid, 5 mL of acetic acid, and 0.5826 g (2.5 mmol) of ZrCl 4 were added to 80 mL of DMF. Then, the mixture solutions were stirred with a magnetic stirrer for 4 h at room temperature. Finally, the mixture solutions were transferred to a Teﬂon reactor and heated at 120 °C for 24 h in an oven. When the temperature cooled to room temperature, the yellow solid products were collected using centrifugation and washed three times with methanol and DMF. The resulting UiO-66-NH 2 sample was dried in a vacuum-drying oven at 70 °C for 12 h. UiO-66 was synthesized using a similar process except 0.415 g (2.5 mmol) of PTA was used instead of 2-amino terephthalic acid."
+  },
+  {
+    "identifier": "d2me00032f",
+    "txt": "g4pXe0LsnT-d2me00032f.txt",
+    "pdf": "i7qJTQSKDx-d2me00032f.pdf",
+    "html": "ifCHdpsQL7-d2me00032f.html",
+    "Reaction_Time": [
+      "24 hours"
+    ],
+    "Reaction_Temperature": [
+      "120 °C"
+    ],
+    "Is_Not_Pure_UIO66": [],
+    "Metal_Source": [
+      {
+        "precursor_name": "zirconium tetrachloride",
+        "amount": "0.240 g"
+      }
+    ],
+    "Solvent": [
+      {
+        "precursor_name": "N,Ndimethylformamide (DMF)",
+        "amount": "60 mL"
+      }
+    ],
+    "Organic_Linker": [
+      {
+        "precursor_name": "terephthalic acid",
+        "amount": "0.171 g"
+      }
+    ],
+    "Modulator": [],
+    "paragraph": "UiO-66 was synthesized by a solvothermal process modified from our report.\n43 Briefly, zirconium tetrachloride (0.240 g) and terephthalic acid (0.171 g) were dissolved in 60 mL N,Ndimethylformamide (DMF) at room temperature. MOF precipitation can be seen after being heated at 120 °C for 24 hours. Afterward, we removed possible coordinated DMF molecules by solvent exchange with ethanol (20 mL) twice for 6 to 12 hours. As-received UiO-66 was obtained after suction filtration for 15 to 30 minutes. On the other hand, terephthalic acid was replaced with 2-aminoterephthalic acid to obtain UiO-66-NH 2 , followed by the same process as UiO-66 synthesis."
+  },
+  {
+    "identifier": "s10967-021-08116-w",
+    "txt": "yIyX3WwUQC-s10967-021-08116-w.txt",
+    "pdf": "L9xASez2A4-s10967-021-08116-w.pdf",
+    "html": "bn9GIeEz3B-s10967-021-08116-w.html",
+    "Reaction_Time": [
+      "24h"
+    ],
+    "Reaction_Temperature": [
+      "120°C"
+    ],
+    "Is_Not_Pure_UIO66": [],
+    "Metal_Source": [
+      {
+        "precursor_name": "  ZrCl 4",
+        "amount": "1.059g"
+      }
+    ],
+    "Solvent": [
+      {
+        "precursor_name": "DMF",
+        "amount": "100ml"
+      }
+    ],
+    "Organic_Linker": [
+      {
+        "precursor_name": " H 2 BDC",
+        "amount": "0.755g"
+      }
+    ],
+    "Modulator": [
+      {
+        "precursor_name": "acetic acid glacial",
+        "amount": "60ml"
+      }
+    ],
+    "paragraph": "UiO-66 Octahedrons were synthesized by solvothermal  method:1.059g   ZrCl 4  and 0.755g  H 2 BDC were dissolved  in 100ml DMF with a continuous stirring for 1h and then  60ml acetic acid glacial was added dropwise to adjust the  shape of UiO-66. The solution was transferred into a Teflon-lined stainless steel reactor, followed by being heated  at 120°C for 24h. The product was washed several times  with DMF and methanol. Finally, the UiO-66 samples were  obtained after dried in oven at 80°C overnight."
+  },
+  {
+    "identifier": "subudhi-et-al-2019-hpw-anchored-uio-66-metal-organic-framework-a-promising-photocatalyst-effective-toward-tetracycline",
+    "txt": "DIugl0oeAm-subudhi-et-al-2019-hpw-anchored-uio-66-metal-organic-framework-a-promising-photocatalyst-effective-toward-tetracycline.txt",
+    "pdf": "Uz1bJF078x-subudhi-et-al-2019-hpw-anchored-uio-66-metal-organic-framework-a-promising-photocatalyst-effective-toward-tetracycline.pdf",
+    "html": "DTqWgQd7ag-subudhi-et-al-2019-hpw-anchored-uio-66-metal-organic-framework-a-promising-photocatalyst-effective-toward-tetracycline.html",
+    "Reaction_Time": [
+      "24 h"
+    ],
+    "Reaction_Temperature": [
+      "120 °C"
+    ],
+    "Is_Not_Pure_UIO66": [],
+    "Metal_Source": [
+      {
+        "precursor_name": "ZrCl 4",
+        "amount": "1.631 g, 7 mmol"
+      }
+    ],
+    "Solvent": [
+      {
+        "precursor_name": "DMF",
+        "amount": "40 mL"
+      },
+      {
+        "precursor_name": "DMF",
+        "amount": "40 mL"
+      }
+    ],
+    "Organic_Linker": [
+      {
+        "precursor_name": "H 2 BDC",
+        "amount": "1.163 g, 7 mmol"
+      }
+    ],
+    "Modulator": [],
+    "paragraph": "3.1.1. Synthesis of UiO-66. UiO-66 was synthesized by a reported solvothermal method 43 with slight modiﬁcation. In a typical synthesis, both ZrCl 4 (1.631 g, 7 mmol) and H 2 BDC (1.163 g, 7 mmol) were dissolved separately in 40 mL of a DMF solution and stirred for 30 min, and then the ZrCl 4 −DMF solution was transferred into the H 2 BDC− DMF solution and stirred for 30 min. The so-formed mixed solution is then transferred to a 100 mL Teﬂon-lined stainless-steel autoclave. The autoclave was sealed and subjected to hydrothermal treatment in a hotair oven at 120 °C for 24 h. After cooling naturally to room temperature, the sample was isolated by centrifugation, and the residuals DMF and H 2 BDC were removed from the crystalline pores by subsequent rinsing with methanol several times. Then it was allowed to soak in methanol for 3 days and isolated by centrifugation, followed by drying under vacuum (100 °C, 12 h), and the ﬁnal obtained white sample was named UiO-66."
+  },
+  {
+    "identifier": "s11164-018-3374-4",
+    "txt": "xK2mAErPHQ-s11164-018-3374-4.txt",
+    "pdf": "sooP9uxYo2-s11164-018-3374-4.pdf",
+    "html": "51gCnUpkfc-s11164-018-3374-4.html",
+    "Reaction_Time": [
+      "24 h"
+    ],
+    "Reaction_Temperature": [
+      "393 K"
+    ],
+    "Is_Not_Pure_UIO66": [],
+    "Metal_Source": [
+      {
+        "precursor_name": "ZrCl 4",
+        "amount": "0.227 mmol"
+      }
+    ],
+    "Solvent": [
+      {
+        "precursor_name": "DMF",
+        "amount": "340 mmol"
+      }
+    ],
+    "Organic_Linker": [
+      {
+        "precursor_name": "H 2 BDC",
+        "amount": "0.227 mmol"
+      }
+    ],
+    "Modulator": [],
+    "paragraph": "Zr-terephthalate metal–organic framework (UiO-66) was synthesized based on the procedure reported by Zlotea et al. [26] with minor modiﬁcation. ZrCl 4 (0.227 mmol) and H 2 BDC (0.227 mmol) were mixed in DMF (340 mmol) at room temperature, and heated under static conditions in a preheated oven at 393 K for 24 h. After the solvothermal reaction, the resulting crystallized solid phase was ﬁltered, washed with DMF, and dried in an oven at 393 K for 12 h."
+  },
+  {
+    "identifier": "jodłowski-et-al-2020-cracking-the-chloroquine-conundrum-the-application-of-defective-uio-66-metal-organic-framework",
+    "txt": "biNZL4nuCQ-jodłowski-et-al-2020-cracking-the-chloroquine-conundrum-the-application-of-defective-uio-66-metal-organic-framework.txt",
+    "pdf": "ZHgPRislX7-jodłowski-et-al-2020-cracking-the-chloroquine-conundrum-the-application-of-defective-uio-66-metal-organic-framework.pdf",
+    "html": "dv8WsZFnc6-jodłowski-et-al-2020-cracking-the-chloroquine-conundrum-the-application-of-defective-uio-66-metal-organic-framework.html",
+    "Reaction_Time": [
+      "20 h"
+    ],
+    "Reaction_Temperature": [
+      "220 °C"
+    ],
+    "Is_Not_Pure_UIO66": [],
+    "Metal_Source": [
+      {
+        "precursor_name": "ZrCl 4",
+        "amount": "1 mmol"
+      }
+    ],
+    "Solvent": [
+      {
+        "precursor_name": "DMF",
+        "amount": "6 mL"
+      }
+    ],
+    "Organic_Linker": [
+      {
+        "precursor_name": "H 2 BDC",
+        "amount": "2 mmol"
+      }
+    ],
+    "Modulator": [
+      {
+        "precursor_name": "concentrated HCl",
+        "amount": "0.16 mL"
+      }
+    ],
+    "paragraph": "Syntheses. A series of UiO-66 with varying defect concentrations was synthesized according to the method previously described in the literature, 29 with some modiﬁcations. The defect concentration in UiO-66 X samples (X, vol % HCl; 25, 50) was achieved by adding 10 or 20 mL of concentrated HCl acid (36−38%) to 2.53 mmol ZrCl 4 and subsequently adding DMF to achieve 40 mL of total solution. To obtain complete dissolution of MOF precursors, the mixture was then sonicated in an ultrasound bath for 30 min. In the next step, 2.53 mmol H 2 BDC was added to the mixture and the volume was adjusted to 80 mL total solution. The ﬁnal mixture was then sonicated in an ultrasonic bath for 30 min and subsequently transferred to Teﬂon liners and placed in an oven at 120 °C for 24 h. Finally, the asreceived samples were washed three times with fresh DMF and ACS Applied Materials & Interfaces www.acsami.org Research Article https://dx.doi.org/10.1021/acsami.0c21508 ACS Appl. Mater. Interfaces 2021, 13, 312−323 313   \nmethanol and then centrifuged (4000 rpm, 10 min). The washed UiO-66 samples were then activated in a vacuum drier at 110 °C overnight. The samples were denoted UiO-66 12.5% and UiO-66 25%. The reference UiO-66 sample (“ideal” UiO-66 structure; Figure S1B) was synthesized according to the procedure previously described elsewhere.\n30 In brief, 1 mmol ZrCl 4 and 2 mmol H 2 BDC were dissolved in 6 mL of DMF and subsequently 0.16 mL of concentrated HCl was added to the mixture. To completely dissolve all reagents, the resulting mixture was sonicated in an ultrasonic bath for 30 min.\nThe mixed solution was then placed in an oven at 220 °C for 20 h.\nThe washing and activation procedures were similar to those for UiO66 X samples."
+  },
+  {
+    "identifier": "c7fd00012j",
+    "txt": "4WYrpsKUGt-c7fd00012j.txt",
+    "pdf": "FqWXVwErra-c7fd00012j.pdf",
+    "html": "EWitDswDVf-c7fd00012j.html",
+    "Reaction_Time": [
+      "24 h"
+    ],
+    "Reaction_Temperature": [
+      "150  C "
+    ],
+    "Is_Not_Pure_UIO66": [],
+    "Metal_Source": [
+      {
+        "precursor_name": "ZrOCl 2 $8H 2 O ",
+        "amount": "0.31 mmol"
+      }
+    ],
+    "Solvent": [
+      {
+        "precursor_name": "N,N-dimethylacetamide (DMA) ",
+        "amount": "3 mL"
+      }
+    ],
+    "Organic_Linker": [
+      {
+        "precursor_name": "H 2 BDC ",
+        "amount": "0.31 mmol"
+      }
+    ],
+    "Modulator": [
+      {
+        "precursor_name": "formic acid",
+        "amount": "1.2 mL"
+      }
+    ],
+    "paragraph": "UiO-66 was synthesized according to the procedure described by Van Der Voort et al.\n47 In a Pyrex tube, ZrOCl 2 $8H 2 O (0.31 mmol) and H 2 BDC (0.31 mmol) were Paper Faraday Discussions This journal is © The Royal Society of Chemistry 2017 Faraday Discuss.,2017,201,145–161 | 147 Published on 13 June 2017. Downloaded by Beihang University on 5/8/2024 5:01:15 AM.   View Article Online    \ndissolved in formic acid (1.2 mL) and N,N-dimethylacetamide (DMA) (3 mL). The samples were degassed, sealed and heated at 150  C for 24 h. Aerwards, the white crystalline powders were separated by ltration. In order to remove the unreacted organic linker, the residue was stirred at room temperature in N,Ndimethylformamide (DMF) and in methanol for 12 and 24 h, respectively. Hereaer, the sample was ltered and the microcrystalline powder was dried at 65  C under vacuum for 24 h."
+  },
+  {
+    "identifier": "chuang-et-al-2020-redox-hopping-and-electrochemical-behaviors-of-metal-organic-framework-thin-films-fabricated-by",
+    "txt": "WPmyZmD4QP-chuang-et-al-2020-redox-hopping-and-electrochemical-behaviors-of-metal-organic-framework-thin-films-fabricated-by.txt",
+    "pdf": "aA4PVxxEcV-chuang-et-al-2020-redox-hopping-and-electrochemical-behaviors-of-metal-organic-framework-thin-films-fabricated-by.pdf",
+    "html": "hySZd2pxue-chuang-et-al-2020-redox-hopping-and-electrochemical-behaviors-of-metal-organic-framework-thin-films-fabricated-by.html",
+    "Reaction_Time": [
+      "2 h",
+      "20 h"
+    ],
+    "Reaction_Temperature": [
+      "130 °C",
+      "room temperature"
+    ],
+    "Is_Not_Pure_UIO66": [],
+    "Metal_Source": [
+      {
+        "precursor_name": "zirconium propoxide solution",
+        "amount": "43 μL"
+      }
+    ],
+    "Solvent": [
+      {
+        "precursor_name": "DMF",
+        "amount": "4.2 mL "
+      }
+    ],
+    "Organic_Linker": [
+      {
+        "precursor_name": "H 2 BDC ",
+        "amount": "49 mg"
+      }
+    ],
+    "Modulator": [
+      {
+        "precursor_name": "acetic acid",
+        "amount": "2.4 mL"
+      }
+    ],
+    "paragraph": "2.2. Synthesis of UiO-66 Nanocrystals. UiO-66 nanocrystals with defective sites were synthesized at room temperature by fol lowing the procedure reported previously.\n46,53 Concisely, 43 μL of zirconium propoxide solution (70 wt % in 1-propanol), 2.4 mL of acetic acid, and 4.2 mL of DMF were mixed in a scintillation vial (20 mL) sealed with a poly(tetraﬂuoroethylene) (PTFE)-lined cap and sonicated for 1 min. Afterward, the mixture was placed in an oven at 130 °C for 2 h. After cooling down the obtained solution to room temperature, 49 mg of H 2 BDC and a magnetic stir bar were added into the solution. The obtained mixture was stirred at 1000 rpm at room temperature and kept for 20 h. The resulting solid was thereafter washed with 10 mL of DMF three times and then 10 mL of acetone three times by centrifugation consecutively, with immersion in acetone for 2 h, overnight, and 2 h during each time of washing to ensure the complete solvent exchange, respectively. The UiO-66 nanocrystals with defective sites were eventually obtained after drying the resulting solid in a vacuum oven at 80 ° C overnight."
+  },
+  {
+    "identifier": "1-s2.0-S0016236118312341-main",
+    "txt": "JFZDm0I8aG-1-s2.0-S0016236118312341-main.txt",
+    "pdf": "vaihdVjUoE-1-s2.0-S0016236118312341-main.pdf",
+    "html": "SnVJZ6KUcR-1-s2.0-S0016236118312341-main.html",
+    "Reaction_Time": [
+      "24 h"
+    ],
+    "Reaction_Temperature": [
+      "120 °C"
+    ],
+    "Is_Not_Pure_UIO66": [],
+    "Metal_Source": [
+      {
+        "precursor_name": "ZrCl4",
+        "amount": "190 mg, 0.8 mmol"
+      }
+    ],
+    "Solvent": [
+      {
+        "precursor_name": "DMF",
+        "amount": "82 mL"
+      }
+    ],
+    "Organic_Linker": [
+      {
+        "precursor_name": "BDC",
+        "amount": "133 mg, 0.8 mmol"
+      }
+    ],
+    "Modulator": [],
+    "paragraph": "UiO-66 was synthesized according to reported method with a slight modiﬁcation [33]. In a typical synthesis, ZrCl4 (190 mg, 0.8 mmol) and BDC (133 mg, 0.8 mmol) were dissolved in DMF (82 mL) under the continuous stirring for 60 min and ultrasonic treatment for 20 min.\nFollowing that, the mixed solution was placed into a 150 mL Teﬂonlined stainless steel autoclave and heated at 120 °C for 24 h. The solid products were collected by centrifugation and wash three times with DMF and methanol to remove the residual reactant and exchange the DMF. The resulting UiO-66 samples were dried at 60 °C overnight."
+  },
+  {
+    "identifier": "liu-et-al-2018-metal-organic-framework-nanocomposite-thin-films-with-interfacial-bindings-and-self-standing-robustness",
+    "txt": "yHnC1jt7DS-liu-et-al-2018-metal-organic-framework-nanocomposite-thin-films-with-interfacial-bindings-and-self-standing-robustness.txt",
+    "pdf": "bDTf6vdkPe-liu-et-al-2018-metal-organic-framework-nanocomposite-thin-films-with-interfacial-bindings-and-self-standing-robustness.pdf",
+    "html": "b70AeeheSB-liu-et-al-2018-metal-organic-framework-nanocomposite-thin-films-with-interfacial-bindings-and-self-standing-robustness.html",
+    "Reaction_Time": [
+      "24 h"
+    ],
+    "Reaction_Temperature": [
+      "120 °C"
+    ],
+    "Is_Not_Pure_UIO66": [],
+    "Metal_Source": [
+      {
+        "precursor_name": "ZrCl 4",
+        "amount": "1.165 g, 5 mmol"
+      }
+    ],
+    "Solvent": [
+      {
+        "precursor_name": "DMF",
+        "amount": "90 mL"
+      }
+    ],
+    "Organic_Linker": [
+      {
+        "precursor_name": "BDC",
+        "amount": "0.8 g, 5 mmol"
+      }
+    ],
+    "Modulator": [
+      {
+        "precursor_name": "BA",
+        "amount": "6.1 g, 50 mmol"
+      },
+      {
+        "precursor_name": "HCl solution",
+        "amount": "0.833 mL, 10 mmol"
+      }
+    ],
+    "paragraph": "Synthesis of UiO-66 nanoparticles: ZrCl 4 (1.165 g, 5 mmol), BDC (0.8 g, 5 mmol), BA (6.1 g, 50 mmol), and HCl solution (37%, 0.833 mL, 10 mmol) were dissolved in DMF (90 mL) in a Teﬂon-lined autoclave with the assistance of ultrasonication. The autoclave was placed in a heated oven at 120 °C for 24 h. After it cooled to room temperature, the precipitated nanoparticl e powder (∼3g)was collected by centrifugation (10 000 rpm for 20 min). "
+  },
+  {
+    "identifier": "1-s2.0-S1385894719308009-main",
+    "txt": "EbUIvJNFl1-1-s2.0-S1385894719308009-main.txt",
+    "pdf": "t4hZPnrOi5-1-s2.0-S1385894719308009-main.pdf",
+    "html": "OkvSFUS0lO-1-s2.0-S1385894719308009-main.html",
+    "Reaction_Time": [
+      "24 h"
+    ],
+    "Reaction_Temperature": [
+      "120 °C"
+    ],
+    "Is_Not_Pure_UIO66": [],
+    "Metal_Source": [
+      {
+        "precursor_name": "ZrCl 4",
+        "amount": "0.19 g"
+      }
+    ],
+    "Solvent": [
+      {
+        "precursor_name": "DMF",
+        "amount": "82 mL"
+      }
+    ],
+    "Organic_Linker": [
+      {
+        "precursor_name": "BDC",
+        "amount": "0.133 g"
+      }
+    ],
+    "Modulator": [],
+    "paragraph": "UiO-66 was prepared by a reported reference [34]. In a typical process, 0.19 g of ZrCl 4 and 0.133 g of BDC were dissolved in 82 mL of DMF solution. The solution was stirred for 60 min and subjected to ultrasonic treatment for 20 min. Subsequently, the solution was transferred into a 150 mL Teﬂon-lined autoclave and kept at 120 °C for 24 h.\nThen the resulting solid products were collected by centrifugation, washed 3 times by DMF/methanol, and dried at 60 °C for 12 h."
+  },
+  {
+    "identifier": "zahir-et-al-2021-hybrid-polymof-materials-prepared-by-combining-an-organic-polymer-with-a-mof-and-their-application-for",
+    "txt": "vr2Je6QwjA-zahir-et-al-2021-hybrid-polymof-materials-prepared-by-combining-an-organic-polymer-with-a-mof-and-their-application-for.txt",
+    "pdf": "LJKVWhPwKV-zahir-et-al-2021-hybrid-polymof-materials-prepared-by-combining-an-organic-polymer-with-a-mof-and-their-application-for.pdf",
+    "html": "IlvqK4pPug-zahir-et-al-2021-hybrid-polymof-materials-prepared-by-combining-an-organic-polymer-with-a-mof-and-their-application-for.html",
+    "Reaction_Time": [
+      "24 h"
+    ],
+    "Reaction_Temperature": [
+      "393 K"
+    ],
+    "Is_Not_Pure_UIO66": [],
+    "Metal_Source": [
+      {
+        "precursor_name": "ZrCl 4",
+        "amount": "133.6 mg, 0.6 mmol"
+      }
+    ],
+    "Solvent": [
+      {
+        "precursor_name": "DMF",
+        "amount": "40 mL"
+      }
+    ],
+    "Organic_Linker": [
+      {
+        "precursor_name": "1,4-Benzenedicarboxylic acid",
+        "amount": "100 mg, 0.6 mmol"
+      }
+    ],
+    "Modulator": [],
+    "paragraph": "2.2. Synthesis of MOFs Using Hydrothermal Method. UiO66. 1,4-Benzenedicarboxylic acid (100 mg, 0.6 mmol), and ZrCl 4 (133.6 mg, 0.6 mmol) were dissolved in 40 mL of DMF and heated at 393 K for 24 h. The resulting UiO-66 was washed three times with DMF (5−10 mL) using a centrifuge (10 000 rpm for 30 min), and then sequentially treated with methanol (5− 10 mL three times per day) for three 24 h periods. Finally, UiO-66 was activated by removing the solvent under vacuum for 24 h at 100 °C. UiO-66-NH 2 : UiO-66-NH 2 was synthesized by dissolving ZrCl 4 (125 mg, 0.54 mmol) and 2-amino-1,4-benzenedicarboxylic acid (134 mg, 0.75 mmol) in DMF (20 mL) with ultrasonication for 30 min. The asobtained mixture was transferred to a stainless-steel Teﬂon-lined autoclave of 50 mL capacity and heated at 393 K for 24 h. Then the autoclave was cooled in air to room temperature. The resulting solid was ﬁltered, repeatedly washed with CHCl 3, and dried at room temperature."
+  },
+  {
+    "identifier": "1-s2.0-S0045653520336857-main",
+    "txt": "riyhcNasUS-1-s2.0-S0045653520336857-main.txt",
+    "pdf": "aRGKHRKtZT-1-s2.0-S0045653520336857-main.pdf",
+    "html": "IqtDFb5IPG-1-s2.0-S0045653520336857-main.html",
+    "Reaction_Time": [
+      "10 min "
+    ],
+    "Reaction_Temperature": [
+      "120  C"
+    ],
+    "Is_Not_Pure_UIO66": [],
+    "Metal_Source": [
+      {
+        "precursor_name": "ZrCl 4",
+        "amount": "125 mg"
+      }
+    ],
+    "Solvent": [
+      {
+        "precursor_name": "DMF",
+        "amount": "15 mL"
+      },
+      {
+        "precursor_name": "water ",
+        "amount": ""
+      },
+      {
+        "precursor_name": "DMF",
+        "amount": "15 mL "
+      }
+    ],
+    "Organic_Linker": [
+      {
+        "precursor_name": "terephthalic acid",
+        "amount": "100 mg"
+      }
+    ],
+    "Modulator": [
+      {
+        "precursor_name": "acetic acid",
+        "amount": "desired amount"
+      }
+    ],
+    "paragraph": "UiO-66 and ZIF-8 NPs were synthesized by following speciﬁed procedure. For UiO-66, 125 mg of ZrCl 4 was dissolved in 15 mL of DMF. A desired amount of acetic acid as a modulator and water were added to ZrCl 4 solution and stirred vigorously. Concurrently,100 mg of terephthalic acid was dissolved in 15 mL of DMF. After that, the precursors were mixed and sonicated for 10 min before being heated in a microwave oven. The reaction was performed at 120  C for 10 min reaction time with constant irradiation power at 350 W.\nHowever, once the temperature reaches its set point value (120  C), the power is automatically adjusted within 0e350 W to maintain the reaction temperature. Finally, the mixture was cooled to room temperature and the white solid was isolated by centrifugation from slurry mixture and immersed in DMF and ethanol severally at 60  C for 12 h to remove unreacted precursor before drying overnight at 70  C. Another MOF, ZIF-8 was synthesized using a simple method. In this synthesis procedure, 50 mL of methanol solution of 2-methylimidazole (31.25 mM) and 50 mL of methanol solution of 6.25 mM Zn(NO 3 ) 2 $6H 2 O were mixed and then allowed to react at room temperature for 1 h without stirring. The product was then collected by centrifugation at 5000 rpm for 10 min, washed several times with methanol, and ﬁnal dispersed in 3.0 mL of methanol. The mixture was stirred and ﬁnally kept in a convection oven at 60  C for 12 h to obtain the dried powder of ZIF-8."
+  },
+  {
+    "identifier": "1-s2.0-S1387181117306029-main",
+    "txt": "T6HpUOGV6e-1-s2.0-S1387181117306029-main.txt",
+    "pdf": "mlySYdX621-1-s2.0-S1387181117306029-main.pdf",
+    "html": "wJKCvRcr2y-1-s2.0-S1387181117306029-main.html",
+    "Reaction_Time": [
+      "15 h"
+    ],
+    "Reaction_Temperature": [
+      "80  C "
+    ],
+    "Is_Not_Pure_UIO66": [],
+    "Metal_Source": [
+      {
+        "precursor_name": "ZrCl 4",
+        "amount": "5.94 mmol"
+      }
+    ],
+    "Solvent": [
+      {
+        "precursor_name": "DMF",
+        "amount": "55 ml "
+      },
+      {
+        "precursor_name": "DMF",
+        "amount": "110 ml "
+      }
+    ],
+    "Organic_Linker": [
+      {
+        "precursor_name": "BDC",
+        "amount": "8.25 mmol"
+      }
+    ],
+    "Modulator": [
+      {
+        "precursor_name": "HCl ",
+        "amount": "11 ml "
+      }
+    ],
+    "paragraph": "UiO-66 was synthesized based on a reported procedure [21].\nTypically, 5.94 mmol of ZrCl 4 dissolved in a DMF-HCl mixture prepared by adding 11 ml of c.HCl to 55 ml of DMF in 250 ml beaker.\nBDC (8.25 mmol) was added to another 250 ml beaker containing 110 ml of DMF. The solutions in the two beakers were sonicated for 20 min until all chemicals were dissolved. Thereafter, the solutions were mixed together in a 500 ml capacity glass vessel and sealed.\nThe vessel was heated at 80  C for 15 h. The white solid product obtained was washed three times with DMF and separated by centrifugation at 7000 rpm. Thereafter, the as-synthesized UiO-66 was soaked in CH 3 OH for 48 h to allow the exchange of entrapped DMF with CH 3 OH. The product was dried in a vacuum oven at 100  C overnight and used for further characterizations."
+  },
+  {
+    "identifier": "s13738-020-01930-1",
+    "txt": "GHToQCwLoX-s13738-020-01930-1.txt",
+    "pdf": "n9pfBFsbnY-s13738-020-01930-1.pdf",
+    "html": "I8xHKPK07m-s13738-020-01930-1.html",
+    "Reaction_Time": [
+      "overnight",
+      "6h"
+    ],
+    "Reaction_Temperature": [
+      "80°C",
+      "120°C"
+    ],
+    "Is_Not_Pure_UIO66": [],
+    "Metal_Source": [
+      {
+        "precursor_name": " ZrCl 4",
+        "amount": "0.125g: 0.536mM"
+      }
+    ],
+    "Solvent": [
+      {
+        "precursor_name": "DMF",
+        "amount": "15 mL"
+      }
+    ],
+    "Organic_Linker": [
+      {
+        "precursor_name": "terephthalic acid",
+        "amount": "0.123g 0.740mM"
+      }
+    ],
+    "Modulator": [
+      {
+        "precursor_name": "HCl",
+        "amount": "1mL"
+      }
+    ],
+    "paragraph": "The UiO-66 was synthesized according to the method  described by Katz etal. [18], with minor modiﬁcations.  Brieﬂy, terephthalic acid (0.123g 0.740mM) and  ZrCl 4 (0.125g: 0.536mM) were dissolved into a mixed solution  of DMF and HCl (15 and 1mL, respectively) under stable agitation at 22°C. Subsequently, the resulting solution  was added into a round-bottomed ﬂask and maintained at  80°C in an oven overnight. Then, the ﬂask was sealed and  placed in the oven at 120°C for 6h. Afterward, the solution  was cooled down to room temperature and ﬁltered. Finally,  the obtained white crystals were washed and puriﬁed with  ethanol and DMF several times. The UiO-66 crystals were  then dried at a 150°C for 1h under vacuum condition  (Fig.1a)."
+  },
+  {
+    "identifier": "1-s2.0-S0926860X1530123X-main",
+    "txt": "NxFrXsLPMW-1-s2.0-S0926860X1530123X-main.txt",
+    "pdf": "tjyxawtrJ2-1-s2.0-S0926860X1530123X-main.pdf",
+    "html": "YpzIgXxvUx-1-s2.0-S0926860X1530123X-main.html",
+    "Reaction_Time": [
+      "24 h"
+    ],
+    "Reaction_Temperature": [
+      "120 ◦ C"
+    ],
+    "Is_Not_Pure_UIO66": [],
+    "Metal_Source": [
+      {
+        "precursor_name": "ZrCl 4 ",
+        "amount": "0.208 g, 0.893 mmol"
+      }
+    ],
+    "Solvent": [
+      {
+        "precursor_name": "DMF",
+        "amount": "20 mL"
+      }
+    ],
+    "Organic_Linker": [
+      {
+        "precursor_name": "H 2 BDC",
+        "amount": "0.148 g, 0.893 mmol"
+      }
+    ],
+    "Modulator": [],
+    "paragraph": "UiO-66 was synthesized by a solvothermal method according to reported procedures [35] with some changes in molar ratio of ZrCl 4 : H 2 BDC: DMF.\nIn our typical preparation, ZrCl 4 (0.208 g, 0.893 mmol) was dissolved in 20 mL of DMF, then the mixture was added by 0.148 g of H 2 BDC (0.893 mmol) under nitrogen atmosphere at r.t.\n(28 ◦ C).\nThe obtained mixture was sealed in a solvothermal autoclave and placed in a pre-heated oven at 120 ◦ C for 24 h.\nCrystallization was allowed in a static condition.\nAfter cooling to r.t., the mixture was ﬁltered and washed three times with 5 mL of DMF at r.t.\nand ﬁltered to give white solid precipitates.\nThe precipitates were immersed in 10 mL of chloroform at r.t.\nand replaced daily for 3 times.\nThe materials were dried in vacuo at 140 ◦ C for 8 h, yielding white powder crystals.\nUiO-67 was synthesized with the same procedure as above by replacing H 2 BDC to H 2 BPDC as the organic linker.\nFormations of UiO-66 and UiO-67 were conﬁrmed from their XRD patterns (Supplementary material; Fig.\nS2) as reported in the literature [35,41]."
+  },
+  {
+    "identifier": "1-s2.0-S1319610323000820-main",
+    "txt": "8K575teEg8-1-s2.0-S1319610323000820-main.txt",
+    "pdf": "HWH7w9Rfpx-1-s2.0-S1319610323000820-main.pdf",
+    "html": "8wPeXt7Ze8-1-s2.0-S1319610323000820-main.html",
+    "Reaction_Time": [
+      "24 h"
+    ],
+    "Reaction_Temperature": [
+      "120 °C"
+    ],
+    "Is_Not_Pure_UIO66": [],
+    "Metal_Source": [
+      {
+        "precursor_name": "ZrCl 4",
+        "amount": "0.131 g"
+      }
+    ],
+    "Solvent": [
+      {
+        "precursor_name": "DMF",
+        "amount": "82 mL"
+      }
+    ],
+    "Organic_Linker": [
+      {
+        "precursor_name": "C 8 H 6 O 4",
+        "amount": "0.190 g"
+      }
+    ],
+    "Modulator": [
+      {
+        "precursor_name": "CH 3 COOH",
+        "amount": "5 mL"
+      }
+    ],
+    "paragraph": "The UiO-66 was synthesized following a previously described method[36]. Brieﬂy, 0.131 g of ZrCl 4 , 0.190 g of C 8 H 6 O 4 , 82 mL of DMF and 5 mL of CH 3 COOH were added to a beaker and treated with ultrasonic stirring for 40 min until the solids in the beaker had been completely dissolved. Then the mixture was transferred into a hydrothermal vessel and heated at 120 °C for 24 h. After natural cooling to room temperature, the as-obtained white suspension was separated with a centrifuge and washed 3 times with anhydrous methanol.\nThe ﬁnal product was vacuum-dried at 120 °C for 12 h to obtain UiO-66."
+  },
+  {
+    "identifier": "1-s2.0-S0048969720309591-main",
+    "txt": "7QnPnZsrCS-1-s2.0-S0048969720309591-main.txt",
+    "pdf": "6qkUtcDCEC-1-s2.0-S0048969720309591-main.pdf",
+    "html": "yqjqGCEXge-1-s2.0-S0048969720309591-main.html",
+    "Reaction_Time": [
+      "24 h"
+    ],
+    "Reaction_Temperature": [
+      "140 °C"
+    ],
+    "Is_Not_Pure_UIO66": [],
+    "Metal_Source": [
+      {
+        "precursor_name": "ZrOCl 2 ·8H 2 O",
+        "amount": "6.86 mmol"
+      }
+    ],
+    "Solvent": [
+      {
+        "precursor_name": "DMF",
+        "amount": "100 mL"
+      }
+    ],
+    "Organic_Linker": [
+      {
+        "precursor_name": "terephthalic acid",
+        "amount": "6.86 mmol"
+      }
+    ],
+    "Modulator": [
+      {
+        "precursor_name": "acetic acid",
+        "amount": "1157.54 mmol"
+      }
+    ],
+    "paragraph": "UiO-66(Zr), 6.86 mmol of ZrOCl 2 ·8H 2 O, 6.86 mmol of terephthalic acid and 1157.54 mmol of acetic acid were dissolved in 100 mL of DMF, then stirred with a magnetic stirrer for 30 min. The reaction mixturewasthenheatedinreﬂux at 140 °C for 24 h. The obtained precipitate was isolated by centrifugation. After that, the powder was washed with fresh methanol for 12 h 3 times. Finally, the powder was dried at 60 °C for 12 h (Rahmawati et al., 2014)."
+  },
+  {
+    "identifier": "chiu-et-al-2022-designing-dual-functional-metal-organic-frameworks-for-photocatalysis",
+    "txt": "czzbRirTk2-chiu-et-al-2022-designing-dual-functional-metal-organic-frameworks-for-photocatalysis.txt",
+    "pdf": "qQLSTuX1z2-chiu-et-al-2022-designing-dual-functional-metal-organic-frameworks-for-photocatalysis.pdf",
+    "html": "J3gypH53xd-chiu-et-al-2022-designing-dual-functional-metal-organic-frameworks-for-photocatalysis.html",
+    "Reaction_Time": [
+      "72 h"
+    ],
+    "Reaction_Temperature": [
+      "120 °C"
+    ],
+    "Is_Not_Pure_UIO66": [],
+    "Metal_Source": [
+      {
+        "precursor_name": "zirconium(IV) chloride",
+        "amount": "20 mg, 0.08 mmol"
+      }
+    ],
+    "Solvent": [
+      {
+        "precursor_name": "dimethylformamide (DMF)",
+        "amount": "5 mL"
+      }
+    ],
+    "Organic_Linker": [
+      {
+        "precursor_name": "terephthalic acid",
+        "amount": "11.4 mg, 0.06 mmol"
+      }
+    ],
+    "Modulator": [
+      {
+        "precursor_name": "benzoic acid",
+        "amount": "500 mg, 0.6 mmol"
+      }
+    ],
+    "paragraph": "Synthesis of UiO-66. A mixture of zirconium(IV) chloride (20 mg, 0.08 mmol) and benzoic acid (500 mg, 0.6 mmol) was dissolved in 5 mL of dimethylformamide (DMF), followed by the addition and dissolution of terephthalic acid (11.4 mg, 0.06 mmol). The mixture was stirred to form a homogeneous solution, heated in a Pyrex vial at 120 °C for 72 h, and cooled to room temperature. The as-obtained Figure 1. Schematic of a dual-functional photoredox system. Upon irradiation of the MOF, an electron is excited to the conduction band (CB) while a hole is left in the valence band (VB). The electrons in the CB of the photocatalyst are transferred to the co-catalyst (Pt NPs), which is responsible for reducing H + to H 2 (H + /H 2 , 0.0 eV vs normal hydrogen electrode (NHE)). Meanwhile, the holes in the VB of the photocatalyst oxidize the organic molecule by moving to its highest occupied molecular orbital (HOMO).\nChemistry of Materials pubs.acs.org/cm Article https://doi.org/10.1021/acs.chemmater.2c02089 Chem. Mater. 2022, 34, 8798−8807 8799    \nproducts were ﬁltered and washed with DMF (3×). Finally, the asprepared UiO-66 powder was air-dried overnight."
+  },
+  {
+    "identifier": "ragon-et-al-2014-in-situ-energy-dispersive-x-ray-diffraction-for-the-synthesis-optimization-and-scale-up-of-the-porous",
+    "txt": "qScFT6fg3G-ragon-et-al-2014-in-situ-energy-dispersive-x-ray-diffraction-for-the-synthesis-optimization-and-scale-up-of-the-porous.txt",
+    "pdf": "XJv4NGCZEB-ragon-et-al-2014-in-situ-energy-dispersive-x-ray-diffraction-for-the-synthesis-optimization-and-scale-up-of-the-porous.pdf",
+    "html": "t4TgnNEiBF-ragon-et-al-2014-in-situ-energy-dispersive-x-ray-diffraction-for-the-synthesis-optimization-and-scale-up-of-the-porous.html",
+    "Reaction_Time": [
+      "24 h"
+    ],
+    "Reaction_Temperature": [
+      "423 K"
+    ],
+    "Is_Not_Pure_UIO66": [],
+    "Metal_Source": [
+      {
+        "precursor_name": "ZrOCl 2 ·8H 2 O",
+        "amount": "32.2 g, 0.1 mol"
+      }
+    ],
+    "Solvent": [
+      {
+        "precursor_name": "DMF",
+        "amount": "500 mL, 474 g, 6.5 mol"
+      }
+    ],
+    "Organic_Linker": [
+      {
+        "precursor_name": "H 2 BDC",
+        "amount": "16.6 g, 0.1 mol"
+      }
+    ],
+    "Modulator": [
+      {
+        "precursor_name": "HCl",
+        "amount": "6 mL, 7 g, 0.2 mol"
+      }
+    ],
+    "paragraph": "Lab-Scale Synthesis (1 L Reactor). UiO-66(Zr) was synthesized in a 1 L round-bottom ﬂask, equipped with a reﬂux condenser and a mechanical Teﬂon-lined stirrer. H 2 BDC (16.6 g, 0.1 mol) (Aldrich, 98%) was dissolved in 500 mL of DMF (474 g, 6.5 mol) at room temperature under stirring. ZrOCl 2 ·8H 2 O (32.2 g, 0.1 mol) (Alfa Aesar, 98%) and 6 mL of 37% HCl (7 g, 0.2 mol) were added to the mixture. The molar ratio of the ﬁnal ZrOCl 2 ·8H 2 O/H 2 BDC/DMF/ HCl mixture is 1:1:65:2. The mixture was heated at reﬂux (T ≈ 423 K) under stirring for 24 h. Mechanical rather than magnetic stirring was found to be of prime importance to avoid the complete solidiﬁcation of the mixture. The obtained white gel-consistency solid was recovered by ﬁltration, washed with DMF at room temperature, and dried at 373 K overnight. The activation was performed in three steps. To remove the free H 2 BDC, 1 g of solid was ﬁrst dispersed in 100 mL of DMF at room temperature under stirring overnight. The same procedure was repeated twice, using methanol (MeOH) instead of DMF to exchange the DMF. Finally, the solid was dried at 373 K overnight to remove MeOH and left under air in atmospheric condition. Yield based on zirconium: 80%."
+  },
+  {
+    "identifier": "d1fd00008j",
+    "txt": "J9baTRaRLg-d1fd00008j.txt",
+    "pdf": "LuIsa9KkHd-d1fd00008j.pdf",
+    "html": "eBEy6wnpt4-d1fd00008j.html",
+    "Reaction_Time": [
+      "24 h"
+    ],
+    "Reaction_Temperature": [
+      "120  C"
+    ],
+    "Is_Not_Pure_UIO66": [],
+    "Metal_Source": [
+      {
+        "precursor_name": "ZrCl 4",
+        "amount": "1.03 g"
+      }
+    ],
+    "Solvent": [
+      {
+        "precursor_name": "DMF",
+        "amount": "50 mL"
+      }
+    ],
+    "Organic_Linker": [
+      {
+        "precursor_name": "H 2 BDC",
+        "amount": "0.72 g"
+      }
+    ],
+    "Modulator": [],
+    "paragraph": "0.72 g H 2 BDC is mixed with 50 mL DMF and stirred at 50  C until H 2 BDC is completely dissolved in DMF (solution A). With that, 1.03 g ZrCl 4 is added into solution A and then transferred to a stainless steel autoclave, which is kept at 120  C for 24 h. Aerwards, the obtained solid is isolated via centrifugation and washed with DMF once followed by methanol washing twice. The nal solid is dried in an oven at 120  C for 10 h and then shied to a vacuum oven at 100  C for 5 h. The achieved white powder is UiO-66(Zr), which is shortened as UiO-66."
+  },
+  {
+    "identifier": "1-s2.0-S1572665718301905-main",
+    "txt": "guSnBHXfmA-1-s2.0-S1572665718301905-main.txt",
+    "pdf": "eYzeqRTzsw-1-s2.0-S1572665718301905-main.pdf",
+    "html": "B9yozksg8B-1-s2.0-S1572665718301905-main.html",
+    "Reaction_Time": [
+      "24 h"
+    ],
+    "Reaction_Temperature": [
+      "120 °C"
+    ],
+    "Is_Not_Pure_UIO66": [],
+    "Metal_Source": [
+      {
+        "precursor_name": "ZrCl 4",
+        "amount": "0.178 g, 0.765 mM"
+      }
+    ],
+    "Solvent": [
+      {
+        "precursor_name": "DMF",
+        "amount": "10.5 mL"
+      },
+      {
+        "precursor_name": "alcohol ",
+        "amount": "6.0 mL"
+      }
+    ],
+    "Organic_Linker": [
+      {
+        "precursor_name": "BDC",
+        "amount": "0.127 g, 0.765 mM"
+      }
+    ],
+    "Modulator": [
+      {
+        "precursor_name": "acetic acid",
+        "amount": "4.3 mL"
+      }
+    ],
+    "paragraph": "Brieﬂy, ZrCl 4 (0.178 g, 0.765 mM), BDC (0.127 g, 0.765 mM) and PVP (0.3 g, MW 40 k) were dissolved in 10.5 mL DMF, 4.3 mL acetic acid and 6.0 mL alcohol mixed solution under ultrasonication. After dissolved thoroughly, a certain amount of 0.025 g mL −1 H 2 PtCl 6 solution (0.3, 0.6 or 1.2 mL) was added. Then, the mixture was transferred to a Teﬂon-lined autoclave and treated at 120 °C for 24 h without stirring. The product was collected by centrifugation and washed with acetone three times. After that, the obtained crystal was stirred in DMF for 12 h and in methanol for 24 h at room temperature to remove unreacted linker. Finally, the sample was dried under vacuum at 65 °C overnight.\nPure UiO-66 was synthesized following the same procedure as above expect for not adding H 2 PtCl 6 and alcohol solution."
+  },
+  {
+    "identifier": "1-s2.0-S2213343719307651-main",
+    "txt": "N9r2tmI0qs-1-s2.0-S2213343719307651-main.txt",
+    "pdf": "0CH5e6977m-1-s2.0-S2213343719307651-main.pdf",
+    "html": "zbdEtvF4OJ-1-s2.0-S2213343719307651-main.html",
+    "Reaction_Time": [
+      "overnight"
+    ],
+    "Reaction_Temperature": [
+      "80 °C"
+    ],
+    "Is_Not_Pure_UIO66": [],
+    "Metal_Source": [
+      {
+        "precursor_name": "ZrCl 4",
+        "amount": "125 mg"
+      }
+    ],
+    "Solvent": [
+      {
+        "precursor_name": "DMF",
+        "amount": "15 mL"
+      }
+    ],
+    "Organic_Linker": [
+      {
+        "precursor_name": "H 2 BDC",
+        "amount": "123 mg"
+      }
+    ],
+    "Modulator": [
+      {
+        "precursor_name": "HCl",
+        "amount": "1 mL"
+      }
+    ],
+    "paragraph": "UiO-66 was prepared by dissolving 125 mg of ZrCl 4 and 123 mg of H 2 BDC in 15 mL DMF. The mixture was sonicated for15 min and 1 mL of HCl was then added and again sonicated for 15 min, then transferred into a closed Teﬂon vial and heated at 80 °C for overnight, then autoclave was cooling down to room temperature, the precipitate were collected by centrifugation, washed with ethanol thrice, ﬁltered, dried at 60 °C and then activated at 150 °C. UiO-66-NH 2 was synthesized by putting 127 mg of ZrCl 4 and 134 mg of H 2 BDC-NH 2 acid in 15 mL DMF.\nThe rest of the preparation method was similar to that of UiO-66 [30].\nThe details of synthesis method of other selected water stable MOFs can be found in Supplementary portion S1."
+  },
+  {
+    "identifier": "1-s2.0-S2468519422000969-main",
+    "txt": "zB7P9PPQc4-1-s2.0-S2468519422000969-main.txt",
+    "pdf": "GaiOo74UwK-1-s2.0-S2468519422000969-main.pdf",
+    "html": "FuFSrqyaQs-1-s2.0-S2468519422000969-main.html",
+    "Reaction_Time": [
+      "24 h"
+    ],
+    "Reaction_Temperature": [
+      "393 K"
+    ],
+    "Is_Not_Pure_UIO66": [],
+    "Metal_Source": [
+      {
+        "precursor_name": "ZrCl 4",
+        "amount": "0.53 g"
+      }
+    ],
+    "Solvent": [
+      {
+        "precursor_name": "DMF",
+        "amount": "31.5 mL"
+      }
+    ],
+    "Organic_Linker": [
+      {
+        "precursor_name": "BDC",
+        "amount": "0.34 g"
+      }
+    ],
+    "Modulator": [],
+    "paragraph": "ZrCl 4 (0.53 g) and BDC (0.34 g) were added in DMF (31.5 mL) by stirring and ultrasonic treatment. The solution was transferred into aTeﬂon-lined stainless steel autoclave and thermally treated at 393 K for 24 h. After crystallization, the UiO-6 6 powder was separated by centrifugation and washed by DMF and methanol for several times to remove guest molecules. Ultimately, the UiO-66 powder was dried under vacuum at 353 K for 12 h."
+  },
+  {
+    "identifier": "1-s2.0-S1004954118305391-main",
+    "txt": "Jz9toiv82f-1-s2.0-S1004954118305391-main.txt",
+    "pdf": "m041EwUsAr-1-s2.0-S1004954118305391-main.pdf",
+    "html": "VasKoemuGt-1-s2.0-S1004954118305391-main.html",
+    "Reaction_Time": [
+      "24 h"
+    ],
+    "Reaction_Temperature": [
+      "120 °C"
+    ],
+    "Is_Not_Pure_UIO66": [],
+    "Metal_Source": [
+      {
+        "precursor_name": "zirconium chlori de",
+        "amount": "0.64 g"
+      }
+    ],
+    "Solvent": [
+      {
+        "precursor_name": "N, N-dimethylformamide (DMF)",
+        "amount": "40 ml"
+      }
+    ],
+    "Organic_Linker": [
+      {
+        "precursor_name": "terephthalic acid",
+        "amount": "0.456 g"
+      }
+    ],
+    "Modulator": [
+      {
+        "precursor_name": "acetic acid",
+        "amount": "4.0 ml "
+      }
+    ],
+    "paragraph": "UiO-66 powder sample was synthesized according to the previously reported method [88,89]. Typically, zirconium chlori de (0.64 g), terephthalic acid (0.456 g) and 4.0 ml of acetic acid were dissolved in 40 ml N, N-dim ethylformamide (DMF) in a PTFE-lined reactor under stirring for 2 h. The reactor was sealed and placed in an oven at 120 °C for 24 h under static conditions [31]. After completion of solvothermal reaction, the reactor was cooled down to room temperature. The precipitates were isolated by centrifugation at 3000 r·min − 1 for 5 min. The collected solid was suspended in DMF (10 ml) to remove unreacted reagents and impurities, and then collected by centrifugation.\nThen, the precipitate was exchanged with dichloromethane (10 ml) three times over 3 d to displace the residual DMF in the micropores of UiO-6 6. Finally, composites were activated under vacuum at 350 °C overnight to obtain the pure UiO-66 crystals [77]."
+  },
+  {
+    "identifier": "chen-et-al-2018-study-on-the-desorption-process-of-n-heptane-and-methyl-cyclohexane-using-uio-66-with-hierarchical-pores",
+    "txt": "mIzz9s6ABH-chen-et-al-2018-study-on-the-desorption-process-of-n-heptane-and-methyl-cyclohexane-using-uio-66-with-hierarchical-pores.txt",
+    "pdf": "dd21IscSmz-chen-et-al-2018-study-on-the-desorption-process-of-n-heptane-and-methyl-cyclohexane-using-uio-66-with-hierarchical-pores.pdf",
+    "html": "FoPOGyRXT0-chen-et-al-2018-study-on-the-desorption-process-of-n-heptane-and-methyl-cyclohexane-using-uio-66-with-hierarchical-pores.html",
+    "Reaction_Time": [
+      "24 h"
+    ],
+    "Reaction_Temperature": [
+      "393 K"
+    ],
+    "Is_Not_Pure_UIO66": [],
+    "Metal_Source": [
+      {
+        "precursor_name": "ZrCl 4",
+        "amount": "0.96 g, 4 mmol"
+      }
+    ],
+    "Solvent": [
+      {
+        "precursor_name": "DMF",
+        "amount": "160 mL"
+      }
+    ],
+    "Organic_Linker": [
+      {
+        "precursor_name": "H 2 BDC",
+        "amount": "1.328 g, 8 mmol"
+      }
+    ],
+    "Modulator": [],
+    "paragraph": "Synthesis of UiO-66 and H-UiO-66. UiO-66 was synthesized according to the reported literature; 30 ZrCl 4 (0.96 g, 4 mmol) and H 2 BDC (1.328 g, 8 mmol) were dissolved in 160 mL DMF at room temperature in a Teﬂon reaction still (200 mL) and sonicated for 20 min. Then, the mixture was sealed and placed in a preheated oven at 393 K for 24 h, after which it was allowed to cool down to room temperature in air. The generated solid was centrifuged, washed with DMF (twice) and then ethanol (twice), and dried at 333 K for 12 h.\nThe dried sample was further activated at 573 K in a furnace under air atmosphere for 3 h."
+  },
+  {
+    "identifier": "1-s2.0-S0021979716309857-main",
+    "txt": "9FHafvau11-1-s2.0-S0021979716309857-main.txt",
+    "pdf": "Rl1wnJ8NpH-1-s2.0-S0021979716309857-main.pdf",
+    "html": "dHznwDRxJQ-1-s2.0-S0021979716309857-main.html",
+    "Reaction_Time": [
+      "24 h"
+    ],
+    "Reaction_Temperature": [
+      "125 °C "
+    ],
+    "Is_Not_Pure_UIO66": [],
+    "Metal_Source": [
+      {
+        "precursor_name": "ZrCl 4",
+        "amount": "1.087 g"
+      }
+    ],
+    "Solvent": [
+      {
+        "precursor_name": "DMF",
+        "amount": "15 mL"
+      },
+      {
+        "precursor_name": "DMF",
+        "amount": "15 mL"
+      }
+    ],
+    "Organic_Linker": [
+      {
+        "precursor_name": "benzene dicarboxylic acid (BDC)",
+        "amount": "0.525 g"
+      }
+    ],
+    "Modulator": [],
+    "paragraph": "A pristine Zr-UiO-66 was synthesized by a reported procedure with slight modiﬁcation [47]. In a typical synthesis, 1.087 g ZrCl 4 and 0.525 g benzene dicarboxylic acid (BDC) were separately dissolved in a solvent (DMF) of 15 mL. Both solutions were stirred for 15 min, mixed together and then stirred for 20 min. Finally, the solution was transferred to an autoclave and heated in an oven at 125 °C for 24 h. The sample was designated as Z."
+  },
+  {
+    "identifier": "s11244-013-0027-0",
+    "txt": "Pq3UmuGagS-s11244-013-0027-0.txt",
+    "pdf": "gksBJZkUfI-s11244-013-0027-0.pdf",
+    "html": "AexWBet8py-s11244-013-0027-0.html",
+    "Reaction_Time": [
+      "14 days"
+    ],
+    "Reaction_Temperature": [
+      "100 °C"
+    ],
+    "Is_Not_Pure_UIO66": [],
+    "Metal_Source": [
+      {
+        "precursor_name": "ZrCl 4",
+        "amount": "1.94 g, 8.33 mmol"
+      }
+    ],
+    "Solvent": [
+      {
+        "precursor_name": "H 2 O",
+        "amount": "0.20 ml, 11.1 mmol"
+      },
+      {
+        "precursor_name": "N,N' -dimethyl formamide",
+        "amount": "97.0 ml, 1,253 mmol"
+      }
+    ],
+    "Organic_Linker": [
+      {
+        "precursor_name": "H 2 BDC",
+        "amount": "1.38 g, 8.33 mmol"
+      }
+    ],
+    "Modulator": [
+      {
+        "precursor_name": "acetic acid",
+        "amount": "24.0 ml, 419 mmol"
+      }
+    ],
+    "paragraph": "UiO-66 was synthesised by adding 1.94 g ZrCl 4 (8.33 mmol), 1.38 g H 2 BDC (8.33 mmol), 0.20 ml H 2 O (11.1 mmol), and 24.0 ml acetic acid (419 mmol) to a Fig. 1 Schematic showing how UiO-66 (top right) and UiO-67 (bottom right) are constructed from Zr 6 O 4 (OH) 4 cornerstones (top left) and organic linkers (middle). The dehydrated version of the cornerstone, Zr 6 O 6 is also shown (bottom left) Top Catal (2013) 56:770–782 771 123   \n250 ml conical ﬂask containing 97.0 ml of N,N 0 -dimethyl formamide (1,253 mmol). The mixture was stirred until a clear solution was obtained. A watch glass was placed on the mouth of the ﬂask before it was heated at 100 °C for 14 days. No loss of solvent was observed. The resulting crystalline powder (2.15 g) was separated from the solvent by centrifugation and thoroughly washed three times in 40.0 ml of N,N 0 -dimethyl formamide before drying it overnight in an oven set to 60 °C. This sample is hereafter labelled as UiO-66–DMF."
+  },
+  {
+    "identifier": "yang-et-al-2018-ru-uio-66-catalyst-for-the-reduction-of-nitroarenes-and-tandem-reaction-of-alcohol-oxidation",
+    "txt": "N9MtNy4cHt-yang-et-al-2018-ru-uio-66-catalyst-for-the-reduction-of-nitroarenes-and-tandem-reaction-of-alcohol-oxidation.txt",
+    "pdf": "uDdkIZlSlT-yang-et-al-2018-ru-uio-66-catalyst-for-the-reduction-of-nitroarenes-and-tandem-reaction-of-alcohol-oxidation.pdf",
+    "html": "77rllZLKRb-yang-et-al-2018-ru-uio-66-catalyst-for-the-reduction-of-nitroarenes-and-tandem-reaction-of-alcohol-oxidation.html",
+    "Reaction_Time": [
+      "24 h"
+    ],
+    "Reaction_Temperature": [
+      "120 °C"
+    ],
+    "Is_Not_Pure_UIO66": [],
+    "Metal_Source": [
+      {
+        "precursor_name": "ZrCl 4",
+        "amount": "3.72 g, 16 mmol"
+      }
+    ],
+    "Solvent": [
+      {
+        "precursor_name": "DMF",
+        "amount": "1000 mL"
+      },
+      {
+        "precursor_name": "DMF",
+        "amount": "1000 mL"
+      }
+    ],
+    "Organic_Linker": [
+      {
+        "precursor_name": "terephthalic acid",
+        "amount": "2.66 g, 16 mmol"
+      }
+    ],
+    "Modulator": [
+      {
+        "precursor_name": "glacial acetic acid ",
+        "amount": "288 g, 274.6 mL, 4.8 mol"
+      }
+    ],
+    "paragraph": "4.2. Synthesis of UiO- 66. UiO-66 was prepared in accordance with the methods described previously.\n26 Brieﬂy, in a 3000 mL round-bottom ﬂask, ZrCl 4 (3.72 g, 16 mmol) was dissolved under stirring in a mixture of DMF (1000 mL) and glacial acetic acid (288 g, 274.6 mL, 4.8 mol). In another 2000 mL round-bottom ﬂask, terephthalic acid (2.66 g, 16 mmol) was dissolved completely in DMF (1000 mL). The terephthalic acid solution was slowly added into the ZrCl 4 solution, and the resulting mixture was stirred to a homogeneous solution. The solution was separated into 100 vials. The vials were closed and heated at 120 °C for 24 h, then cooled to room temperature.\nThe reaction mixture in the vials was gathered, and the white powder UiO-66 product was collected through centrifugation and rinsed with methanol to get a white solid (3.0 g, 70% yield). The UiO-66 product was activated at 150 ° C under high vacuum for 12 h, stored at room temperature."
+  },
+  {
+    "identifier": "pastore-et-al-2018-polymer-mof-hybrid-composites-with-high-porosity-and-stability-through-surface-selective-ligand",
+    "txt": "Xlg8AsUSfF-pastore-et-al-2018-polymer-mof-hybrid-composites-with-high-porosity-and-stability-through-surface-selective-ligand.txt",
+    "pdf": "MCnR2nsftI-pastore-et-al-2018-polymer-mof-hybrid-composites-with-high-porosity-and-stability-through-surface-selective-ligand.pdf",
+    "html": "IfOkt5yoHl-pastore-et-al-2018-polymer-mof-hybrid-composites-with-high-porosity-and-stability-through-surface-selective-ligand.html",
+    "Reaction_Time": [
+      "24 h"
+    ],
+    "Reaction_Temperature": [
+      "80 °C"
+    ],
+    "Is_Not_Pure_UIO66": [],
+    "Metal_Source": [
+      {
+        "precursor_name": "ZrCl 4",
+        "amount": "500 mg, 2 mmol"
+      }
+    ],
+    "Solvent": [
+      {
+        "precursor_name": "DMF",
+        "amount": "40 mL"
+      },
+      {
+        "precursor_name": "DMF",
+        "amount": "20 mL"
+      }
+    ],
+    "Organic_Linker": [
+      {
+        "precursor_name": "H 2 BDC",
+        "amount": "500 mg, 3 mmol"
+      }
+    ],
+    "Modulator": [
+      {
+        "precursor_name": "HCl",
+        "amount": "4 mL"
+      }
+    ],
+    "paragraph": "UiO-66.\n34 Concentrated HCl (4 mL) was added to a solution of ZrCl 4 (500 mg, 2 mmol) in DMF (20 mL) in a 200 mL round bottom ﬂask. A solution of H 2 BDC (500 mg, 3 mmol) in DMF (40 mL) was added, and the solution was heated to 80 °C under static conditions for 24 h. The reaction was cooled to room temperature, and the colorless crystals were collected by vacuum ﬁltration and washed with DMF followed by acetone."
+  },
+  {
+    "identifier": "1-s2.0-S0304389415004653-main",
+    "txt": "2syyGOI3Uz-1-s2.0-S0304389415004653-main.txt",
+    "pdf": "c5ejGd0Mbt-1-s2.0-S0304389415004653-main.pdf",
+    "html": "DhE7O8b9it-1-s2.0-S0304389415004653-main.html",
+    "Reaction_Time": [
+      "24 h"
+    ],
+    "Reaction_Temperature": [
+      "120 ◦ C"
+    ],
+    "Is_Not_Pure_UIO66": [],
+    "Metal_Source": [
+      {
+        "precursor_name": "ZrCl 4",
+        "amount": "0.053 g, 0.227 mmol"
+      }
+    ],
+    "Solvent": [
+      {
+        "precursor_name": "DMF",
+        "amount": "24.9 g, 340 mmol"
+      }
+    ],
+    "Organic_Linker": [
+      {
+        "precursor_name": "1,4-benzenedicarboxylic acid (H 2 BDC",
+        "amount": "0.034 g, 0.227 mmol"
+      }
+    ],
+    "Modulator": [],
+    "paragraph": "UiO-66 was synthesized in N,N  -dimethylformamide (DMF) by hydrothermal method following the previous report [46].\nBrieﬂy, ZrCl 4 (0.053 g, 0.227 mmol) and 1,4-benzenedicarboxylic acid (H 2 BDC, 0.034 g, 0.227 mmol) were dissolved in DMF (24.9 g, 340 mmol) at room temperature.\nThe obtained mixture was then sealed in a Teﬂon-lined autoclave and heated in an oven at 120 ◦ C for 24 h.\nThe resulting white solid was collected by ﬁltration and thoroughly washed by ethanol."
+  },
+  {
+    "identifier": "hao-et-al-2020-formation-and-antibacterial-performance-of-metal-organic-framework-films-via-dopamine-mediated-fast",
+    "txt": "4P06NH16Q2-hao-et-al-2020-formation-and-antibacterial-performance-of-metal-organic-framework-films-via-dopamine-mediated-fast.txt",
+    "pdf": "6WE95swfmw-hao-et-al-2020-formation-and-antibacterial-performance-of-metal-organic-framework-films-via-dopamine-mediated-fast.pdf",
+    "html": "AbmvCMeEIM-hao-et-al-2020-formation-and-antibacterial-performance-of-metal-organic-framework-films-via-dopamine-mediated-fast.html",
+    "Reaction_Time": [
+      "24 h"
+    ],
+    "Reaction_Temperature": [
+      "120 °C"
+    ],
+    "Is_Not_Pure_UIO66": [],
+    "Metal_Source": [
+      {
+        "precursor_name": "ZrCl 4",
+        "amount": "53 mg, 0.227 mmol"
+      }
+    ],
+    "Solvent": [
+      {
+        "precursor_name": "DMF",
+        "amount": "15 mL"
+      }
+    ],
+    "Organic_Linker": [
+      {
+        "precursor_name": "H 2 BDC",
+        "amount": "34 mg, 0.227 mmol"
+      }
+    ],
+    "Modulator": [
+      {
+        "precursor_name": "acetic acid ",
+        "amount": "450 μL"
+      }
+    ],
+    "paragraph": "Preparation of the UiO-66 Particle. UiO-66 was prepared via a modiﬁed procedure.\n40 In a typical experiment, a mixture of ZrCl 4 (53 mg, 0.227 mmol), H 2 BDC (34 mg, 0.227 mmol), and acetic acid (450 μL), in dimethylformamide (DMF) solution (15 mL) was sonicated for 30 min until fully dispersed. The obtained mixture was sealed and heated at 120 °C for 24 h. After cooling in air to the room temperature, the resulting solid was collected through centrifugation, repeatedly washed with DMF and methanol, and vacuum-dried at 60 °C for 24 h."
+  },
+  {
+    "identifier": "s10965-022-03415-6",
+    "txt": "AGTWmaK89a-s10965-022-03415-6.txt",
+    "pdf": "vYRsJW4SrN-s10965-022-03415-6.pdf",
+    "html": "ckqfKiWc01-s10965-022-03415-6.html",
+    "Reaction_Time": [
+      "24h"
+    ],
+    "Reaction_Temperature": [
+      " 120 °C"
+    ],
+    "Is_Not_Pure_UIO66": [],
+    "Metal_Source": [
+      {
+        "precursor_name": " ZrCl 4",
+        "amount": "1060mg"
+      }
+    ],
+    "Solvent": [
+      {
+        "precursor_name": "DMF",
+        "amount": "60 g"
+      }
+    ],
+    "Organic_Linker": [
+      {
+        "precursor_name": "TPA",
+        "amount": "760mg"
+      }
+    ],
+    "Modulator": [],
+    "paragraph": "UiO-66 was synthesized according to the previously  reported procedure [19–21]. Accordingly, 1060mg of  ZrCl 4 ,  760mg of TPA, and 60 gr DMF were mixed at room temperature. After complete dissolution of solid materials in the  solvent, the ﬁnal solution was transferred into a Teﬂon-lined  autoclave and was placed in a preheated air oven for 24h at  120 °C. Then, the autoclave was cooled down slowly to room  temperature. Afterward, the ﬁnal suspension was washed  with DMF and subsequently with ethanol. Next, the synthesized nanoparticles were activated via Soxhlet extraction.  Finally, UiO-66 were collected by drying at 100 °C under  vacuum for 24h."
+  }
+]

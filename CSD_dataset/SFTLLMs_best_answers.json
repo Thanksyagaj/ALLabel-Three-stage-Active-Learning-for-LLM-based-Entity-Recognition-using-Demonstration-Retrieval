@@ -1,0 +1,2290 @@
+[
+    {
+        "paragraph_index": 287,
+        "min_index_block": {
+            "paragraph_index": 286,
+            "similarity": 218.9026829334427
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 288,
+        "min_index_block": {
+            "paragraph_index": 285,
+            "similarity": 92.34944443437465
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 289,
+        "min_index_block": {
+            "paragraph_index": 285,
+            "similarity": 93.11124949154812
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 290,
+        "min_index_block": {
+            "paragraph_index": 285,
+            "similarity": 97.83591970499192
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 291,
+        "min_index_block": {
+            "paragraph_index": 285,
+            "similarity": 102.02035357408946
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 292,
+        "min_index_block": {
+            "paragraph_index": 285,
+            "similarity": 94.75367163720844
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 293,
+        "min_index_block": {
+            "paragraph_index": 20,
+            "similarity": 105.73624431642644
+        },
+        "min_index": 1
+    },
+    {
+        "paragraph_index": 294,
+        "min_index_block": {
+            "paragraph_index": 20,
+            "similarity": 94.11070640831942
+        },
+        "min_index": 1
+    },
+    {
+        "paragraph_index": 295,
+        "min_index_block": {
+            "paragraph_index": 221,
+            "similarity": 100.42551022636837
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 296,
+        "min_index_block": {
+            "paragraph_index": 221,
+            "similarity": 98.61413774533432
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 297,
+        "min_index_block": {
+            "paragraph_index": 20,
+            "similarity": 100.04698830630204
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 298,
+        "min_index_block": {
+            "paragraph_index": 279,
+            "similarity": 74.00821326405874
+        },
+        "min_index": 8
+    },
+    {
+        "paragraph_index": 299,
+        "min_index_block": {
+            "paragraph_index": 221,
+            "similarity": 94.52555001811398
+        },
+        "min_index": 1
+    },
+    {
+        "paragraph_index": 300,
+        "min_index_block": {
+            "paragraph_index": 280,
+            "similarity": 104.2167863694319
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 301,
+        "min_index_block": {
+            "paragraph_index": 283,
+            "similarity": 121.59715732386807
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 302,
+        "min_index_block": {
+            "paragraph_index": 221,
+            "similarity": 86.41985605623282
+        },
+        "min_index": 1
+    },
+    {
+        "paragraph_index": 303,
+        "min_index_block": {
+            "paragraph_index": 281,
+            "similarity": 94.26199938542086
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 304,
+        "min_index_block": {
+            "paragraph_index": 225,
+            "similarity": 96.29902657995244
+        },
+        "min_index": 1
+    },
+    {
+        "paragraph_index": 305,
+        "min_index_block": {
+            "paragraph_index": 225,
+            "similarity": 53.755600664500335
+        },
+        "min_index": 2
+    },
+    {
+        "paragraph_index": 306,
+        "min_index_block": {
+            "paragraph_index": 21,
+            "similarity": 149.11211675397618
+        },
+        "min_index": 2
+    },
+    {
+        "paragraph_index": 307,
+        "min_index_block": {
+            "paragraph_index": 45,
+            "similarity": 73.08019040599115
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 308,
+        "min_index_block": {
+            "paragraph_index": 45,
+            "similarity": 71.19572172542279
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 309,
+        "min_index_block": {
+            "paragraph_index": 45,
+            "similarity": 73.08019040599115
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 310,
+        "min_index_block": {
+            "paragraph_index": 277,
+            "similarity": 53.94824815468423
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 311,
+        "min_index_block": {
+            "paragraph_index": 101,
+            "similarity": 50.225827674388064
+        },
+        "min_index": 2
+    },
+    {
+        "paragraph_index": 312,
+        "min_index_block": {
+            "paragraph_index": 157,
+            "similarity": 111.70008007438643
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 313,
+        "min_index_block": {
+            "paragraph_index": 282,
+            "similarity": 70.55934969016072
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 314,
+        "min_index_block": {
+            "paragraph_index": 158,
+            "similarity": 132.21322427807812
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 315,
+        "min_index_block": {
+            "paragraph_index": 278,
+            "similarity": 50.28313991602491
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 316,
+        "min_index_block": {
+            "paragraph_index": 282,
+            "similarity": 51.36897664013986
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 317,
+        "min_index_block": {
+            "paragraph_index": 282,
+            "similarity": 57.843743086628784
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 318,
+        "min_index_block": {
+            "paragraph_index": 282,
+            "similarity": 50.7998460444252
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 319,
+        "min_index_block": {
+            "paragraph_index": 282,
+            "similarity": 55.371502865658094
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 320,
+        "min_index_block": {
+            "paragraph_index": 248,
+            "similarity": 92.06317659628894
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 321,
+        "min_index_block": {
+            "paragraph_index": 157,
+            "similarity": 84.18831061696352
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 322,
+        "min_index_block": {
+            "paragraph_index": 248,
+            "similarity": 85.72714000280543
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 323,
+        "min_index_block": {
+            "paragraph_index": 279,
+            "similarity": 118.81093873358228
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 324,
+        "min_index_block": {
+            "paragraph_index": 45,
+            "similarity": 60.59982187088955
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 325,
+        "min_index_block": {
+            "paragraph_index": 278,
+            "similarity": 52.1865738475717
+        },
+        "min_index": 3
+    },
+    {
+        "paragraph_index": 326,
+        "min_index_block": {
+            "paragraph_index": 282,
+            "similarity": 50.941741906420795
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 327,
+        "min_index_block": {
+            "paragraph_index": 282,
+            "similarity": 52.18981133464922
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 328,
+        "min_index_block": {
+            "paragraph_index": 278,
+            "similarity": 46.41023602259096
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 329,
+        "min_index_block": {
+            "paragraph_index": 277,
+            "similarity": 54.55964540099663
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 330,
+        "min_index_block": {
+            "paragraph_index": 157,
+            "similarity": 67.83741500623594
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 331,
+        "min_index_block": {
+            "paragraph_index": 157,
+            "similarity": 63.241772166451824
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 332,
+        "min_index_block": {
+            "paragraph_index": 281,
+            "similarity": 119.0457670315052
+        },
+        "min_index": 1
+    },
+    {
+        "paragraph_index": 333,
+        "min_index_block": {
+            "paragraph_index": 155,
+            "similarity": 81.94232436348383
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 334,
+        "min_index_block": {
+            "paragraph_index": 279,
+            "similarity": 47.319371318041604
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 335,
+        "min_index_block": {
+            "paragraph_index": 277,
+            "similarity": 51.31213944820791
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 336,
+        "min_index_block": {
+            "paragraph_index": 278,
+            "similarity": 73.3871651952537
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 337,
+        "min_index_block": {
+            "paragraph_index": 281,
+            "similarity": 95.18522669940693
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 338,
+        "min_index_block": {
+            "paragraph_index": 221,
+            "similarity": 108.51142038036824
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 339,
+        "min_index_block": {
+            "paragraph_index": 20,
+            "similarity": 69.0113683147479
+        },
+        "min_index": 2
+    },
+    {
+        "paragraph_index": 340,
+        "min_index_block": {
+            "paragraph_index": 279,
+            "similarity": 68.28539960231265
+        },
+        "min_index": 3
+    },
+    {
+        "paragraph_index": 341,
+        "min_index_block": {
+            "paragraph_index": 24,
+            "similarity": 70.899803015536
+        },
+        "min_index": 2
+    },
+    {
+        "paragraph_index": 342,
+        "min_index_block": {
+            "paragraph_index": 24,
+            "similarity": 59.90932716034429
+        },
+        "min_index": 2
+    },
+    {
+        "paragraph_index": 343,
+        "min_index_block": {
+            "paragraph_index": 282,
+            "similarity": 57.067133322755424
+        },
+        "min_index": 3
+    },
+    {
+        "paragraph_index": 344,
+        "min_index_block": {
+            "paragraph_index": 282,
+            "similarity": 79.8733311631439
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 345,
+        "min_index_block": {
+            "paragraph_index": 25,
+            "similarity": 80.0857873075981
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 346,
+        "min_index_block": {
+            "paragraph_index": 159,
+            "similarity": 65.18262368691293
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 347,
+        "min_index_block": {
+            "paragraph_index": 207,
+            "similarity": 64.78752398307071
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 348,
+        "min_index_block": {
+            "paragraph_index": 207,
+            "similarity": 63.60999698019634
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 349,
+        "min_index_block": {
+            "paragraph_index": 198,
+            "similarity": 69.19130132879667
+        },
+        "min_index": 1
+    },
+    {
+        "paragraph_index": 350,
+        "min_index_block": {
+            "paragraph_index": 281,
+            "similarity": 144.50737191737446
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 351,
+        "min_index_block": {
+            "paragraph_index": 101,
+            "similarity": 77.34233547580989
+        },
+        "min_index": 1
+    },
+    {
+        "paragraph_index": 352,
+        "min_index_block": {
+            "paragraph_index": 282,
+            "similarity": 172.0871662955935
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 353,
+        "min_index_block": {
+            "paragraph_index": 21,
+            "similarity": 113.485584294721
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 354,
+        "min_index_block": {
+            "paragraph_index": 282,
+            "similarity": 109.97415560093864
+        },
+        "min_index": 2
+    },
+    {
+        "paragraph_index": 355,
+        "min_index_block": {
+            "paragraph_index": 100,
+            "similarity": 69.44326166284864
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 356,
+        "min_index_block": {
+            "paragraph_index": 101,
+            "similarity": 85.44839422689104
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 357,
+        "min_index_block": {
+            "paragraph_index": 277,
+            "similarity": 80.43549753833572
+        },
+        "min_index": 2
+    },
+    {
+        "paragraph_index": 358,
+        "min_index_block": {
+            "paragraph_index": 277,
+            "similarity": 74.55034738562712
+        },
+        "min_index": 1
+    },
+    {
+        "paragraph_index": 359,
+        "min_index_block": {
+            "paragraph_index": 282,
+            "similarity": 76.86928840352218
+        },
+        "min_index": 1
+    },
+    {
+        "paragraph_index": 360,
+        "min_index_block": {
+            "paragraph_index": 20,
+            "similarity": 64.71117307854682
+        },
+        "min_index": 1
+    },
+    {
+        "paragraph_index": 361,
+        "min_index_block": {
+            "paragraph_index": 279,
+            "similarity": 135.56285443501068
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 362,
+        "min_index_block": {
+            "paragraph_index": 21,
+            "similarity": 99.93623099738232
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 363,
+        "min_index_block": {
+            "paragraph_index": 221,
+            "similarity": 74.3162232048154
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 364,
+        "min_index_block": {
+            "paragraph_index": 100,
+            "similarity": 51.33320354564512
+        },
+        "min_index": 2
+    },
+    {
+        "paragraph_index": 365,
+        "min_index_block": {
+            "paragraph_index": 109,
+            "similarity": 44.15866588524256
+        },
+        "min_index": 7
+    },
+    {
+        "paragraph_index": 366,
+        "min_index_block": {
+            "paragraph_index": 109,
+            "similarity": 50.29645074446499
+        },
+        "min_index": 4
+    },
+    {
+        "paragraph_index": 367,
+        "min_index_block": {
+            "paragraph_index": 265,
+            "similarity": 78.2660743181307
+        },
+        "min_index": 1
+    },
+    {
+        "paragraph_index": 368,
+        "min_index_block": {
+            "paragraph_index": 20,
+            "similarity": 59.52972004782222
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 369,
+        "min_index_block": {
+            "paragraph_index": 281,
+            "similarity": 84.17616046919198
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 370,
+        "min_index_block": {
+            "paragraph_index": 281,
+            "similarity": 62.48253256203775
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 371,
+        "min_index_block": {
+            "paragraph_index": 279,
+            "similarity": 103.36103975172551
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 372,
+        "min_index_block": {
+            "paragraph_index": 279,
+            "similarity": 111.34240337276034
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 373,
+        "min_index_block": {
+            "paragraph_index": 279,
+            "similarity": 110.01558922463194
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 374,
+        "min_index_block": {
+            "paragraph_index": 279,
+            "similarity": 111.34240337276034
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 375,
+        "min_index_block": {
+            "paragraph_index": 263,
+            "similarity": 105.70893805870404
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 376,
+        "min_index_block": {
+            "paragraph_index": 263,
+            "similarity": 107.96320885323414
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 377,
+        "min_index_block": {
+            "paragraph_index": 281,
+            "similarity": 66.92983848983583
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 378,
+        "min_index_block": {
+            "paragraph_index": 280,
+            "similarity": 78.81011601789454
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 379,
+        "min_index_block": {
+            "paragraph_index": 280,
+            "similarity": 67.1943642969265
+        },
+        "min_index": 1
+    },
+    {
+        "paragraph_index": 380,
+        "min_index_block": {
+            "paragraph_index": 281,
+            "similarity": 64.59910822767324
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 381,
+        "min_index_block": {
+            "paragraph_index": 21,
+            "similarity": 65.1770403816184
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 382,
+        "min_index_block": {
+            "paragraph_index": 281,
+            "similarity": 66.37249090105671
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 383,
+        "min_index_block": {
+            "paragraph_index": 281,
+            "similarity": 75.6040457452632
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 384,
+        "min_index_block": {
+            "paragraph_index": 281,
+            "similarity": 70.33881794928764
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 385,
+        "min_index_block": {
+            "paragraph_index": 281,
+            "similarity": 65.36379288073805
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 386,
+        "min_index_block": {
+            "paragraph_index": 20,
+            "similarity": 64.9063511273416
+        },
+        "min_index": 5
+    },
+    {
+        "paragraph_index": 387,
+        "min_index_block": {
+            "paragraph_index": 265,
+            "similarity": 85.48850655979507
+        },
+        "min_index": 1
+    },
+    {
+        "paragraph_index": 388,
+        "min_index_block": {
+            "paragraph_index": 265,
+            "similarity": 86.39157981255252
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 389,
+        "min_index_block": {
+            "paragraph_index": 109,
+            "similarity": 70.21594868160743
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 390,
+        "min_index_block": {
+            "paragraph_index": 279,
+            "similarity": 163.44610782509156
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 391,
+        "min_index_block": {
+            "paragraph_index": 277,
+            "similarity": 50.2629270015391
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 392,
+        "min_index_block": {
+            "paragraph_index": 279,
+            "similarity": 89.5205769551497
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 393,
+        "min_index_block": {
+            "paragraph_index": 277,
+            "similarity": 50.2629270015391
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 394,
+        "min_index_block": {
+            "paragraph_index": 279,
+            "similarity": 89.88030942064114
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 395,
+        "min_index_block": {
+            "paragraph_index": 277,
+            "similarity": 50.2629270015391
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 396,
+        "min_index_block": {
+            "paragraph_index": 279,
+            "similarity": 158.32077155975963
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 397,
+        "min_index_block": {
+            "paragraph_index": 154,
+            "similarity": 48.459808606957836
+        },
+        "min_index": 2
+    },
+    {
+        "paragraph_index": 398,
+        "min_index_block": {
+            "paragraph_index": 148,
+            "similarity": 46.44781170655044
+        },
+        "min_index": 5
+    },
+    {
+        "paragraph_index": 399,
+        "min_index_block": {
+            "paragraph_index": 246,
+            "similarity": 45.499786473224745
+        },
+        "min_index": 2
+    },
+    {
+        "paragraph_index": 400,
+        "min_index_block": {
+            "paragraph_index": 148,
+            "similarity": 44.57579410222064
+        },
+        "min_index": 6
+    },
+    {
+        "paragraph_index": 401,
+        "min_index_block": {
+            "paragraph_index": 101,
+            "similarity": 63.2832192350469
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 402,
+        "min_index_block": {
+            "paragraph_index": 281,
+            "similarity": 115.65209586795827
+        },
+        "min_index": 1
+    },
+    {
+        "paragraph_index": 403,
+        "min_index_block": {
+            "paragraph_index": 225,
+            "similarity": 113.18763071476755
+        },
+        "min_index": 1
+    },
+    {
+        "paragraph_index": 404,
+        "min_index_block": {
+            "paragraph_index": 281,
+            "similarity": 178.23640397155722
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 405,
+        "min_index_block": {
+            "paragraph_index": 31,
+            "similarity": 72.13792581110613
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 406,
+        "min_index_block": {
+            "paragraph_index": 282,
+            "similarity": 101.89482299794899
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 407,
+        "min_index_block": {
+            "paragraph_index": 184,
+            "similarity": 64.40609462324572
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 408,
+        "min_index_block": {
+            "paragraph_index": 184,
+            "similarity": 64.40609462324572
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 409,
+        "min_index_block": {
+            "paragraph_index": 184,
+            "similarity": 64.40609462324572
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 410,
+        "min_index_block": {
+            "paragraph_index": 184,
+            "similarity": 62.084687837146056
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 411,
+        "min_index_block": {
+            "paragraph_index": 184,
+            "similarity": 64.40609462324572
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 412,
+        "min_index_block": {
+            "paragraph_index": 184,
+            "similarity": 63.90249132913506
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 413,
+        "min_index_block": {
+            "paragraph_index": 207,
+            "similarity": 50.08796295697388
+        },
+        "min_index": 1
+    },
+    {
+        "paragraph_index": 414,
+        "min_index_block": {
+            "paragraph_index": 154,
+            "similarity": 76.67090507504376
+        },
+        "min_index": 1
+    },
+    {
+        "paragraph_index": 415,
+        "min_index_block": {
+            "paragraph_index": 157,
+            "similarity": 69.47935603055771
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 416,
+        "min_index_block": {
+            "paragraph_index": 154,
+            "similarity": 89.17538735972425
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 417,
+        "min_index_block": {
+            "paragraph_index": 154,
+            "similarity": 71.68912728335445
+        },
+        "min_index": 1
+    },
+    {
+        "paragraph_index": 418,
+        "min_index_block": {
+            "paragraph_index": 207,
+            "similarity": 73.53949765124206
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 419,
+        "min_index_block": {
+            "paragraph_index": 208,
+            "similarity": 74.48964937368251
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 420,
+        "min_index_block": {
+            "paragraph_index": 154,
+            "similarity": 77.05725425589296
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 421,
+        "min_index_block": {
+            "paragraph_index": 154,
+            "similarity": 84.85927102993456
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 422,
+        "min_index_block": {
+            "paragraph_index": 154,
+            "similarity": 81.08053821344134
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 423,
+        "min_index_block": {
+            "paragraph_index": 154,
+            "similarity": 84.85927102993456
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 424,
+        "min_index_block": {
+            "paragraph_index": 157,
+            "similarity": 107.75816285203811
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 425,
+        "min_index_block": {
+            "paragraph_index": 159,
+            "similarity": 97.71258388276274
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 426,
+        "min_index_block": {
+            "paragraph_index": 157,
+            "similarity": 100.34068702052745
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 427,
+        "min_index_block": {
+            "paragraph_index": 97,
+            "similarity": 72.91618611038312
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 428,
+        "min_index_block": {
+            "paragraph_index": 97,
+            "similarity": 72.91618611038312
+        },
+        "min_index": 1
+    },
+    {
+        "paragraph_index": 429,
+        "min_index_block": {
+            "paragraph_index": 45,
+            "similarity": 157.07611503148908
+        },
+        "min_index": 1
+    },
+    {
+        "paragraph_index": 430,
+        "min_index_block": {
+            "paragraph_index": 109,
+            "similarity": 96.7739756924901
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 431,
+        "min_index_block": {
+            "paragraph_index": 31,
+            "similarity": 105.31160275442198
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 432,
+        "min_index_block": {
+            "paragraph_index": 31,
+            "similarity": 107.57489876203024
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 433,
+        "min_index_block": {
+            "paragraph_index": 31,
+            "similarity": 97.11716857461019
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 434,
+        "min_index_block": {
+            "paragraph_index": 32,
+            "similarity": 93.45151609719261
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 435,
+        "min_index_block": {
+            "paragraph_index": 32,
+            "similarity": 109.37953514098493
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 436,
+        "min_index_block": {
+            "paragraph_index": 158,
+            "similarity": 106.06733122236136
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 437,
+        "min_index_block": {
+            "paragraph_index": 32,
+            "similarity": 123.1994755088945
+        },
+        "min_index": 1
+    },
+    {
+        "paragraph_index": 438,
+        "min_index_block": {
+            "paragraph_index": 35,
+            "similarity": 76.09748212219702
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 439,
+        "min_index_block": {
+            "paragraph_index": 282,
+            "similarity": 37.869091302030625
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 440,
+        "min_index_block": {
+            "paragraph_index": 282,
+            "similarity": 25.433835468790964
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 441,
+        "min_index_block": {
+            "paragraph_index": 282,
+            "similarity": 28.698609437750623
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 442,
+        "min_index_block": {
+            "paragraph_index": 34,
+            "similarity": 47.46848628575095
+        },
+        "min_index": 6
+    },
+    {
+        "paragraph_index": 443,
+        "min_index_block": {
+            "paragraph_index": 199,
+            "similarity": 70.75005674309983
+        },
+        "min_index": 3
+    },
+    {
+        "paragraph_index": 444,
+        "min_index_block": {
+            "paragraph_index": 277,
+            "similarity": 91.23691096230992
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 445,
+        "min_index_block": {
+            "paragraph_index": 277,
+            "similarity": 91.23691096230992
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 446,
+        "min_index_block": {
+            "paragraph_index": 281,
+            "similarity": 98.25263976383916
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 447,
+        "min_index_block": {
+            "paragraph_index": 22,
+            "similarity": 59.58187407208967
+        },
+        "min_index": 1
+    },
+    {
+        "paragraph_index": 448,
+        "min_index_block": {
+            "paragraph_index": 22,
+            "similarity": 59.58187407208967
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 449,
+        "min_index_block": {
+            "paragraph_index": 22,
+            "similarity": 60.4173034977173
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 450,
+        "min_index_block": {
+            "paragraph_index": 22,
+            "similarity": 60.85934255631502
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 451,
+        "min_index_block": {
+            "paragraph_index": 22,
+            "similarity": 59.58187407208967
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 452,
+        "min_index_block": {
+            "paragraph_index": 22,
+            "similarity": 59.58187407208967
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 453,
+        "min_index_block": {
+            "paragraph_index": 21,
+            "similarity": 54.265266373087805
+        },
+        "min_index": 1
+    },
+    {
+        "paragraph_index": 454,
+        "min_index_block": {
+            "paragraph_index": 109,
+            "similarity": 79.59524933179036
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 455,
+        "min_index_block": {
+            "paragraph_index": 22,
+            "similarity": 84.05136354422007
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 456,
+        "min_index_block": {
+            "paragraph_index": 282,
+            "similarity": 69.45799319346239
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 457,
+        "min_index_block": {
+            "paragraph_index": 221,
+            "similarity": 68.11230529350556
+        },
+        "min_index": 1
+    },
+    {
+        "paragraph_index": 458,
+        "min_index_block": {
+            "paragraph_index": 22,
+            "similarity": 71.65479986129752
+        },
+        "min_index": 1
+    },
+    {
+        "paragraph_index": 459,
+        "min_index_block": {
+            "paragraph_index": 221,
+            "similarity": 74.42762790436224
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 460,
+        "min_index_block": {
+            "paragraph_index": 109,
+            "similarity": 64.73913833721471
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 461,
+        "min_index_block": {
+            "paragraph_index": 199,
+            "similarity": 61.03626682805369
+        },
+        "min_index": 8
+    },
+    {
+        "paragraph_index": 462,
+        "min_index_block": {
+            "paragraph_index": 281,
+            "similarity": 50.761001533995746
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 463,
+        "min_index_block": {
+            "paragraph_index": 158,
+            "similarity": 80.17510898761934
+        },
+        "min_index": 2
+    },
+    {
+        "paragraph_index": 464,
+        "min_index_block": {
+            "paragraph_index": 101,
+            "similarity": 65.70079532866515
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 465,
+        "min_index_block": {
+            "paragraph_index": 32,
+            "similarity": 68.72110899097271
+        },
+        "min_index": 1
+    },
+    {
+        "paragraph_index": 466,
+        "min_index_block": {
+            "paragraph_index": 100,
+            "similarity": 72.30512413252218
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 467,
+        "min_index_block": {
+            "paragraph_index": 100,
+            "similarity": 108.94918794805753
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 468,
+        "min_index_block": {
+            "paragraph_index": 159,
+            "similarity": 152.08470651978445
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 469,
+        "min_index_block": {
+            "paragraph_index": 247,
+            "similarity": 156.13704299708883
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 470,
+        "min_index_block": {
+            "paragraph_index": 154,
+            "similarity": 59.49498884298226
+        },
+        "min_index": 1
+    },
+    {
+        "paragraph_index": 471,
+        "min_index_block": {
+            "paragraph_index": 22,
+            "similarity": 116.10917697637507
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 472,
+        "min_index_block": {
+            "paragraph_index": 97,
+            "similarity": 64.52171653848721
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 473,
+        "min_index_block": {
+            "paragraph_index": 97,
+            "similarity": 62.24553578301091
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 474,
+        "min_index_block": {
+            "paragraph_index": 98,
+            "similarity": 63.96673602062408
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 475,
+        "min_index_block": {
+            "paragraph_index": 101,
+            "similarity": 67.87247162334585
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 476,
+        "min_index_block": {
+            "paragraph_index": 157,
+            "similarity": 113.84236650565802
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 477,
+        "min_index_block": {
+            "paragraph_index": 281,
+            "similarity": 87.0333354544703
+        },
+        "min_index": 1
+    },
+    {
+        "paragraph_index": 478,
+        "min_index_block": {
+            "paragraph_index": 198,
+            "similarity": 62.19455568475263
+        },
+        "min_index": 6
+    },
+    {
+        "paragraph_index": 479,
+        "min_index_block": {
+            "paragraph_index": 198,
+            "similarity": 62.19455568475263
+        },
+        "min_index": 4
+    },
+    {
+        "paragraph_index": 480,
+        "min_index_block": {
+            "paragraph_index": 246,
+            "similarity": 68.93032264434189
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 481,
+        "min_index_block": {
+            "paragraph_index": 199,
+            "similarity": 112.18988095649489
+        },
+        "min_index": 1
+    },
+    {
+        "paragraph_index": 482,
+        "min_index_block": {
+            "paragraph_index": 98,
+            "similarity": 67.99669148779887
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 483,
+        "min_index_block": {
+            "paragraph_index": 105,
+            "similarity": 66.70383415627096
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 484,
+        "min_index_block": {
+            "paragraph_index": 98,
+            "similarity": 71.14854655244636
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 485,
+        "min_index_block": {
+            "paragraph_index": 109,
+            "similarity": 59.94508239374891
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 486,
+        "min_index_block": {
+            "paragraph_index": 109,
+            "similarity": 59.94508239374891
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 487,
+        "min_index_block": {
+            "paragraph_index": 109,
+            "similarity": 59.290792983512105
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 488,
+        "min_index_block": {
+            "paragraph_index": 109,
+            "similarity": 54.56240715186055
+        },
+        "min_index": 1
+    },
+    {
+        "paragraph_index": 489,
+        "min_index_block": {
+            "paragraph_index": 109,
+            "similarity": 54.56240715186055
+        },
+        "min_index": 1
+    },
+    {
+        "paragraph_index": 490,
+        "min_index_block": {
+            "paragraph_index": 109,
+            "similarity": 54.56240715186055
+        },
+        "min_index": 1
+    },
+    {
+        "paragraph_index": 491,
+        "min_index_block": {
+            "paragraph_index": 109,
+            "similarity": 57.187503661255754
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 492,
+        "min_index_block": {
+            "paragraph_index": 109,
+            "similarity": 57.187503661255754
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 493,
+        "min_index_block": {
+            "paragraph_index": 109,
+            "similarity": 78.60405364858218
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 494,
+        "min_index_block": {
+            "paragraph_index": 157,
+            "similarity": 99.5275026732862
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 495,
+        "min_index_block": {
+            "paragraph_index": 158,
+            "similarity": 78.64113826505526
+        },
+        "min_index": 1
+    },
+    {
+        "paragraph_index": 496,
+        "min_index_block": {
+            "paragraph_index": 244,
+            "similarity": 142.13927199126337
+        },
+        "min_index": 2
+    },
+    {
+        "paragraph_index": 497,
+        "min_index_block": {
+            "paragraph_index": 244,
+            "similarity": 88.75904807697083
+        },
+        "min_index": 1
+    },
+    {
+        "paragraph_index": 498,
+        "min_index_block": {
+            "paragraph_index": 244,
+            "similarity": 149.39736673446856
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 499,
+        "min_index_block": {
+            "paragraph_index": 244,
+            "similarity": 150.0803503780337
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 500,
+        "min_index_block": {
+            "paragraph_index": 20,
+            "similarity": 60.66790835272837
+        },
+        "min_index": 1
+    },
+    {
+        "paragraph_index": 501,
+        "min_index_block": {
+            "paragraph_index": 154,
+            "similarity": 75.31109675457407
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 502,
+        "min_index_block": {
+            "paragraph_index": 31,
+            "similarity": 72.52562834753641
+        },
+        "min_index": 1
+    },
+    {
+        "paragraph_index": 503,
+        "min_index_block": {
+            "paragraph_index": 45,
+            "similarity": 72.62427871255176
+        },
+        "min_index": 13
+    },
+    {
+        "paragraph_index": 504,
+        "min_index_block": {
+            "paragraph_index": 154,
+            "similarity": 93.36534081551822
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 505,
+        "min_index_block": {
+            "paragraph_index": 207,
+            "similarity": 96.92271982182744
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 506,
+        "min_index_block": {
+            "paragraph_index": 198,
+            "similarity": 84.09960656476301
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 507,
+        "min_index_block": {
+            "paragraph_index": 100,
+            "similarity": 81.94281316029588
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 508,
+        "min_index_block": {
+            "paragraph_index": 100,
+            "similarity": 80.07100466962096
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 509,
+        "min_index_block": {
+            "paragraph_index": 32,
+            "similarity": 89.6064017057496
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 510,
+        "min_index_block": {
+            "paragraph_index": 34,
+            "similarity": 91.6301981312063
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 511,
+        "min_index_block": {
+            "paragraph_index": 23,
+            "similarity": 147.24851041742016
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 512,
+        "min_index_block": {
+            "paragraph_index": 24,
+            "similarity": 150.2055073923733
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 513,
+        "min_index_block": {
+            "paragraph_index": 24,
+            "similarity": 156.53934275037935
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 514,
+        "min_index_block": {
+            "paragraph_index": 246,
+            "similarity": 155.9351339806678
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 515,
+        "min_index_block": {
+            "paragraph_index": 250,
+            "similarity": 91.83650630296222
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 516,
+        "min_index_block": {
+            "paragraph_index": 199,
+            "similarity": 68.71852119948657
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 517,
+        "min_index_block": {
+            "paragraph_index": 31,
+            "similarity": 63.43264061488045
+        },
+        "min_index": 3
+    },
+    {
+        "paragraph_index": 518,
+        "min_index_block": {
+            "paragraph_index": 208,
+            "similarity": 57.00930839412506
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 519,
+        "min_index_block": {
+            "paragraph_index": 281,
+            "similarity": 53.85587996247868
+        },
+        "min_index": 4
+    },
+    {
+        "paragraph_index": 520,
+        "min_index_block": {
+            "paragraph_index": 282,
+            "similarity": 79.01205304467106
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 521,
+        "min_index_block": {
+            "paragraph_index": 282,
+            "similarity": 109.02905565466578
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 522,
+        "min_index_block": {
+            "paragraph_index": 156,
+            "similarity": 111.31813834699145
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 523,
+        "min_index_block": {
+            "paragraph_index": 155,
+            "similarity": 111.65844561561332
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 524,
+        "min_index_block": {
+            "paragraph_index": 32,
+            "similarity": 96.2328287448539
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 525,
+        "min_index_block": {
+            "paragraph_index": 157,
+            "similarity": 106.29541565926374
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 526,
+        "min_index_block": {
+            "paragraph_index": 199,
+            "similarity": 70.96505156626803
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 527,
+        "min_index_block": {
+            "paragraph_index": 250,
+            "similarity": 73.22378711753142
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 528,
+        "min_index_block": {
+            "paragraph_index": 277,
+            "similarity": 60.255676992371754
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 529,
+        "min_index_block": {
+            "paragraph_index": 31,
+            "similarity": 63.46784946382407
+        },
+        "min_index": 5
+    },
+    {
+        "paragraph_index": 530,
+        "min_index_block": {
+            "paragraph_index": 101,
+            "similarity": 81.74572391309233
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 531,
+        "min_index_block": {
+            "paragraph_index": 31,
+            "similarity": 59.29613195069836
+        },
+        "min_index": 1
+    },
+    {
+        "paragraph_index": 532,
+        "min_index_block": {
+            "paragraph_index": 281,
+            "similarity": 169.56503478374975
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 533,
+        "min_index_block": {
+            "paragraph_index": 281,
+            "similarity": 114.96500842879851
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 534,
+        "min_index_block": {
+            "paragraph_index": 156,
+            "similarity": 159.3288826488569
+        },
+        "min_index": 7
+    },
+    {
+        "paragraph_index": 535,
+        "min_index_block": {
+            "paragraph_index": 198,
+            "similarity": 68.74887572415103
+        },
+        "min_index": 2
+    },
+    {
+        "paragraph_index": 536,
+        "min_index_block": {
+            "paragraph_index": 157,
+            "similarity": 89.40657206743204
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 537,
+        "min_index_block": {
+            "paragraph_index": 159,
+            "similarity": 124.83019928286853
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 538,
+        "min_index_block": {
+            "paragraph_index": 282,
+            "similarity": 112.31757808897746
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 539,
+        "min_index_block": {
+            "paragraph_index": 282,
+            "similarity": 162.11351735383147
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 540,
+        "min_index_block": {
+            "paragraph_index": 278,
+            "similarity": 95.65207281964797
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 541,
+        "min_index_block": {
+            "paragraph_index": 281,
+            "similarity": 87.94762074410704
+        },
+        "min_index": 1
+    },
+    {
+        "paragraph_index": 542,
+        "min_index_block": {
+            "paragraph_index": 184,
+            "similarity": 64.29301574006004
+        },
+        "min_index": 1
+    },
+    {
+        "paragraph_index": 543,
+        "min_index_block": {
+            "paragraph_index": 246,
+            "similarity": 95.2756483798569
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 544,
+        "min_index_block": {
+            "paragraph_index": 281,
+            "similarity": 90.9111512698434
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 545,
+        "min_index_block": {
+            "paragraph_index": 265,
+            "similarity": 152.74811903908906
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 546,
+        "min_index_block": {
+            "paragraph_index": 265,
+            "similarity": 96.71521919430481
+        },
+        "min_index": 1
+    },
+    {
+        "paragraph_index": 547,
+        "min_index_block": {
+            "paragraph_index": 281,
+            "similarity": 102.3897602728226
+        },
+        "min_index": 1
+    },
+    {
+        "paragraph_index": 548,
+        "min_index_block": {
+            "paragraph_index": 156,
+            "similarity": 169.88243741661068
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 549,
+        "min_index_block": {
+            "paragraph_index": 155,
+            "similarity": 126.85719037274261
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 550,
+        "min_index_block": {
+            "paragraph_index": 155,
+            "similarity": 131.0008870312114
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 551,
+        "min_index_block": {
+            "paragraph_index": 155,
+            "similarity": 131.61558437069564
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 552,
+        "min_index_block": {
+            "paragraph_index": 155,
+            "similarity": 159.92912203443376
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 553,
+        "min_index_block": {
+            "paragraph_index": 281,
+            "similarity": 218.5273380016607
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 554,
+        "min_index_block": {
+            "paragraph_index": 282,
+            "similarity": 80.38126725269458
+        },
+        "min_index": 2
+    },
+    {
+        "paragraph_index": 555,
+        "min_index_block": {
+            "paragraph_index": 281,
+            "similarity": 187.07459664759182
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 556,
+        "min_index_block": {
+            "paragraph_index": 98,
+            "similarity": 79.62798072162252
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 557,
+        "min_index_block": {
+            "paragraph_index": 25,
+            "similarity": 79.51982233350016
+        },
+        "min_index": 3
+    },
+    {
+        "paragraph_index": 558,
+        "min_index_block": {
+            "paragraph_index": 248,
+            "similarity": 101.83140763923898
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 559,
+        "min_index_block": {
+            "paragraph_index": 248,
+            "similarity": 94.72793229277818
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 560,
+        "min_index_block": {
+            "paragraph_index": 247,
+            "similarity": 82.91422885820431
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 561,
+        "min_index_block": {
+            "paragraph_index": 247,
+            "similarity": 102.18745261034168
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 562,
+        "min_index_block": {
+            "paragraph_index": 208,
+            "similarity": 46.58694196882424
+        },
+        "min_index": 7
+    },
+    {
+        "paragraph_index": 563,
+        "min_index_block": {
+            "paragraph_index": 184,
+            "similarity": 55.882654648263994
+        },
+        "min_index": 1
+    },
+    {
+        "paragraph_index": 564,
+        "min_index_block": {
+            "paragraph_index": 157,
+            "similarity": 146.32032717436473
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 565,
+        "min_index_block": {
+            "paragraph_index": 282,
+            "similarity": 48.7455254039102
+        },
+        "min_index": 6
+    },
+    {
+        "paragraph_index": 566,
+        "min_index_block": {
+            "paragraph_index": 199,
+            "similarity": 68.6131731448397
+        },
+        "min_index": 1
+    },
+    {
+        "paragraph_index": 567,
+        "min_index_block": {
+            "paragraph_index": 31,
+            "similarity": 66.66172830426697
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 568,
+        "min_index_block": {
+            "paragraph_index": 158,
+            "similarity": 117.06314808617371
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 569,
+        "min_index_block": {
+            "paragraph_index": 101,
+            "similarity": 124.07527304802146
+        },
+        "min_index": 1
+    },
+    {
+        "paragraph_index": 570,
+        "min_index_block": {
+            "paragraph_index": 199,
+            "similarity": 70.8949804583466
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 571,
+        "min_index_block": {
+            "paragraph_index": 31,
+            "similarity": 111.47408772801555
+        },
+        "min_index": 0
+    },
+    {
+        "paragraph_index": 572,
+        "min_index_block": {
+            "paragraph_index": 24,
+            "similarity": 98.32220737246307
+        },
+        "min_index": 2
+    }
+]
